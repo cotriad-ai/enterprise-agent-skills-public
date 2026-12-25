@@ -1,0 +1,32 @@
+{
+  "skill": "org-planning",
+  "status": "review",
+  "result": {
+    "Current capacity": "",
+    "Alternatives": "",
+    "Cost and gaps": "",
+    "Open approvals": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

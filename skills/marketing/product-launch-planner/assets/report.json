@@ -1,0 +1,33 @@
+{
+  "skill": "product-launch-planner",
+  "status": "review",
+  "result": {
+    "Audience": "",
+    "Dependency": "",
+    "Earliest announcement": "",
+    "Draft message": "",
+    "Delay fallback": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

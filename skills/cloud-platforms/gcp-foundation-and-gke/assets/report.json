@@ -1,0 +1,32 @@
+{
+  "skill": "gcp-foundation-and-gke",
+  "status": "review",
+  "result": {
+    "Project controls": "",
+    "Cluster readiness": "",
+    "Workload gaps": "",
+    "Verification plan": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

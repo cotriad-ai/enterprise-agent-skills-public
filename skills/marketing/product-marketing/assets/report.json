@@ -1,0 +1,33 @@
+{
+  "skill": "product-marketing",
+  "status": "review",
+  "result": {
+    "Buyer": "",
+    "Problem": "",
+    "Capability": "",
+    "Proof": "",
+    "Positioning line": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

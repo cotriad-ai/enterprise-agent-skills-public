@@ -1,0 +1,32 @@
+{
+  "skill": "weekly-work-digest",
+  "status": "review",
+  "result": {
+    "Outcomes": "",
+    "Decisions": "",
+    "Open actions": "",
+    "Next week": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "performance-optimization",
+  "status": "review",
+  "result": {
+    "Baseline": "",
+    "Bottleneck": "",
+    "Experiment": "",
+    "Acceptance criteria": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

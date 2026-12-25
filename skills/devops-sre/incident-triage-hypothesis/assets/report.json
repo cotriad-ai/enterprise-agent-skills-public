@@ -1,0 +1,32 @@
+{
+  "skill": "incident-triage-hypothesis",
+  "status": "review",
+  "result": {
+    "Impact": "",
+    "Timeline": "",
+    "Ranked hypotheses": "",
+    "Disconfirming checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

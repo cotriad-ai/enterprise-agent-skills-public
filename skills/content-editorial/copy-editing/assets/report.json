@@ -1,0 +1,32 @@
+{
+  "skill": "copy-editing",
+  "status": "review",
+  "result": {
+    "Edited copy": "",
+    "Material change": "",
+    "Reason": "",
+    "Preserved text": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

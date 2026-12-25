@@ -1,0 +1,26 @@
+{
+  "skill": "iac-predeploy-cost-estimator",
+  "status": "review",
+  "result": {
+    "Price matches": "Region R, assuming the supplied flat rate of USD 0.20 per instance-hour applies for all 100 hours. The rate's effective date is unverified, so this estimate covers the hypothetical scenario only.",
+    "Baseline and proposal": "Recurring usage costs rise from USD 40.00 for 2 instances to USD 100.00 for 5 instances over 100 hours. One-time charges are USD 0.00 in both cases.",
+    "Cost delta": "+USD 60.00 over 100 hours.",
+    "Unpriced items": "None in the supplied scenario."
+  },
+  "findings": [
+    {
+      "claim": "Increasing the instance count from 2 to 5 adds USD 60.00 over 100 hours at the supplied rate.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "iac-predeploy-cost-estimator-fixture",
+          "locator": "line:1",
+          "observation": "Region R has a flat rate of USD 0.20 per instance-hour with no tiers, tax or other charges. Baseline usage is 2 × 100 = 200 instance-hours, costing 200 × USD 0.20 = USD 40.00. Proposed usage is 5 × 100 = 500 instance-hours, costing 500 × USD 0.20 = USD 100.00. Proposed minus baseline is USD 100.00 − USD 40.00 = USD 60.00. The three extra instances add 3 × USD 0.20 = USD 0.60 per hour, so each additional hour at both counts increases the delta by USD 0.60."
+        }
+      ]
+    }
+  ],
+  "proposals": [],
+  "missing": [],
+  "side_effects": []
+}

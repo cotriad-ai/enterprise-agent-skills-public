@@ -1,0 +1,32 @@
+{
+  "skill": "limit",
+  "status": "review",
+  "result": {
+    "Expression": "",
+    "Point and direction": "",
+    "Directional checks": "",
+    "Finite limit": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

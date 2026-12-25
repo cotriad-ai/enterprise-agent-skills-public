@@ -1,0 +1,32 @@
+{
+  "skill": "appsec-diff-review",
+  "status": "review",
+  "result": {
+    "Control coverage": "",
+    "Changed lines": "",
+    "Defensive recommendations": "",
+    "Regression checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

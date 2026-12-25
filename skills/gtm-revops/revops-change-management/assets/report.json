@@ -1,0 +1,33 @@
+{
+  "skill": "revops-change-management",
+  "status": "review",
+  "result": {
+    "Pilot role": "",
+    "Training task": "",
+    "Baseline": "",
+    "Pilot result": "",
+    "Rollout decision": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

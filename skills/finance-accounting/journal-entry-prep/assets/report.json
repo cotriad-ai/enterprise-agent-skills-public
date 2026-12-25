@@ -1,0 +1,32 @@
+{
+  "skill": "journal-entry-prep",
+  "status": "review",
+  "result": {
+    "Proposed lines": "",
+    "Debit and credit check": "",
+    "Support": "",
+    "Review notes": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

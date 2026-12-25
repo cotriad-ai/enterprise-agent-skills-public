@@ -1,0 +1,33 @@
+{
+  "skill": "user-research",
+  "status": "review",
+  "result": {
+    "Decision": "",
+    "Method": "",
+    "Recruitment": "",
+    "Task": "",
+    "Sampling limits": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

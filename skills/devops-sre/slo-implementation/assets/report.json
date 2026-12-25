@@ -1,0 +1,33 @@
+{
+  "skill": "slo-implementation",
+  "status": "review",
+  "result": {
+    "Window": "",
+    "Eligible events": "",
+    "Allowed failures": "",
+    "Observed failures": "",
+    "Remaining budget": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

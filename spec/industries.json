@@ -1,0 +1,113 @@
+{
+  "revision": "d201504d3ca57106084de43f75b286c6e1078524",
+  "workflows": [
+    {
+      "id": "field-yield-comparison", "category": "Agriculture", "line": 104,
+      "purpose": "Compare reported harvest mass per harvested area across fields on the same measurement basis.",
+      "gate": "Exclude incomparable observations and report harvested coverage without forecasting the remaining area.",
+      "owner": "Farm operations analyst", "risk": "Medium", "companions": ["unit-conversion", "ratio-proportions"],
+      "mode": "yield",
+      "normalize": "For each comparable portion use net metric tonnes and actual harvested hectares. Divide kilograms by 1000 and square metres by 10000. Supply both as unsigned decimal strings with at most 18 digits and a positive area. The result is an exact fraction.",
+      "example": {"tonnes": "3.6", "hectares": "1.5"}, "expected": {"tonnes_per_hectare": "12/5"}
+    },
+    {
+      "id": "load-forecast-error", "category": "Energy", "line": 105,
+      "purpose": "Measure historical demand forecast error and signed bias on a matched set of metered intervals.",
+      "gate": "Show paired coverage, excluded intervals and the forecast vintage. Stop for incompatible intervals or units.",
+      "owner": "Demand planning analyst", "risk": "High", "companions": ["validate-data", "descriptive-statistics"],
+      "mode": "load",
+      "normalize": "Each pair contains forecast then actual in the same unit for one unique, complete interval. Use equal durations and one forecast horizon. Pass signed decimal strings. Positive bias means overforecast. Document excluded periods separately.",
+      "example": {"pairs": [["45","42"],["32","34"]]}, "expected": {"count": 2, "mae": "5/2", "bias": "1/2"}
+    },
+    {
+      "id": "spending-limit-reconciliation", "category": "Financial Services", "line": 97,
+      "purpose": "Check a redacted spending ledger against its supplied period limit after reversals and duplicate events.",
+      "gate": "Block the comparison if the limit, window, sign convention or reconciliation is uncertain. Never authorize or decline transactions.",
+      "owner": "Payments controls analyst", "risk": "High", "companions": ["reconciliation", "audit-support"],
+      "mode": "spend",
+      "normalize": "Use one currency and period. Enter the nonnegative limit and deduplicated posted amounts as decimal strings. Charges are positive and linked reversals negative. A positive difference is over the supplied cap. Do not pass credentials or account identifiers.",
+      "example": {"limit": "100.00", "amounts": ["75.50","40","-5.25"]}, "expected": {"net": "441/4", "difference": "41/4"}
+    },
+    {
+      "id": "clinic-slot-reconciliation", "category": "Healthcare", "line": 94,
+      "purpose": "Locate clinic room or staffing overlaps in a de-identified appointment schedule at a fixed cutoff.",
+      "gate": "Check only scheduling capacity. Exclude patient and clinical details and leave all scheduling decisions to staff.",
+      "owner": "Clinic scheduling lead", "risk": "High", "companions": ["capacity-plan", "privacy-engineering"],
+      "mode": "clinic",
+      "normalize": "Use one resource and constant staffed capacity per run. Deduplicate by booking ID and clip each active booking to this window. Express start and exclusive end as minute offsets from one origin. Distinct bookings with identical times count separately. Each output interval gives start, end and excess bookings.",
+      "example": {"capacity": 2, "active": [[0,20],[10,40],[15,35],[40,45]]}, "expected": {"over_capacity": [[15,20,1]]}
+    },
+    {
+      "id": "admissions-document-check", "category": "Higher Education", "line": 98,
+      "purpose": "Check admissions document receipts against the program checklist and applicable submission deadlines.",
+      "gate": "Separate late, missing, waived and unresolved evidence. Never rank applicants or decide eligibility.",
+      "owner": "Admissions records lead", "risk": "High", "companions": ["validate-data", "privacy-engineering"],
+      "mode": "admissions",
+      "normalize": "Group receipts with the same inclusive deadline. Use anonymous requirement codes and integer minutes from one shared origin. Select the governing receipt event first. The output gives minutes late for supplied items. Identify missing or waived requirements separately.",
+      "example": {"deadline": 540, "received": {"A1": 540, "D4": 548}}, "expected": {"late_by": {"D4": 8}}
+    },
+    {
+      "id": "hotel-room-night-audit", "category": "Hospitality", "line": 109,
+      "purpose": "Identify room-night shortages by property and room type after cancellations and inventory blocks.",
+      "gate": "Reconcile each local night independently and exclude checkout days. Leave rates and room assignments unchanged.",
+      "owner": "Hotel inventory manager", "risk": "Medium", "companions": ["capacity-plan", "exact-subtraction"],
+      "mode": "hotel",
+      "normalize": "Use parallel arrays of gross rooms, distinct blocked rooms and confirmed booked rooms. Keep the same property, room type and ordered local nights across all arrays. Map every output position back to its date. A positive value is the shortage on that night.",
+      "example": {"rooms": [5,5], "blocked": [2,0], "booked": [4,4]}, "expected": {"shortfall": [1,0]}
+    },
+    {
+      "id": "claim-packet-completeness", "category": "Insurance", "line": 117,
+      "purpose": "Check the current evidence in an insurance claim packet against a versioned attachment checklist.",
+      "gate": "Require a complete register before claiming absence. Flag only documentation gaps and leave entitlement, liability and payment undecided.",
+      "owner": "Claims operations reviewer", "risk": "High", "companions": ["audit-support", "privacy-engineering"],
+      "mode": "claim",
+      "normalize": "Use anonymous requirement codes. Remove documented waivers first. Map only current qualifying attachments to in-scope requirements and collapse duplicates. The difference identifies unsupported requirement codes. Exclude names, claim IDs and document contents.",
+      "example": {"required": ["A1","B2","C3"], "qualifying": ["C3","A1"]}, "expected": {"missing": ["B2"]}
+    },
+    {
+      "id": "lot-defect-rate-review", "category": "Manufacturing", "line": 102,
+      "purpose": "Check the share of failed units in an inspected lot using the supplied reinspection policy.",
+      "gate": "Compare exact unit rates under the specified inequality. Escalate ambiguous dispositions without releasing or rejecting the lot.",
+      "owner": "Quality engineering lead", "risk": "High", "companions": ["validate-data", "ratio-proportions"],
+      "mode": "lot",
+      "normalize": "Count distinct failed units and distinct inspected units under the same disposition rule. Use a positive denominator. The output is an exact percentage, so a value of 5 means five percent. Preserve fractions when comparing with an acceptance limit.",
+      "example": {"failed": 1, "inspected": 30}, "expected": {"percent": "10/3"}
+    },
+    {
+      "id": "comparable-sales-screen", "category": "Real Estate", "line": 103,
+      "purpose": "Screen comparable historical property sales and calculate the median closed price per unit area.",
+      "gate": "Show included transfers, exclusions and sample size. Withhold a price statistic for incompatible records. Do not issue a valuation.",
+      "owner": "Property research analyst", "risk": "High", "companions": ["unit-conversion", "descriptive-statistics"],
+      "mode": "sales",
+      "normalize": "Each row is one eligible, deduplicated sale with positive closed price then positive comparable area as decimal strings. Use a common currency and area convention. The median weights each sale equally. Keep the inclusion log outside the calculation.",
+      "example": {"sales": [["175000","50"],["270000","60"],["420000","84"]]}, "expected": {"count": 3, "median_unit_price": "4500"}
+    },
+    {
+      "id": "retail-availability-review", "category": "Retail", "line": 100,
+      "purpose": "Check whether recommended product variants have enough sellable inventory for the requested quantity.",
+      "gate": "Stop if stock already nets out an unknown deduction. Flag unsupported recommendations without reserving stock.",
+      "owner": "Merchandising analyst", "risk": "Medium", "companions": ["validate-data", "exact-subtraction"],
+      "mode": "stock",
+      "normalize": "Use one SKU, location and channel per calculation. Supply gross physical quantity, nonoverlapping committed stock and protected buffer, then positive requested quantity as whole units. The signed remainder preserves overcommitment. Shortfall counts unfilled requested units.",
+      "example": {"gross": 20, "committed": 14, "buffer": 2, "requested": 6}, "expected": {"available": 4, "shortfall": 2}
+    },
+    {
+      "id": "shipment-milestone-audit", "category": "Supply Chain", "line": 113,
+      "purpose": "Reconcile a shipment handoff commitment with the confirmed event across time zones and duplicate scans.",
+      "gate": "Qualify the event and promise version before reporting delay. An absent scan does not prove a missed handoff.",
+      "owner": "Logistics operations analyst", "risk": "Medium", "companions": ["validate-data", "vendor-review"],
+      "mode": "shipment",
+      "normalize": "Use a single matching leg, milestone and applicable promise. Supply dates and times as YYYY-MM-DDTHH:MM with Z or an explicit signed offset. Never invent a date or truncate seconds. Negative delay means early. Zero means exactly on time.",
+      "example": {"promised": "2026-03-02T00:10+01:00", "actual": "2026-03-01T23:05Z"}, "expected": {"delay_minutes": -5}
+    },
+    {
+      "id": "delivery-window-review", "category": "Transportation", "line": 101,
+      "purpose": "Replay a proposed delivery schedule to identify service completions outside promised time windows.",
+      "gate": "Use the supplied sequence and timing rules. Show assumed waiting and unmodelled breaks. Do not dispatch or change a route.",
+      "owner": "Transport planning analyst", "risk": "High", "companions": ["process-optimization", "capacity-plan"],
+      "mode": "delivery",
+      "normalize": "Use only for permitted waiting and inclusive service windows. Express first arrival, openings and closings as whole minutes from one origin. Each stop gives open, close, service duration and travel to the next stop in minutes. End with zero travel. A positive overrun indicates minutes past the window at service completion.",
+      "example": {"arrival": 15, "stops": [[20,40,10,5],[30,45,15,0]]}, "expected": {"overrun_minutes": [0,5]}
+    }
+  ]
+}

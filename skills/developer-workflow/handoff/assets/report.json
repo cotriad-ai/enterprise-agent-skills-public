@@ -1,0 +1,32 @@
+{
+  "skill": "handoff",
+  "status": "review",
+  "result": {
+    "Workspace state": "",
+    "Completed work": "",
+    "Failed checks": "",
+    "Next action": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

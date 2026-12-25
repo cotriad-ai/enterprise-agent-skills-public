@@ -1,0 +1,33 @@
+{
+  "skill": "cohort-analysis",
+  "status": "review",
+  "result": {
+    "Cohort": "",
+    "Eligible entrants": "",
+    "Unique returns": "",
+    "Retention rate": "",
+    "Incomplete windows": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

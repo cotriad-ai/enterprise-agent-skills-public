@@ -1,0 +1,33 @@
+{
+  "skill": "strategy-red-team",
+  "status": "review",
+  "result": {
+    "Critical assumption": "",
+    "Counterexample": "",
+    "Consequence": "",
+    "Test": "",
+    "Reversal threshold": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

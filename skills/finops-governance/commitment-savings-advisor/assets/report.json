@@ -1,0 +1,32 @@
+{
+  "skill": "commitment-savings-advisor",
+  "status": "review",
+  "result": {
+    "Eligible demand": "",
+    "Scenarios": "",
+    "Break-even": "",
+    "Decision risks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

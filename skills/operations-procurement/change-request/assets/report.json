@@ -1,0 +1,32 @@
+{
+  "skill": "change-request",
+  "status": "review",
+  "result": {
+    "Impact": "",
+    "Dependencies": "",
+    "Proposed sequence": "",
+    "Rollback and verification": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

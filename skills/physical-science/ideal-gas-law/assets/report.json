@@ -1,0 +1,33 @@
+{
+  "skill": "ideal-gas-law",
+  "status": "review",
+  "result": {
+    "Model assumptions": "",
+    "SI inputs": "",
+    "Absolute pressure": "",
+    "Dimensional check": "",
+    "Rounding": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

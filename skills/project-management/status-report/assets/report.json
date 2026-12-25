@@ -1,0 +1,32 @@
+{
+  "skill": "status-report",
+  "status": "review",
+  "result": {
+    "Completed": "",
+    "In progress": "",
+    "Blockers": "",
+    "Decisions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

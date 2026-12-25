@@ -1,0 +1,33 @@
+{
+  "skill": "analyzing-release-readiness",
+  "status": "review",
+  "result": {
+    "Revision": "",
+    "Affected dependency": "",
+    "Rollback blocker": "",
+    "Missing evidence": "",
+    "Release recommendation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

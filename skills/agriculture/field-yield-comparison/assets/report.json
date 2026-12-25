@@ -1,0 +1,33 @@
+{
+  "skill": "field-yield-comparison",
+  "status": "review",
+  "result": {
+    "Comparable harvests": "",
+    "Mass and area conversions": "",
+    "Yield per hectare": "",
+    "Harvest coverage": "",
+    "Comparison limits": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "data-visualization",
+  "status": "review",
+  "result": {
+    "Chart type": "",
+    "Axes": "",
+    "Encodings": "",
+    "Source check": "",
+    "Takeaway": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

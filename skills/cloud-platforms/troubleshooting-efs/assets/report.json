@@ -1,0 +1,33 @@
+{
+  "skill": "troubleshooting-efs",
+  "status": "review",
+  "result": {
+    "File system": "",
+    "Mount zone": "",
+    "Throughput mode": "",
+    "Credit trend": "",
+    "Likely constraint": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

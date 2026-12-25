@@ -1,0 +1,33 @@
+{
+  "skill": "product-strategy",
+  "status": "review",
+  "result": {
+    "Chosen segment": "",
+    "Advantage": "",
+    "Investment": "",
+    "Explicit exclusions": "",
+    "Review signal": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "spreadsheet-model-builder",
+  "status": "review",
+  "result": {
+    "Model structure": "",
+    "Formula map": "",
+    "Control totals": "",
+    "Scenario checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

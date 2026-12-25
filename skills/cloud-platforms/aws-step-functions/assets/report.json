@@ -1,0 +1,33 @@
+{
+  "skill": "aws-step-functions",
+  "status": "review",
+  "result": {
+    "State": "",
+    "Error class": "",
+    "Maximum attempts": "",
+    "Duplicate effect risk": "",
+    "Failure destination": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

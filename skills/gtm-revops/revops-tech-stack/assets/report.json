@@ -1,0 +1,33 @@
+{
+  "skill": "revops-tech-stack",
+  "status": "review",
+  "result": {
+    "Tool": "",
+    "Active cost per seat": "",
+    "Overlap": "",
+    "Dependency": "",
+    "Net saving": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

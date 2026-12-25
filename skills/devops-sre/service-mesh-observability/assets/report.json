@@ -1,0 +1,33 @@
+{
+  "skill": "service-mesh-observability",
+  "status": "review",
+  "result": {
+    "Caller": "",
+    "Destination": "",
+    "Expected requests": "",
+    "Observed signals": "",
+    "Coverage assessment": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

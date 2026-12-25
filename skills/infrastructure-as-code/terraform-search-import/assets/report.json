@@ -1,0 +1,33 @@
+{
+  "skill": "terraform-search-import",
+  "status": "review",
+  "result": {
+    "Inventory ID": "",
+    "Matching address": "",
+    "Scope": "",
+    "Match status": "",
+    "Exclusion reason": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

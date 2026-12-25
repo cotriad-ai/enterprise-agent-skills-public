@@ -1,0 +1,135 @@
+{
+  "skill": "discovery-call-meddpicc",
+  "status": "review",
+  "result": {
+    "Scorecard": "Undated excerpt only. Metrics 0/3, Economic Buyer 1/3 (seller hypothesis only), Decision Criteria 0/3, Decision Process 0/3, Paper Process 0/3, Identify Pain 0/3, Champion 0/3, Competition 0/3. A zero means the excerpt lacks supporting evidence.",
+    "Total and stage fit": "1/24, Unqualified. Stage Inflation at Commit. The late-stage test applies and all three gates score below 2. The offline score checker confirmed the total, tier and flag.",
+    "Risks and questions": "Budget authority is unconfirmed. Who controls the budget and has final veto authority? Approval is unresolved. What steps lead to approval, who owns them and when should they happen? Procurement is unexplored. How does a purchase move from approval to signature and a purchase order?",
+    "Draft follow-up": "Draft for review only. Thank you for the conversation. Could we meet to identify the budget owner, map the approval steps and review procurement requirements? Who should join, and what time would work?",
+    "Proposed CRM fields": "Draft only. MEDDPICC score 1/24. Primary risk is Stage Inflation at Commit due to unverified budget authority, approvals and procurement. Proposed next step is a buyer discussion covering those three gaps. No date agreed in the excerpt."
+  },
+  "findings": [
+    {
+      "claim": "Metrics 0/3.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "The supplied excerpt (Seller 02:10 and Buyer 03:00) contains no evidence of a quantified gain or cost of inaction."
+        }
+      ]
+    },
+    {
+      "claim": "Economic Buyer 1/3. Only the seller suggests a budget owner.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "Seller at 02:10 thinks the VP owns the budget. Buyer at 03:00 says approval is still unknown and does not confirm the VP's spending or veto authority."
+        }
+      ]
+    },
+    {
+      "claim": "Decision Criteria 0/3.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "The supplied excerpt (Seller 02:10 and Buyer 03:00) contains no evidence of requirements for comparing options."
+        }
+      ]
+    },
+    {
+      "claim": "Decision Process 0/3.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "Buyer at 03:00 says approval is still unknown. No approval sequence, owners or timeline are established in the excerpt."
+        }
+      ]
+    },
+    {
+      "claim": "Paper Process 0/3.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "Buyer at 03:00 says procurement has not been discussed. The excerpt gives no purchasing or contracting steps."
+        }
+      ]
+    },
+    {
+      "claim": "Identify Pain 0/3.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "The supplied excerpt (Seller 02:10 and Buyer 03:00) contains no evidence of an urgent problem or its consequences."
+        }
+      ]
+    },
+    {
+      "claim": "Champion 0/3.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "The supplied excerpt (Seller 02:10 and Buyer 03:00) contains no evidence of an internal advocate taking action."
+        }
+      ]
+    },
+    {
+      "claim": "Competition 0/3.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "The supplied excerpt (Seller 02:10 and Buyer 03:00) contains no evidence of competing options or the buyer's relative preference."
+        }
+      ]
+    },
+    {
+      "claim": "The score is 1/24, Unqualified.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "For Seller 02:10 and Buyer 03:00, the eight scores in scorecard order sum to 0 + 1 + 0 + 0 + 0 + 0 + 0 + 0 = 1 out of 24. This falls in the 0–7 tier."
+        }
+      ]
+    },
+    {
+      "claim": "Stage Inflation at Commit. All three approval gates fall below 2.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "discovery-call-meddpicc-fixture",
+          "locator": "line:1",
+          "observation": "The excerpt claims Commit. Seller at 02:10 offers only a hypothesis about the economic buyer (1). Buyer at 03:00 reports unknown approval (decision process 0) and no procurement discussion (paper process 0). Additional buyer evidence could change the scores. Any remaining gate below 2 would still trigger the flag."
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "Review Commit classification and seek buyer confirmation of the budget owner, decision sequence and procurement steps.",
+      "reviewer": "Sales manager",
+      "check": "Rescore the eight dimensions using dated buyer evidence. Require an attributable buyer quote for each gate scored 2 or higher. Rerun the Commit test and retain the flag if any gate remains below 2."
+    }
+  ],
+  "missing": [
+    "Buyer confirmation of budget and veto authority, approval steps and procurement requirements.",
+    "Evidence of metrics, buying criteria, pain, an internal advocate and competing options."
+  ],
+  "side_effects": []
+}

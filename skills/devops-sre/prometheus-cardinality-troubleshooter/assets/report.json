@@ -1,0 +1,33 @@
+{
+  "skill": "prometheus-cardinality-troubleshooter",
+  "status": "review",
+  "result": {
+    "Metric": "",
+    "Net growth": "",
+    "Churn": "",
+    "Dominant label": "",
+    "Growth share": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "gdpr-data-handling",
+  "status": "review",
+  "result": {
+    "Request type": "",
+    "Processing system": "",
+    "Required step": "",
+    "Missing coverage": "",
+    "Review owner": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

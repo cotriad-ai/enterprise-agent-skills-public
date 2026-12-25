@@ -1,0 +1,32 @@
+{
+  "skill": "postgresql-table-design",
+  "status": "review",
+  "result": {
+    "Schema proposal": "",
+    "Constraints": "",
+    "Index rationale": "",
+    "Migration checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

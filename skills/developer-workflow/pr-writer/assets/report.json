@@ -1,0 +1,32 @@
+{
+  "skill": "pr-writer",
+  "status": "review",
+  "result": {
+    "Title": "",
+    "Summary": "",
+    "Test evidence": "",
+    "Rollout notes": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

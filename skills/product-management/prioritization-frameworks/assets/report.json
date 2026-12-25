@@ -1,0 +1,32 @@
+{
+  "skill": "prioritization-frameworks",
+  "status": "review",
+  "result": {
+    "Framework": "",
+    "Evidence fit": "",
+    "Ranking": "",
+    "Sensitivity": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

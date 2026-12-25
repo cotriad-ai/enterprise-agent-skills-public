@@ -1,0 +1,32 @@
+{
+  "skill": "account-research",
+  "status": "review",
+  "result": {
+    "Event date": "",
+    "Source": "",
+    "Possible need": "",
+    "Opening question": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

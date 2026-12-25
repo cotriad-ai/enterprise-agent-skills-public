@@ -1,0 +1,33 @@
+{
+  "skill": "aso",
+  "status": "review",
+  "result": {
+    "Listing field": "",
+    "Limit check": "",
+    "Unsupported feature": "",
+    "Suggested revision": "",
+    "Screenshot order": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

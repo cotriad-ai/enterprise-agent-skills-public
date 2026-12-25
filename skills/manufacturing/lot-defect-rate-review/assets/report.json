@@ -1,0 +1,33 @@
+{
+  "skill": "lot-defect-rate-review",
+  "status": "review",
+  "result": {
+    "Inspected units": "",
+    "Failed unit IDs": "",
+    "Recheck treatment": "",
+    "Defect rate": "",
+    "Limit comparison": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

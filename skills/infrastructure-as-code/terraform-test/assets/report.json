@@ -1,0 +1,33 @@
+{
+  "skill": "terraform-test",
+  "status": "review",
+  "result": {
+    "Contract rule": "",
+    "Existing case": "",
+    "Missing input": "",
+    "Expected assertion": "",
+    "Mock dependency": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

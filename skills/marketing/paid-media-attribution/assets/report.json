@@ -1,0 +1,32 @@
+{
+  "skill": "paid-media-attribution",
+  "status": "review",
+  "result": {
+    "Channel credit": "",
+    "Spend and return": "",
+    "Unattributed value": "",
+    "Limitations": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "image-generation",
+  "status": "review",
+  "result": {
+    "Composition": "",
+    "Editable region": "",
+    "Protected details": "",
+    "Output dimensions": "",
+    "Review result": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

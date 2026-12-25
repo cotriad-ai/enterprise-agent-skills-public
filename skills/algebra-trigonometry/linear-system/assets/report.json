@@ -1,0 +1,32 @@
+{
+  "skill": "linear-system",
+  "status": "review",
+  "result": {
+    "Augmented rows": "",
+    "Variable order": "",
+    "Solution": "",
+    "Row residuals": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

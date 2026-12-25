@@ -1,0 +1,32 @@
+{
+  "skill": "saas-metrics-coach",
+  "status": "review",
+  "result": {
+    "Revenue bridge": "",
+    "Retention": "",
+    "Exclusions": "",
+    "Reconciliation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

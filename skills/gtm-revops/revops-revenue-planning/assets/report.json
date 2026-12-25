@@ -1,0 +1,32 @@
+{
+  "skill": "revops-revenue-planning",
+  "status": "review",
+  "result": {
+    "Month": "",
+    "Planned capacity": "",
+    "Delayed capacity": "",
+    "Target gap": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

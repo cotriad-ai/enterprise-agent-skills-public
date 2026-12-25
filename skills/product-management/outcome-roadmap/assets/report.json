@@ -1,0 +1,33 @@
+{
+  "skill": "outcome-roadmap",
+  "status": "review",
+  "result": {
+    "User outcome": "",
+    "Baseline": "",
+    "Target gap": "",
+    "Milestone": "",
+    "Review date": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

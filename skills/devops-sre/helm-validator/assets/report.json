@@ -1,0 +1,33 @@
+{
+  "skill": "helm-validator",
+  "status": "review",
+  "result": {
+    "Chart version": "",
+    "Value path": "",
+    "Winning source": "",
+    "Actual type": "",
+    "Expected type": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

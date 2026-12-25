@@ -1,0 +1,33 @@
+{
+  "skill": "sprint-planning",
+  "status": "review",
+  "result": {
+    "Net capacity": "",
+    "Sprint goal": "",
+    "Selected work": "",
+    "Dependency order": "",
+    "Deferred work": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

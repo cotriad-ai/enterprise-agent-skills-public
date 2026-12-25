@@ -1,0 +1,33 @@
+{
+  "skill": "train-sentence-transformers",
+  "status": "review",
+  "result": {
+    "Training pairs": "",
+    "Leakage checks": "",
+    "Model choice": "",
+    "Baseline": "",
+    "Evaluation delta": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

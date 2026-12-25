@@ -1,0 +1,32 @@
+{
+  "skill": "api-and-interface-design",
+  "status": "review",
+  "result": {
+    "Contract": "",
+    "Error behavior": "",
+    "Compatibility": "",
+    "Test cases": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

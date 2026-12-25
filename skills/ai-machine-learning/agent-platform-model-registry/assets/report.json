@@ -1,0 +1,33 @@
+{
+  "skill": "agent-platform-model-registry",
+  "status": "review",
+  "result": {
+    "Registry scope": "",
+    "Version inventory": "",
+    "Alias resolution": "",
+    "Requested release": "",
+    "Evidence gaps": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

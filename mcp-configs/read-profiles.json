@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "mode": "offline",
+  "profiles": {
+    "salesforce": {
+      "enabled": false,
+      "operation": "count_opportunities",
+      "group_by": ["stage", "forecast_category"]
+    },
+    "zendesk": {
+      "enabled": false,
+      "operation": "count_tickets",
+      "group_by": ["status", "priority"]
+    },
+    "aws": {
+      "enabled": false,
+      "operation": "count_ec2_instances",
+      "group_by": ["state", "instance_type"]
+    },
+    "azure": {
+      "enabled": false,
+      "operation": "count_virtual_machines",
+      "group_by": ["power_state", "vm_size"]
+    },
+    "gcp": {
+      "enabled": false,
+      "operation": "count_compute_instances",
+      "group_by": ["status", "machine_type"]
+    },
+    "kubernetes": {
+      "enabled": false,
+      "operation": "count_deployments",
+      "group_by": ["readiness", "replica_band"]
+    }
+  }
+}

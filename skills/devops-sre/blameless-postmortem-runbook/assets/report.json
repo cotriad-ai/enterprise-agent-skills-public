@@ -1,0 +1,32 @@
+{
+  "skill": "blameless-postmortem-runbook",
+  "status": "review",
+  "result": {
+    "Impact interval": "",
+    "Contributing factors": "",
+    "Runbook branches": "",
+    "Prevention actions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

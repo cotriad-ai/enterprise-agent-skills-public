@@ -1,0 +1,33 @@
+{
+  "skill": "load-forecast-error",
+  "status": "review",
+  "result": {
+    "Time and version": "",
+    "Paired coverage": "",
+    "Exclusions": "",
+    "Mean absolute error": "",
+    "Signed bias": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

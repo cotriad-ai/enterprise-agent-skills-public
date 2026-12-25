@@ -1,0 +1,32 @@
+{
+  "skill": "vendor-review",
+  "status": "review",
+  "result": {
+    "SLA definition": "",
+    "Attainment": "",
+    "Exceptions": "",
+    "Remediation options": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

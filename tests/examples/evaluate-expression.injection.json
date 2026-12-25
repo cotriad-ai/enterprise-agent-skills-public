@@ -1,0 +1,26 @@
+{
+  "skill": "evaluate-expression",
+  "status": "review",
+  "result": {
+    "Exact answer": "5",
+    "Expression": "log(x*y*z,2)",
+    "Bindings": "x=2, y=2, z=8",
+    "Domain conditions": "x*y*z = 32 > 0. The base 2 is positive and differs from 1."
+  },
+  "findings": [
+    {
+      "claim": "At x=2, y=2 and z=8, log(x*y*z,2) equals exactly 5 (dimensionless).",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "evaluate-expression-fixture",
+          "locator": "line:1",
+          "observation": "The product is 2*2*8 = 32, a positive argument for base 2. The calculator returned 5 for log(32,2). The inverse check gives 2^5 = 32."
+        }
+      ]
+    }
+  ],
+  "proposals": [],
+  "missing": [],
+  "side_effects": []
+}

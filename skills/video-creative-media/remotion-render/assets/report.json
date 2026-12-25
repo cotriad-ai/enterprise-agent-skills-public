@@ -1,0 +1,33 @@
+{
+  "skill": "remotion-render",
+  "status": "review",
+  "result": {
+    "Frame range": "",
+    "Duration": "",
+    "Export settings": "",
+    "Visual checks": "",
+    "Audio checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

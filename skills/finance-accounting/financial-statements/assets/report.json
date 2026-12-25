@@ -1,0 +1,32 @@
+{
+  "skill": "financial-statements",
+  "status": "review",
+  "result": {
+    "Statement lines": "",
+    "Reconciliation": "",
+    "Unmapped accounts": "",
+    "Disclosures": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "domain-modeling",
+  "status": "review",
+  "result": {
+    "Glossary": "",
+    "Boundaries": "",
+    "Invariants": "",
+    "Open questions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

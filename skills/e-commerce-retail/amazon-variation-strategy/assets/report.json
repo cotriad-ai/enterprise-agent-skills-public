@@ -1,0 +1,33 @@
+{
+  "skill": "amazon-variation-strategy",
+  "status": "review",
+  "result": {
+    "Parent model": "",
+    "Eligible children": "",
+    "Variation theme": "",
+    "Separate listing": "",
+    "Reason": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

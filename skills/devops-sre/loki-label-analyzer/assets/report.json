@@ -1,0 +1,33 @@
+{
+  "skill": "loki-label-analyzer",
+  "status": "review",
+  "result": {
+    "Label": "",
+    "Observed streams": "",
+    "Projected streams": "",
+    "Search usage": "",
+    "Recommendation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

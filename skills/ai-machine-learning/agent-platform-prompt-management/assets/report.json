@@ -1,0 +1,33 @@
+{
+  "skill": "agent-platform-prompt-management",
+  "status": "review",
+  "result": {
+    "Version diff": "",
+    "Variable changes": "",
+    "Contract checks": "",
+    "Regression": "",
+    "Rollback reference": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

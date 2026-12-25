@@ -1,0 +1,33 @@
+{
+  "skill": "partner-channel-operations",
+  "status": "review",
+  "result": {
+    "Eligibility": "",
+    "Registration time": "",
+    "Preferred claim": "",
+    "Dispute reason": "",
+    "Next review": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

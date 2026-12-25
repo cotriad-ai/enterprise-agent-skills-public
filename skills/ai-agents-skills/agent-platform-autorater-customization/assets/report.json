@@ -1,0 +1,33 @@
+{
+  "skill": "agent-platform-autorater-customization",
+  "status": "review",
+  "result": {
+    "Rubric change": "",
+    "Calibration sample": "",
+    "Held-out agreement": "",
+    "Error types": "",
+    "Threshold decision": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

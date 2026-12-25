@@ -1,0 +1,33 @@
+{
+  "skill": "seo-structured-data",
+  "status": "review",
+  "result": {
+    "Markup type": "",
+    "Supported fields": "",
+    "Rejected claim": "",
+    "Draft JSON-LD": "",
+    "Validation result": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

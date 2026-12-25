@@ -1,0 +1,33 @@
+{
+  "skill": "jenkinsfile-validator",
+  "status": "review",
+  "result": {
+    "Stage": "",
+    "Library version": "",
+    "Step": "",
+    "Declaration line": "",
+    "Resolution status": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

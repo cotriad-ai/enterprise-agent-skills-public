@@ -1,0 +1,33 @@
+{
+  "skill": "k6-trend-analysis",
+  "status": "review",
+  "result": {
+    "Comparable runs": "",
+    "Percentile trend": "",
+    "Threshold": "",
+    "Remaining margin": "",
+    "Outliers": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

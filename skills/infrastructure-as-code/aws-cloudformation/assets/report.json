@@ -1,0 +1,33 @@
+{
+  "skill": "aws-cloudformation",
+  "status": "review",
+  "result": {
+    "Logical ID": "",
+    "Source line": "",
+    "Property or dependency": "",
+    "Schema expectation": "",
+    "Validation result": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "revops-metrics",
+  "status": "review",
+  "result": {
+    "Entry cohort": "",
+    "Eligible count": "",
+    "Converted count": "",
+    "Conversion rate": "",
+    "Pending count": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

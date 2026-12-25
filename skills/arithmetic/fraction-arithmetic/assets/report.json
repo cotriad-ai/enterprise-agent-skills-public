@@ -1,0 +1,32 @@
+{
+  "skill": "fraction-arithmetic",
+  "status": "review",
+  "result": {
+    "Expression": "",
+    "Common factors": "",
+    "Reduced fraction": "",
+    "Check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

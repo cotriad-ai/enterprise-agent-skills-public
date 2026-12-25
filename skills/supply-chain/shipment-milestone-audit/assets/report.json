@@ -1,0 +1,33 @@
+{
+  "skill": "shipment-milestone-audit",
+  "status": "review",
+  "result": {
+    "Milestone match": "",
+    "Event reconciliation": "",
+    "UTC timestamps": "",
+    "Signed delay": "",
+    "Evidence gaps": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "commercial-policy",
+  "status": "review",
+  "result": {
+    "Deal band": "",
+    "Term": "",
+    "Effective discount": "",
+    "Required approver": "",
+    "Exception": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

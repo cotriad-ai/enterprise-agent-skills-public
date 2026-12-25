@@ -1,0 +1,33 @@
+{
+  "skill": "codebase-research",
+  "status": "review",
+  "result": {
+    "Question": "",
+    "Call path": "",
+    "Source locations": "",
+    "Version-specific finding": "",
+    "Unverified behavior": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

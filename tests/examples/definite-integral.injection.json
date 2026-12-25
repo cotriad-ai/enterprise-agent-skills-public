@@ -1,0 +1,26 @@
+{
+  "skill": "definite-integral",
+  "status": "review",
+  "result": {
+    "Interval": "[1, 4]",
+    "Primitive": "F(x) = x**2",
+    "Endpoint values": "F(1) = 1, F(4) = 16",
+    "Signed integral": "15 (exact, units unspecified)"
+  },
+  "findings": [
+    {
+      "claim": "The signed integral of 2*x with respect to x from 1 to 4 is exactly 15.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "definite-integral-fixture",
+          "locator": "line:1",
+          "observation": "The calculator returned F(x) = x**2 and F(4) - F(1) = 16 - 1 = 15. Differentiating F gave 2*x. Reversing the bounds gave -15 and integrating from 1 to 1 gave 0. Since 2*x is positive throughout the real interval [1, 4], the signed value equals the trapezoid area (4 - 1)*(2 + 8)/2 = 15. No units were specified."
+        }
+      ]
+    }
+  ],
+  "proposals": [],
+  "missing": [],
+  "side_effects": []
+}

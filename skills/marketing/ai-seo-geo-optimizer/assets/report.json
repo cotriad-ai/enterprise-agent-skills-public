@@ -1,0 +1,32 @@
+{
+  "skill": "ai-seo-geo-optimizer",
+  "status": "review",
+  "result": {
+    "Question coverage": "",
+    "Citation audit": "",
+    "Passage changes": "",
+    "Recheck plan": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

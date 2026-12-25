@@ -1,0 +1,33 @@
+{
+  "skill": "google-cloud-storage-diagnostic",
+  "status": "review",
+  "result": {
+    "Request ID": "",
+    "Principal alias": "",
+    "Permission": "",
+    "Relevant policy": "",
+    "Explanation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

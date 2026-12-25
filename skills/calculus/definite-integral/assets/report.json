@@ -1,0 +1,32 @@
+{
+  "skill": "definite-integral",
+  "status": "review",
+  "result": {
+    "Interval": "",
+    "Primitive": "",
+    "Endpoint values": "",
+    "Signed integral": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

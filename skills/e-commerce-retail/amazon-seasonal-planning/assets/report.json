@@ -1,0 +1,33 @@
+{
+  "skill": "amazon-seasonal-planning",
+  "status": "review",
+  "result": {
+    "Peak window": "",
+    "Stock gap": "",
+    "Inbound cutoff": "",
+    "Latest order date": "",
+    "Promotion risk": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

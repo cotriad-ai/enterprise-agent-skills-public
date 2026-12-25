@@ -1,0 +1,33 @@
+{
+  "skill": "brand-review",
+  "status": "review",
+  "result": {
+    "Original wording": "",
+    "Rule": "",
+    "Severity": "",
+    "Suggested wording": "",
+    "Reason": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

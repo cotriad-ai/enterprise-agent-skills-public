@@ -1,0 +1,33 @@
+{
+  "skill": "design-system",
+  "status": "review",
+  "result": {
+    "Instance": "",
+    "Canonical variant": "",
+    "Deviation": "",
+    "Exception": "",
+    "Proposed mapping": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

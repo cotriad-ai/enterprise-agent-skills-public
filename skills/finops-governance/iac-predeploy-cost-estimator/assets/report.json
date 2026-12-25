@@ -1,0 +1,32 @@
+{
+  "skill": "iac-predeploy-cost-estimator",
+  "status": "review",
+  "result": {
+    "Price matches": "",
+    "Baseline and proposal": "",
+    "Cost delta": "",
+    "Unpriced items": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

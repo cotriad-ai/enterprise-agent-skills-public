@@ -1,0 +1,32 @@
+{
+  "skill": "skill-scanner",
+  "status": "review",
+  "result": {
+    "Inventory": "",
+    "Permission comparison": "",
+    "Evidence": "",
+    "Review disposition": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

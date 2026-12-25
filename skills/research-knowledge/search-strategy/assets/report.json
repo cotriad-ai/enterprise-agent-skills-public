@@ -1,0 +1,33 @@
+{
+  "skill": "search-strategy",
+  "status": "review",
+  "result": {
+    "Subquestion": "",
+    "Source choice": "",
+    "Query": "",
+    "Privacy boundary": "",
+    "Stop rule": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

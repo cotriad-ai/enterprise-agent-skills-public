@@ -1,0 +1,33 @@
+{
+  "skill": "obsidian-bases",
+  "status": "review",
+  "result": {
+    "Property schema": "",
+    "Filter expression": "",
+    "Sort order": "",
+    "Matching notes": "",
+    "Missing fields": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

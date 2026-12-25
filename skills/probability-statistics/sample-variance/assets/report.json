@@ -1,0 +1,33 @@
+{
+  "skill": "sample-variance",
+  "status": "review",
+  "result": {
+    "Sample size": "",
+    "Sample mean": "",
+    "Squared deviations": "",
+    "Degrees of freedom": "",
+    "Sample variance": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

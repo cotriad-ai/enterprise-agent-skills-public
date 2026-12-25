@@ -1,0 +1,2728 @@
+[
+  {
+    "id": "discovery-call-meddpicc",
+    "category": "GTM - Sales",
+    "purpose": "Score the eight dimensions from buyer evidence and flag late-stage deals with missing approvals.",
+    "gate": "Cite a speaker and timestamp per score. Separate seller claims and never update the CRM.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/amit-rotstein/meddpicc-gap-audit/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "meddpicc-gap-audit",
+    "related": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/deal-review/SKILL.md"
+  },
+  {
+    "id": "buyer-intent-prioritizer",
+    "category": "GTM - Sales",
+    "purpose": "Rank accounts by fit, intent and signal freshness.",
+    "gate": "Require source dates and show missing inputs. Exclude routing, outreach and enrichment writes.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/lead-triage/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "lead-triage",
+    "related": "https://github.com/matellez/claude-skills/blob/a2f45dd56cc554fa458474a0e1ffdb93fc2e11e4/revops/intent-data-activation/SKILL.md"
+  },
+  {
+    "id": "competitive-battlecard",
+    "category": "GTM - Sales",
+    "purpose": "Compare a named competitor against buyer decision criteria and prepare objection responses.",
+    "gate": "Date every claim, link product evidence and mark unverified gaps.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market/skills/competitive-battlecard/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "competitive-battlecard",
+    "related": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/competitive-intelligence/SKILL.md"
+  },
+  {
+    "id": "crm-pipeline-hygiene-audit",
+    "category": "GTM - RevOps",
+    "purpose": "Identify missing deal fields, stale close dates and stage conflicts.",
+    "gate": "Map the CRM schema first. Recommend fixes by opportunity ID without changing records.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/crm-hygiene-check/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "crm-hygiene-check",
+    "related": "https://github.com/matellez/claude-skills/blob/a2f45dd56cc554fa458474a0e1ffdb93fc2e11e4/revops/pipeline-health-reviewer/SKILL.md"
+  },
+  {
+    "id": "forecast-call-memo",
+    "category": "GTM - RevOps",
+    "purpose": "Explain changes across commit, upside and open pipeline.",
+    "gate": "Reconcile totals with the dated export, remove duplicates and disclose currency assumptions.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/forecast/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "forecast",
+    "related": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/pipeline-review/SKILL.md"
+  },
+  {
+    "id": "lead-routing-diagnostic",
+    "category": "GTM - RevOps",
+    "purpose": "Trace lead assignment rules, territory coverage and response delays.",
+    "gate": "Replay historical records against the supplied rules. Do not change ownership or invent an SLA.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/rutger-katz/lead-routing/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "lead-routing",
+    "related": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/revops/SKILL.md"
+  },
+  {
+    "id": "landing-page-cro-audit",
+    "category": "Marketing",
+    "purpose": "Find conversion obstacles in a page, form or call to action and propose tests.",
+    "gate": "Tie each hypothesis to a page element and baseline. Avoid promising a conversion lift.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/cro/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "cro",
+    "related": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/landing-page-cro/SKILL.md"
+  },
+  {
+    "id": "ai-seo-geo-optimizer",
+    "category": "Marketing",
+    "purpose": "Assess whether target questions have useful, verifiable answers on the site.",
+    "gate": "Keep dated search results separate from model mentions. Verify citations before suggesting edits.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/ai-seo/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "ai-seo",
+    "related": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/seo-audit/SKILL.md"
+  },
+  {
+    "id": "paid-media-attribution",
+    "category": "Marketing",
+    "purpose": "Compare channel credit across spend, conversions and attributed revenue.",
+    "gate": "Lock the time window, currency and model. Deduplicate conversions and separate attribution from causality.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/attribution/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "attribution",
+    "related": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/conversion-tracking/SKILL.md"
+  },
+  {
+    "id": "voc-ticket-cluster-triager",
+    "category": "Customer Support",
+    "purpose": "Cluster repeat ticket themes and identify priority issues.",
+    "gate": "Redact personal details, preserve ticket IDs and reconcile cluster counts to the input.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/business-growth/skills/support-ops/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "support-ops",
+    "related": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/ticket-triage/SKILL.md"
+  },
+  {
+    "id": "churn-signal-detector",
+    "category": "Customer Support",
+    "purpose": "Combine usage, account health and renewal signals for a retention review.",
+    "gate": "Check account coverage and recency. Explain risk drivers without inventing a calibrated probability.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/business-growth/skills/customer-success-manager/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "customer-success-manager",
+    "related": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/customer-health/SKILL.md"
+  },
+  {
+    "id": "helpdesk-macro-drafter",
+    "category": "Customer Support",
+    "purpose": "Draft reusable support replies for recurring issues and escalation paths.",
+    "gate": "Check policy wording, placeholders and escalation triggers. Save as drafts only.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/draft-response/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "draft-response",
+    "related": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/support-macro-library/SKILL.md"
+  },
+  {
+    "id": "spec-driven-prd",
+    "category": "Engineering",
+    "purpose": "Turn discovery evidence into a PRD with acceptance criteria.",
+    "gate": "Trace each requirement to a user need and a test. List unresolved decisions separately.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/create-prd/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "create-prd",
+    "related": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/spec-driven-development/SKILL.md"
+  },
+  {
+    "id": "tdd-worktree-builder",
+    "category": "Engineering",
+    "purpose": "Pair red–green–refactor with isolated worktrees.",
+    "gate": "Keep this review read-only. Future local changes require explicit permission and a clean baseline.",
+    "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "test-driven-development",
+    "related": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md"
+  },
+  {
+    "id": "appsec-diff-review",
+    "category": "Engineering",
+    "purpose": "Review a proposed diff against secure coding guidance.",
+    "gate": "Use supplied changes only. Cite path and line, distinguish existing code and redact sensitive values.",
+    "source": "https://github.com/getsentry/skills/blob/6bc9c0e69772c3511c424a063e78f396566927dd/skills/security-review/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "security-review",
+    "related": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices/SKILL.md"
+  },
+  {
+    "id": "incident-triage-hypothesis",
+    "category": "DevOps & SRE",
+    "purpose": "Connect incident symptoms to ranked explanations and disconfirming evidence.",
+    "gate": "Use time-aligned logs and metrics. Keep fixes, paging and incident updates outside the workflow.",
+    "source": "https://github.com/anthropics/claude-tag-plugins/blob/2e5006fd2bdf3c9c26ea4af87c37d25516b5f67a/claude-tag-oncall/skills/incident-investigate/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "incident-investigate",
+    "related": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/engineering/skills/incident-response/SKILL.md"
+  },
+  {
+    "id": "blameless-postmortem-runbook",
+    "category": "DevOps & SRE",
+    "purpose": "Turn an incident timeline into a blameless review and a draft response runbook.",
+    "gate": "Separate confirmed facts from hypotheses. Link follow-ups to evidence and proposed owners.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/incident-response/skills/postmortem-writing/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "postmortem-writing",
+    "related": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/incident-response/skills/incident-runbook-templates/SKILL.md"
+  },
+  {
+    "id": "k8s-manifest-audit",
+    "category": "DevOps & SRE",
+    "purpose": "Check Kubernetes manifests against workload and access policies.",
+    "gate": "Use supplied YAML and a known API version. Report object and field paths without applying resources.",
+    "source": "https://github.com/akin-ozer/cc-devops-skills/blob/276af751e659315aaf56d3ad13d7c26f4e72e28a/devops-skills-plugin/skills/k8s-yaml-validator/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "k8s-yaml-validator",
+    "related": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/kubernetes-operations/skills/k8s-security-policies/SKILL.md"
+  },
+  {
+    "id": "terraform-blast-radius",
+    "category": "DevOps & SRE",
+    "purpose": "Inspect saved plan JSON for replacements, deletions and affected dependencies.",
+    "gate": "Sparse adoption evidence and unclear license. Use as a reference only. Redact sensitive values and never apply.",
+    "source": "https://github.com/Kanompung1988/terraform-plan-impact-audit/blob/05a29820e748842744e2527ce4158d6b439d004e/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "terraform-plan-impact-audit",
+    "related": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/terraform-policy/SKILL.md"
+  },
+  {
+    "id": "aws-ops-and-iam-review",
+    "category": "Cloud Platforms",
+    "purpose": "Review IAM trust and access policies alongside recorded operational evidence.",
+    "gate": "Record account, role and policy statement IDs. Exclude privilege changes and live remediation.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/plugins/aws-core/skills/aws-iam/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "aws-iam",
+    "related": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/plugins/aws-core/skills/aws-investigation/SKILL.md"
+  },
+  {
+    "id": "azure-architecture-guardrails",
+    "category": "Cloud Platforms",
+    "purpose": "Compare Azure resources with policy and architecture constraints.",
+    "gate": "Check the subscription scope. Report policy IDs, exemptions and gaps without provisioning anything.",
+    "source": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/azure-compliance/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "azure-compliance",
+    "related": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/azure-enterprise-infra-planner/SKILL.md"
+  },
+  {
+    "id": "gcp-foundation-and-gke",
+    "category": "Cloud Platforms",
+    "purpose": "Review GKE production readiness against the platform baseline.",
+    "gate": "Separate project controls from cluster findings. Use snapshots and state which checks need more data.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/gke-productionize/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "gke-productionize",
+    "related": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/gke-golden-path/SKILL.md"
+  },
+  {
+    "id": "iac-predeploy-cost-estimator",
+    "category": "FinOps & Governance",
+    "purpose": "Estimate pre-deployment cost changes from infrastructure definitions.",
+    "gate": "Use sanitized inputs and approved rate data. Show units, assumptions and unpriced resources.",
+    "source": "https://github.com/infracost/agent-skills/blob/af760a1c850113e3f8e7290e5e0098bdcab4e812/plugins/infracost/skills/scan/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "infracost-scan",
+    "related": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-cost/skills/cost-estimation/SKILL.md"
+  },
+  {
+    "id": "cloud-waste-and-rightsizing",
+    "category": "FinOps & Governance",
+    "purpose": "Compare idle or oversized resources against utilization and cost.",
+    "gate": "Verify peak demand, seasonality and reliability constraints. Produce a recommendation only.",
+    "source": "https://github.com/Azure/sre-agent-plugins/blob/647dc2f4af5b36d5cd25717ac6a251871a456102/plugins/azure-finops/skills/finops-rightsizing-advisor/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "finops-rightsizing-advisor",
+    "related": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md"
+  },
+  {
+    "id": "commitment-savings-advisor",
+    "category": "FinOps & Governance",
+    "purpose": "Model reserved capacity and savings commitments against stable demand.",
+    "gate": "Compare utilization scenarios, term and break-even point. Exclude purchases or contract changes.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/plugins/aws-core/skills/aws-billing-and-cost-management/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "aws-billing-and-cost-management",
+    "related": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-cost/skills/cost-optimization/SKILL.md"
+  },
+  {
+    "id": "soc2-compliance-gap-auditor",
+    "category": "FinOps & Governance",
+    "purpose": "Map SOC 2 criteria to evidence, gaps and remediation owners.",
+    "gate": "Confirm scope and review period. Keep missing evidence separate from failed controls and avoid assurance claims.",
+    "source": "https://github.com/magnus919/agent-skills/blob/6308548cb7f53eacd5ab5feddd9e798e68457178/compliance-soc2/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "compliance-soc2",
+    "related": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/compliance-os/skills/soc2-audit-prep/SKILL.md"
+  },
+  {
+    "id": "cold-email",
+    "category": "GTM - Sales",
+    "purpose": "Draft a concise first-touch email that connects a buyer's business need to a credible offer.",
+    "gate": "Use approved business facts and check suppression status before handoff.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/cold-email/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "cold-email"
+  },
+  {
+    "id": "sales-asset-builder",
+    "category": "GTM - Sales",
+    "purpose": "Draft a buyer-specific one-page brief from approved material and meeting notes.",
+    "gate": "Trace every performance figure and check that each customer logo is cleared for reuse.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/create-an-asset/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "create-an-asset"
+  },
+  {
+    "id": "technical-sales-review",
+    "category": "GTM - Sales",
+    "purpose": "Draft a proof-of-concept plan with acceptance tests for a prospective customer.",
+    "gate": "Tie each test to a buyer requirement and specify a sandbox with synthetic data.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/business-growth/skills/sales-engineer/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "sales-engineer"
+  },
+  {
+    "id": "handle-objection",
+    "category": "GTM - Sales",
+    "purpose": "Draft a response to a specific buyer objection and a question to test the underlying concern.",
+    "gate": "Use approved evidence for outcome claims and flag requests for concessions.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/handle-objection/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "handle-objection"
+  },
+  {
+    "id": "win-loss-review",
+    "category": "GTM - Sales",
+    "purpose": "Compare closed deals to identify the sales practices associated with wins and losses.",
+    "gate": "Separate no-decision outcomes and report the share of deals with buyer feedback.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/win-loss-review/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "win-loss-review"
+  },
+  {
+    "id": "close-plan",
+    "category": "GTM - Sales",
+    "purpose": "Lay out a mutual buying plan from the business case through procurement and signature.",
+    "gate": "Show missing owners and dates instead of treating the target close date as agreed.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/close-plan/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "close-plan"
+  },
+  {
+    "id": "account-plan",
+    "category": "GTM - Sales",
+    "purpose": "Turn a strategic account's objectives into a quarterly plan with owners and milestones.",
+    "gate": "Check that proposed milestones are clearly distinguished from customer commitments.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/account-plan/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "account-plan"
+  },
+  {
+    "id": "stakeholder-map",
+    "category": "GTM - Sales",
+    "purpose": "Map decision makers and gaps in buyer relationships across a complex deal.",
+    "gate": "Require a dated interaction for each claimed role and leave unknown influence unscored.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/stakeholder-map/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "stakeholder-map"
+  },
+  {
+    "id": "expansion-whitespace",
+    "category": "GTM - Sales",
+    "purpose": "Identify product gaps in existing accounts by comparing entitlements with stated needs.",
+    "gate": "Check current subscriptions and bundled rights before proposing an add-on.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/expansion-whitespace/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "expansion-whitespace"
+  },
+  {
+    "id": "rfp-responder",
+    "category": "GTM - Sales",
+    "purpose": "Map tender requirements to draft answers and flag mandatory items that lack evidence.",
+    "gate": "Cite the requirement number and route unverified commitments to the subject expert.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/commercial/skills/rfp-responder/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "rfp-responder"
+  },
+  {
+    "id": "account-research",
+    "category": "GTM - Sales",
+    "purpose": "Summarize a target company's recent moves and explain why a conversation might be timely.",
+    "gate": "Date each event and keep inferred priorities separate from public statements.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/account-research/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "account-research"
+  },
+  {
+    "id": "call-prep",
+    "category": "GTM - Sales",
+    "purpose": "Prepare a sales meeting agenda using prior commitments and unresolved buyer questions.",
+    "gate": "Check attendee names against the invitation and exclude unrelated account notes.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/call-prep/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "call-prep"
+  },
+  {
+    "id": "deal-slip-scenario",
+    "category": "GTM - RevOps",
+    "purpose": "Model the quota shortfall if a specific deal moves to the next period or shrinks.",
+    "gate": "Remove the affected amount exactly once and distinguish delayed from lost revenue.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/deal-slip-scenario/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "deal-slip-scenario"
+  },
+  {
+    "id": "rep-context",
+    "category": "GTM - RevOps",
+    "purpose": "Prepare coaching questions for a sales one-on-one using a rep's recent deal activity.",
+    "gate": "Use only the manager's authorized team data and flag missing activity records.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/rep-context/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "rep-context"
+  },
+  {
+    "id": "deal-desk",
+    "category": "GTM - RevOps",
+    "purpose": "Prepare an exception memo for a deal with nonstandard payment or pricing terms.",
+    "gate": "Calculate net effective discount and flag any terms outside delegated authority.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/commercial/skills/deal-desk/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "deal-desk"
+  },
+  {
+    "id": "commercial-policy",
+    "category": "GTM - RevOps",
+    "purpose": "Draft a discount matrix covering deal size, term length and approval authority.",
+    "gate": "Test threshold boundaries and verify who can approve stacked discounts.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/commercial/skills/commercial-policy/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "commercial-policy"
+  },
+  {
+    "id": "revops-revenue-planning",
+    "category": "GTM - RevOps",
+    "purpose": "Reconcile quarterly targets with sales capacity, hiring dates and expected ramp time.",
+    "gate": "Compare the plan with a delayed-hiring case and expose any remaining capacity gap.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/rutger-katz/revops-revenue-planning/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "revops-revenue-planning"
+  },
+  {
+    "id": "gtm-compensation",
+    "category": "GTM - RevOps",
+    "purpose": "Model how proposed quotas and commission tiers affect payouts at different attainment levels.",
+    "gate": "Recompute payouts at each threshold and check the cap against the approved plan.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/rutger-katz/gtm-compensation/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "gtm-compensation"
+  },
+  {
+    "id": "revops-metrics",
+    "category": "GTM - RevOps",
+    "purpose": "Define funnel measures and calculate conversion between agreed lifecycle stages.",
+    "gate": "Use one entry cohort and count re-entering opportunities only once.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/rutger-katz/revops-metrics/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "revops-metrics"
+  },
+  {
+    "id": "revops-change-management",
+    "category": "GTM - RevOps",
+    "purpose": "Plan a revenue workflow rollout with pilot teams, training and adoption checks.",
+    "gate": "Name the pilot group, baseline and criteria for reverting the process.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/rutger-katz/revops-change-management/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "revops-change-management"
+  },
+  {
+    "id": "revops-handoffs",
+    "category": "GTM - RevOps",
+    "purpose": "Design the handoff from a closed sale to implementation and customer success.",
+    "gate": "Require a named receiving owner and a checklist for promises made during the sale.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/rutger-katz/revops-handoffs/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "revops-handoffs"
+  },
+  {
+    "id": "revops-tech-stack",
+    "category": "GTM - RevOps",
+    "purpose": "Compare revenue tools by usage, cost and capability to identify redundant subscriptions.",
+    "gate": "Verify renewal terms and integration dependencies before proposing consolidation.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/rutger-katz/revops-tech-stack/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "revops-tech-stack"
+  },
+  {
+    "id": "lead-magnets",
+    "category": "Marketing",
+    "purpose": "Outline a downloadable asset that solves one prospect problem and supports a next step.",
+    "gate": "Verify the promised result is useful without a sales call and minimize requested fields.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/lead-magnets/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "lead-magnets"
+  },
+  {
+    "id": "product-marketing",
+    "category": "Marketing",
+    "purpose": "Write a positioning brief that connects a buyer problem to product capabilities and proof.",
+    "gate": "Validate each claimed benefit against a current feature or approved case study.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/product-marketing/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "product-marketing"
+  },
+  {
+    "id": "community-marketing",
+    "category": "Marketing",
+    "purpose": "Design a community programme centred on recurring member needs and useful contributions.",
+    "gate": "Define moderation coverage and a measure of repeat participation beyond signups.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/community-marketing/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "community-marketing"
+  },
+  {
+    "id": "pricing-review",
+    "category": "Marketing",
+    "purpose": "Compare subscription packaging options by customer segment and usage pattern.",
+    "gate": "Calculate bills for light and heavy users and flag unexpected jumps between tiers.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/pricing/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "pricing"
+  },
+  {
+    "id": "product-launch-planner",
+    "category": "Marketing",
+    "purpose": "Plan a product announcement with release dependencies and staged audience communications.",
+    "gate": "Confirm feature availability and a fallback message for a delayed release.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/launch/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "launch"
+  },
+  {
+    "id": "email-sequence-planner",
+    "category": "Marketing",
+    "purpose": "Draft a lifecycle email sequence with entry criteria, delays and exit conditions.",
+    "gate": "Test opt-outs, repeat enrolment and whether converted recipients leave the sequence.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/emails/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "emails"
+  },
+  {
+    "id": "product-onboarding",
+    "category": "Marketing",
+    "purpose": "Map a new user's path to first value and propose ways to reduce setup delays.",
+    "gate": "Define activation as an observable outcome and check where each cohort drops out.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/onboarding/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "onboarding"
+  },
+  {
+    "id": "free-tools",
+    "category": "Marketing",
+    "purpose": "Scope a free calculator or utility that demonstrates the product's value to buyers.",
+    "gate": "Validate sample outputs and list data that can be processed without collecting contacts.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/free-tools/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "free-tools"
+  },
+  {
+    "id": "paywalls",
+    "category": "Marketing",
+    "purpose": "Draft upgrade prompts that explain paid value at relevant points in the product.",
+    "gate": "Verify entitlement rules and retain a clear way to dismiss the prompt.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/paywalls/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "paywalls"
+  },
+  {
+    "id": "public-relations",
+    "category": "Marketing",
+    "purpose": "Prepare a press angle, briefing points and draft answers for difficult media questions.",
+    "gate": "Verify embargoes, spokesperson approval and the source of each quoted statistic.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/public-relations/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "public-relations"
+  },
+  {
+    "id": "influencer-marketing",
+    "category": "Marketing",
+    "purpose": "Compare potential creator partnerships and draft a campaign brief with deliverables.",
+    "gate": "Check audience fit, disclosure requirements and reuse rights for sponsored material.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/influencer-marketing/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "influencer-marketing"
+  },
+  {
+    "id": "event-marketing",
+    "category": "Marketing",
+    "purpose": "Assess an event sponsorship and outline staffing, audience goals and follow-up.",
+    "gate": "Include travel and labour costs and compare break-even demand with expected attendance.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/events/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "events"
+  },
+  {
+    "id": "campaign-plan",
+    "category": "Marketing",
+    "purpose": "Build a campaign brief that allocates budget and responsibilities across channels.",
+    "gate": "Reconcile planned spend to the budget ceiling and assign one owner per deliverable.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/campaign-plan/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "campaign-plan"
+  },
+  {
+    "id": "brand-review",
+    "category": "Marketing",
+    "purpose": "Review campaign material against the current brand guide and propose targeted corrections.",
+    "gate": "Cite the applicable guideline for each edit and label subjective preferences.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/marketing/skills/brand-review/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "brand-review"
+  },
+  {
+    "id": "support-account-research",
+    "category": "Customer Support",
+    "purpose": "Answer a complex support question by reconciling documentation and prior case history.",
+    "gate": "Flag outdated guidance and check the affected product version before recommending a fix.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/customer-research/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "customer-research"
+  },
+  {
+    "id": "customer-escalation",
+    "category": "Customer Support",
+    "purpose": "Prepare an escalation brief covering impact, reproduction evidence and the decision needed.",
+    "gate": "Redact private logs and distinguish the reported impact from confirmed affected users.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/customer-escalation/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "customer-escalation"
+  },
+  {
+    "id": "kb-article",
+    "category": "Customer Support",
+    "purpose": "Turn a resolved support case into a reusable troubleshooting article.",
+    "gate": "Verify the fix against supported versions and remove customer identifiers.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/customer-support/skills/kb-article/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "kb-article"
+  },
+  {
+    "id": "review-reputation",
+    "category": "Customer Support",
+    "purpose": "Summarize public review trends and draft responses to specific complaints.",
+    "gate": "Exclude private account details and route sensitive complaints to a human reviewer.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/skills/review-reputation/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "review-reputation"
+  },
+  {
+    "id": "qbr-ebr-builder",
+    "category": "Customer Support",
+    "purpose": "Prepare a customer business review linking delivered outcomes to the next quarter's goals.",
+    "gate": "Verify the baseline, measurement window and customer sign-off for each claimed gain.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/rutger-katz/qbr-ebr-builder/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "qbr-ebr-builder"
+  },
+  {
+    "id": "client-onboarding-system",
+    "category": "Customer Support",
+    "purpose": "Plan the first two weeks of a client engagement from kickoff to first deliverable.",
+    "gate": "Request only the minimum access needed and keep credentials out of the kickoff checklist.",
+    "source": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/client-onboarding-system/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "client-onboarding-system"
+  },
+  {
+    "id": "refund-deescalation",
+    "category": "Customer Support",
+    "purpose": "Prepare a case-specific response to a disputed charge or refund request.",
+    "gate": "Check the order date and policy exception rules without promising or issuing a refund.",
+    "source": "https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/refund-deescalation/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "refund-deescalation"
+  },
+  {
+    "id": "improve-codebase-architecture",
+    "category": "Engineering",
+    "purpose": "Find architectural seams where a simpler interface can hide complexity.",
+    "gate": "Trace callers and explain the trade-off before recommending refactors.",
+    "source": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/improve-codebase-architecture/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "improve-codebase-architecture"
+  },
+  {
+    "id": "domain-modeling",
+    "category": "Engineering",
+    "purpose": "Align domain concepts and vocabulary with code boundaries.",
+    "gate": "Validate terms with real examples and document ambiguous business rules.",
+    "source": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/domain-modeling/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "domain-modeling"
+  },
+  {
+    "id": "performance-optimization",
+    "category": "Engineering",
+    "purpose": "Locate performance bottlenecks and propose measurable improvements.",
+    "gate": "Compare representative workloads and repeat measurements before claiming gains.",
+    "source": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/performance-optimization/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "performance-optimization"
+  },
+  {
+    "id": "documentation-and-adrs",
+    "category": "Engineering",
+    "purpose": "Record a technical decision, alternatives and consequences.",
+    "gate": "Cite constraints and explain when to revisit the decision.",
+    "source": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/documentation-and-adrs/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "documentation-and-adrs"
+  },
+  {
+    "id": "incremental-implementation",
+    "category": "Engineering",
+    "purpose": "Split a feature into small independently testable changes.",
+    "gate": "Require a passing baseline and a verification step for every increment.",
+    "source": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/incremental-implementation/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "incremental-implementation"
+  },
+  {
+    "id": "deprecation-and-migration",
+    "category": "Engineering",
+    "purpose": "Plan a phased migration off a deprecated interface.",
+    "gate": "Inventory dependents and define rollback conditions for each phase.",
+    "source": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "deprecation-and-migration"
+  },
+  {
+    "id": "error-handling-patterns",
+    "category": "Engineering",
+    "purpose": "Design predictable error reporting and recovery across service boundaries.",
+    "gate": "Test timeout and retry paths without duplicating side effects.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "error-handling-patterns"
+  },
+  {
+    "id": "system-design",
+    "category": "Engineering",
+    "purpose": "Compare system designs under explicit workload and reliability constraints.",
+    "gate": "Quantify the bottleneck and identify a failure mode for each option.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/engineering/skills/system-design/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "system-design"
+  },
+  {
+    "id": "tech-debt",
+    "category": "Engineering",
+    "purpose": "Prioritize technical debt by observed impact and cost to resolve.",
+    "gate": "Link each item to code or an incident and separate estimates from measurements.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/engineering/skills/tech-debt/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "tech-debt"
+  },
+  {
+    "id": "appinsights-instrumentation",
+    "category": "DevOps & SRE",
+    "purpose": "Identify gaps in Application Insights coverage for a web service.",
+    "gate": "Check SDK versions and sampling rules without exposing connection strings.",
+    "source": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/appinsights-instrumentation/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "appinsights-instrumentation"
+  },
+  {
+    "id": "deployment-pipeline-design",
+    "category": "DevOps & SRE",
+    "purpose": "Review environment promotion rules for missing approvals or rollback gates.",
+    "gate": "Trace one artifact through every stage without triggering deployments.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "deployment-pipeline-design"
+  },
+  {
+    "id": "gitops-workflow",
+    "category": "DevOps & SRE",
+    "purpose": "Explain drift between Git configuration and reported Argo CD or Flux state.",
+    "gate": "Match repository revision and cluster snapshot before reporting drift. Never sync.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "gitops-workflow"
+  },
+  {
+    "id": "slo-implementation",
+    "category": "DevOps & SRE",
+    "purpose": "Calculate the remaining error budget for a service objective.",
+    "gate": "Confirm the measurement window and eligible events. Flag missing samples.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/observability-monitoring/skills/slo-implementation/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "slo-implementation"
+  },
+  {
+    "id": "on-call-handoff-patterns",
+    "category": "DevOps & SRE",
+    "purpose": "Draft a shift handoff with unresolved work, escalation contacts and owners.",
+    "gate": "Verify the roster and latest timestamps. Do not page or message anyone.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "on-call-handoff-patterns"
+  },
+  {
+    "id": "istio-traffic-management",
+    "category": "DevOps & SRE",
+    "purpose": "Review Istio route weights and retry rules for unintended traffic distribution.",
+    "gate": "Check rule precedence and destination subsets without changing traffic.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "istio-traffic-management"
+  },
+  {
+    "id": "service-mesh-observability",
+    "category": "DevOps & SRE",
+    "purpose": "Identify service-to-service calls missing from mesh telemetry.",
+    "gate": "Compare expected service pairs with sampled traffic and note unobserved routes.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/cloud-infrastructure/skills/service-mesh-observability/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "service-mesh-observability"
+  },
+  {
+    "id": "promql",
+    "category": "DevOps & SRE",
+    "purpose": "Review PromQL expressions for incorrect rates, aggregations and missing series.",
+    "gate": "Confirm metric types, scrape intervals and zero-denominator behavior.",
+    "source": "https://github.com/grafana/skills/blob/dabe5c7b560e7db1067efd0e9a62be3204cd18e8/skills/grafana-core/promql/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "promql"
+  },
+  {
+    "id": "dashboarding",
+    "category": "DevOps & SRE",
+    "purpose": "Review Grafana dashboard exports for confusing units or broken panel references.",
+    "gate": "Validate variables and data source IDs against a snapshot. Do not publish changes.",
+    "source": "https://github.com/grafana/skills/blob/dabe5c7b560e7db1067efd0e9a62be3204cd18e8/skills/grafana-core/dashboarding/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "dashboarding"
+  },
+  {
+    "id": "cloud-monitoring-metric-selection",
+    "category": "DevOps & SRE",
+    "purpose": "Match a monitoring question to an available Google Cloud metric and resource type.",
+    "gate": "Verify descriptor units, metric kind and label names before proposing a query.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/cloud-monitoring-metric-selection/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "cloud-monitoring-metric-selection"
+  },
+  {
+    "id": "opentelemetry",
+    "category": "DevOps & SRE",
+    "purpose": "Trace gaps between application instrumentation and OpenTelemetry export pipelines.",
+    "gate": "Check each signal path from SDK to exporter without sending telemetry.",
+    "source": "https://github.com/grafana/skills/blob/dabe5c7b560e7db1067efd0e9a62be3204cd18e8/skills/grafana-core/opentelemetry/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "opentelemetry"
+  },
+  {
+    "id": "loki-label-analyzer",
+    "category": "DevOps & SRE",
+    "purpose": "Identify Loki labels that create excessive streams without helping common searches.",
+    "gate": "Use representative query patterns and omit raw customer identifiers.",
+    "source": "https://github.com/grafana/skills/blob/dabe5c7b560e7db1067efd0e9a62be3204cd18e8/skills/grafana-cloud/loki-label-analyzer/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "loki-label-analyzer"
+  },
+  {
+    "id": "prometheus-cardinality-troubleshooter",
+    "category": "DevOps & SRE",
+    "purpose": "Find metrics and labels driving growth in active Prometheus time series.",
+    "gate": "Separate series churn from sustained growth using comparable snapshots.",
+    "source": "https://github.com/grafana/skills/blob/dabe5c7b560e7db1067efd0e9a62be3204cd18e8/skills/grafana-cloud/prometheus-cardinality-troubleshooter/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "prometheus-cardinality-troubleshooter"
+  },
+  {
+    "id": "cloud-trace-querying",
+    "category": "DevOps & SRE",
+    "purpose": "Locate spans that contribute most to slow Google Cloud requests.",
+    "gate": "Use trace IDs and account for parallel spans before calculating latency.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/cloud-trace-querying/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "cloud-trace-querying"
+  },
+  {
+    "id": "k6-trend-analysis",
+    "category": "DevOps & SRE",
+    "purpose": "Detect gradual latency regressions across historical k6 load tests.",
+    "gate": "Compare runs only when scenarios, load profiles and environments match.",
+    "source": "https://github.com/grafana/skills/blob/dabe5c7b560e7db1067efd0e9a62be3204cd18e8/skills/grafana-k6/k6-trend-analysis/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "k6-trend-analysis"
+  },
+  {
+    "id": "analyzing-release-readiness",
+    "category": "DevOps & SRE",
+    "purpose": "Review release evidence for rollback risks before merging a change.",
+    "gate": "Match the existing report to the proposed commit. Never trigger a new remote scan.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/plugins/aws-agents-for-devsecops/skills/analyzing-release-readiness/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "analyzing-release-readiness"
+  },
+  {
+    "id": "dockerfile-validator",
+    "category": "DevOps & SRE",
+    "purpose": "Spot Dockerfile build stages that waste cache or reference missing artifacts.",
+    "gate": "Trace stage aliases and COPY sources without building or pulling images.",
+    "source": "https://github.com/akin-ozer/cc-devops-skills/blob/276af751e659315aaf56d3ad13d7c26f4e72e28a/devops-skills-plugin/skills/dockerfile-validator/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "dockerfile-validator"
+  },
+  {
+    "id": "gitlab-ci-validator",
+    "category": "DevOps & SRE",
+    "purpose": "Find invalid GitLab CI job dependencies and stage ordering errors.",
+    "gate": "Resolve includes from a pinned snapshot and flag missing templates.",
+    "source": "https://github.com/akin-ozer/cc-devops-skills/blob/276af751e659315aaf56d3ad13d7c26f4e72e28a/devops-skills-plugin/skills/gitlab-ci-validator/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "gitlab-ci-validator"
+  },
+  {
+    "id": "helm-validator",
+    "category": "DevOps & SRE",
+    "purpose": "Flag conflicts between Helm chart defaults, value overrides and declared types.",
+    "gate": "Check the exact chart version and sanitized overrides without contacting a cluster.",
+    "source": "https://github.com/akin-ozer/cc-devops-skills/blob/276af751e659315aaf56d3ad13d7c26f4e72e28a/devops-skills-plugin/skills/helm-validator/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "helm-validator"
+  },
+  {
+    "id": "jenkinsfile-validator",
+    "category": "DevOps & SRE",
+    "purpose": "Identify broken stage definitions and unresolved Jenkins library references.",
+    "gate": "Pin library versions and inspect Groovy as text without executing it.",
+    "source": "https://github.com/akin-ozer/cc-devops-skills/blob/276af751e659315aaf56d3ad13d7c26f4e72e28a/devops-skills-plugin/skills/jenkinsfile-validator/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "jenkinsfile-validator"
+  },
+  {
+    "id": "github-actions-validator",
+    "category": "DevOps & SRE",
+    "purpose": "Identify workflow triggers or dependencies that could skip required GitHub Actions jobs.",
+    "gate": "Compare job conditions against required checks without starting a workflow.",
+    "source": "https://github.com/akin-ozer/cc-devops-skills/blob/276af751e659315aaf56d3ad13d7c26f4e72e28a/devops-skills-plugin/skills/github-actions-validator/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "github-actions-validator"
+  },
+  {
+    "id": "azure-resource-visualizer",
+    "category": "Cloud Platforms",
+    "purpose": "Draw a dependency map from an Azure resource group inventory.",
+    "gate": "Identify inferred connections separately and mask tenant identifiers.",
+    "source": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/azure-resource-visualizer/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "azure-resource-visualizer"
+  },
+  {
+    "id": "azure-messaging",
+    "category": "Cloud Platforms",
+    "purpose": "Diagnose delayed or failed delivery in Service Bus and Event Hubs.",
+    "gate": "Check consumer group and retry settings without reading or replaying messages.",
+    "source": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/azure-messaging/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "azure-messaging"
+  },
+  {
+    "id": "azure-cloud-migrate",
+    "category": "Cloud Platforms",
+    "purpose": "Map workloads to potential Azure targets and list migration blockers.",
+    "gate": "Check runtime and dependency compatibility before recommending a target.",
+    "source": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/azure-cloud-migrate/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "azure-cloud-migrate"
+  },
+  {
+    "id": "azure-quotas",
+    "category": "Cloud Platforms",
+    "purpose": "Estimate regional Azure quota headroom for proposed workloads.",
+    "gate": "Confirm subscription, region and quota family. Never submit an increase request.",
+    "source": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/azure-quotas/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "azure-quotas"
+  },
+  {
+    "id": "azure-upgrade",
+    "category": "Cloud Platforms",
+    "purpose": "Identify compatibility blockers for an Azure hosting plan or SDK upgrade.",
+    "gate": "Verify source and target versions and document unsupported features.",
+    "source": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/azure-upgrade/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "azure-upgrade"
+  },
+  {
+    "id": "google-cloud-waf-sustainability",
+    "category": "Cloud Platforms",
+    "purpose": "Assess where a Google Cloud workload could reduce its environmental impact.",
+    "gate": "Label estimates and check residency constraints before suggesting regional changes.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/google-cloud-waf-sustainability/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "google-cloud-waf-sustainability"
+  },
+  {
+    "id": "hybrid-cloud-networking",
+    "category": "Cloud Platforms",
+    "purpose": "Map on-premises and cloud connectivity to find missing redundant paths.",
+    "gate": "Check return routes and overlapping network ranges from exported tables.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "hybrid-cloud-networking"
+  },
+  {
+    "id": "debugging-lambda-timeouts",
+    "category": "Cloud Platforms",
+    "purpose": "Explain Lambda timeouts using invocation timings and downstream latency.",
+    "gate": "Correlate request IDs with cold starts before attributing the delay.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/skills/specialized-skills/serverless-skills/debugging-lambda-timeouts/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "debugging-lambda-timeouts"
+  },
+  {
+    "id": "troubleshooting-s3-files",
+    "category": "Cloud Platforms",
+    "purpose": "Trace file synchronization discrepancies between S3 Files and backing objects.",
+    "gate": "Verify file system mapping and sync timestamps without reading file contents.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/skills/specialized-skills/storage-skills/troubleshooting-s3-files/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "troubleshooting-s3-files"
+  },
+  {
+    "id": "troubleshooting-efs",
+    "category": "Cloud Platforms",
+    "purpose": "Identify likely causes of slow EFS reads or failed mounts.",
+    "gate": "Compare throughput mode, credit history and mount target zone before diagnosis.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/skills/specialized-skills/storage-skills/troubleshooting-efs/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "troubleshooting-efs"
+  },
+  {
+    "id": "aws-network-monitoring",
+    "category": "Cloud Platforms",
+    "purpose": "Distinguish AWS network degradation from slow application processing.",
+    "gate": "Align network and workload metrics by path, region and time window.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/skills/specialized-skills/operations-skills/aws-network-monitoring/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "aws-network-monitoring"
+  },
+  {
+    "id": "arc-region-switch",
+    "category": "Cloud Platforms",
+    "purpose": "Identify weak points in an AWS regional failover sequence.",
+    "gate": "Check execution block dependencies against the recovery target without switching traffic.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/skills/specialized-skills/resilience-skills/arc-region-switch/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "arc-region-switch"
+  },
+  {
+    "id": "aws-step-functions",
+    "category": "Cloud Platforms",
+    "purpose": "Flag missing failure paths and unsafe retries in Step Functions definitions.",
+    "gate": "Check retry limits and task idempotency without invoking the state machine.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/skills/specialized-skills/serverless-skills/aws-step-functions/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "aws-step-functions"
+  },
+  {
+    "id": "resilience-hub-failure-mode-assessment",
+    "category": "Cloud Platforms",
+    "purpose": "Rank existing AWS Resilience Hub findings by likely disruption to critical services.",
+    "gate": "Confirm assessment date and application version. Leave finding states unchanged.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/skills/specialized-skills/resilience-skills/resilience-hub-failure-mode-assessment/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "resilience-hub-failure-mode-assessment"
+  },
+  {
+    "id": "google-cloud-storage-diagnostic",
+    "category": "Cloud Platforms",
+    "purpose": "Explain denied Cloud Storage requests from sanitized error and policy records.",
+    "gate": "Confirm the principal and exact denied operation. Never alter permissions.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/google-cloud-storage-diagnostic/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "google-cloud-storage-diagnostic"
+  },
+  {
+    "id": "google-cloud-release-radar",
+    "category": "Cloud Platforms",
+    "purpose": "Summarize Google Cloud releases and deprecations affecting the deployed product list.",
+    "gate": "Cite the release date and distinguish preview notices from enforced deadlines.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/google-cloud-release-radar/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "google-cloud-release-radar"
+  },
+  {
+    "id": "compute-mig-autoscaling-troubleshooting",
+    "category": "Cloud Platforms",
+    "purpose": "Find why a managed instance group failed to scale with demand.",
+    "gate": "Compare scaling signals with group limits, cooldowns and regional quota.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/compute-mig-autoscaling-troubleshooting/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "compute-mig-autoscaling-troubleshooting"
+  },
+  {
+    "id": "cloud-logging-finops",
+    "category": "FinOps & Governance",
+    "purpose": "Show which log streams and routing rules account for Google Cloud logging charges.",
+    "gate": "Reconcile billed bytes with bucket ingestion and identify duplicate routes.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/cloud-logging-finops/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "cloud-logging-finops"
+  },
+  {
+    "id": "cost-analysis",
+    "category": "FinOps & Governance",
+    "purpose": "Explain month-to-month changes in Azure invoices by service and resource group.",
+    "gate": "Align billing periods, currency, credits and amortization method.",
+    "source": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-cost/skills/cost-analysis/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "cost-analysis"
+  },
+  {
+    "id": "cost-governance",
+    "category": "FinOps & Governance",
+    "purpose": "Find Azure spending scopes with missing budgets or ineffective alerts.",
+    "gate": "Check inherited coverage and thresholds without creating or editing budgets.",
+    "source": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-cost/skills/cost-governance/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "cost-governance"
+  },
+  {
+    "id": "finops-cost-allocation",
+    "category": "FinOps & Governance",
+    "purpose": "Break down monthly Azure spend by owner and flag unallocated charges.",
+    "gate": "Reconcile owner totals and untagged costs against the same billing scope.",
+    "source": "https://github.com/Azure/sre-agent-plugins/blob/647dc2f4af5b36d5cd25717ac6a251871a456102/plugins/azure-finops/skills/finops-cost-allocation/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "finops-cost-allocation"
+  },
+  {
+    "id": "finops-cost-anomaly-detection",
+    "category": "FinOps & Governance",
+    "purpose": "Pinpoint daily Azure spend spikes and report the meters behind them.",
+    "gate": "Compare complete billing days and account for delayed charges before flagging anomalies.",
+    "source": "https://github.com/Azure/sre-agent-plugins/blob/647dc2f4af5b36d5cd25717ac6a251871a456102/plugins/azure-finops/skills/finops-cost-anomaly-detection/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "finops-cost-anomaly-detection"
+  },
+  {
+    "id": "finops-cost-vs-reliability",
+    "category": "FinOps & Governance",
+    "purpose": "Find high-cost Azure resources with recurring service health issues.",
+    "gate": "Match resource IDs and periods across billing and health data before ranking.",
+    "source": "https://github.com/Azure/sre-agent-plugins/blob/647dc2f4af5b36d5cd25717ac6a251871a456102/plugins/azure-finops/skills/finops-cost-vs-reliability/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "finops-cost-vs-reliability"
+  },
+  {
+    "id": "finops-for-ai",
+    "category": "FinOps & Governance",
+    "purpose": "Explain Azure AI costs by model, billing meter and resource.",
+    "gate": "Separate token fees from provisioned capacity and identify unattributed spend.",
+    "source": "https://github.com/Azure/sre-agent-plugins/blob/647dc2f4af5b36d5cd25717ac6a251871a456102/plugins/azure-finops/skills/finops-for-ai/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "finops-for-ai"
+  },
+  {
+    "id": "ad-creative",
+    "category": "Advertising & Measurement",
+    "purpose": "Develop ad variants that test different buyer problems, benefits and evidence.",
+    "gate": "Change one major element per variant and check copy against platform limits.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/ad-creative/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "ad-creative"
+  },
+  {
+    "id": "ab-test-planning",
+    "category": "Advertising & Measurement",
+    "purpose": "Specify a marketing experiment with a primary outcome, sample target and stopping rule.",
+    "gate": "Check baseline assumptions and define the decision rule before inspecting results.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/ab-testing/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "ab-testing"
+  },
+  {
+    "id": "conversion-tracking",
+    "category": "Advertising & Measurement",
+    "purpose": "Review an advertising event map for missing, duplicated or mislabelled conversions.",
+    "gate": "Check event identifiers across browser and server records using consented test data.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/conversion-tracking/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "conversion-tracking"
+  },
+  {
+    "id": "agent-platform-prompt-management",
+    "category": "AI & Machine Learning",
+    "purpose": "Organize and compare versions of managed AI prompts.",
+    "gate": "Redact secrets and test changed prompts before approving a new version.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/agent-platform-prompt-management/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "agent-platform-prompt-management"
+  },
+  {
+    "id": "agent-platform-model-registry",
+    "category": "AI & Machine Learning",
+    "purpose": "Track model versions and metadata in the Google Cloud model registry.",
+    "gate": "Allow listing by default and require approval for every model change.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/agent-platform-model-registry/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "agent-platform-model-registry"
+  },
+  {
+    "id": "huggingface-datasets",
+    "category": "AI & Machine Learning",
+    "purpose": "Inspect the size, splits and sample records of a Hugging Face dataset.",
+    "gate": "Verify the dataset license and privacy restrictions before downloading any rows.",
+    "source": "https://github.com/huggingface/skills/blob/a36995947892afcd42e27f168c9d9962f54ff273/skills/huggingface-datasets/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "huggingface-datasets"
+  },
+  {
+    "id": "huggingface-trackio",
+    "category": "AI & Machine Learning",
+    "purpose": "Compare training runs and chart model performance with Trackio.",
+    "gate": "Confirm matching datasets and metric definitions and keep logs private.",
+    "source": "https://github.com/huggingface/skills/blob/a36995947892afcd42e27f168c9d9962f54ff273/skills/huggingface-trackio/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "huggingface-trackio"
+  },
+  {
+    "id": "huggingface-vision-trainer",
+    "category": "AI & Machine Learning",
+    "purpose": "Adapt a vision model to classify, detect or segment objects in images.",
+    "gate": "Use licensed images and check that test examples are absent from training.",
+    "source": "https://github.com/huggingface/skills/blob/a36995947892afcd42e27f168c9d9962f54ff273/skills/huggingface-vision-trainer/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "huggingface-vision-trainer"
+  },
+  {
+    "id": "train-sentence-transformers",
+    "category": "AI & Machine Learning",
+    "purpose": "Tune a model to retrieve or rank texts by semantic relevance.",
+    "gate": "Compare against a baseline with held-out queries and reviewed relevance labels.",
+    "source": "https://github.com/huggingface/skills/blob/a36995947892afcd42e27f168c9d9962f54ff273/skills/train-sentence-transformers/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "train-sentence-transformers"
+  },
+  {
+    "id": "hf-mem",
+    "category": "AI & Machine Learning",
+    "purpose": "Estimate the GPU memory needed for a model and a target context length.",
+    "gate": "Record model revision, precision, batch size and overhead in the estimate.",
+    "source": "https://github.com/huggingface/skills/blob/a36995947892afcd42e27f168c9d9962f54ff273/skills/hf-mem/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "hf-mem"
+  },
+  {
+    "id": "google-agents-cli-eval",
+    "category": "AI Agents & Skills",
+    "purpose": "Evaluate agent responses against a set of expected behaviors.",
+    "gate": "Pin the model and test set and inspect disagreements with automated grades.",
+    "source": "https://github.com/google/agents-cli/blob/e03bee121cbfe5761964b3ddbdc1ac252f45b756/skills/google-agents-cli-eval/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "google-agents-cli-eval"
+  },
+  {
+    "id": "google-agents-cli-observability",
+    "category": "AI Agents & Skills",
+    "purpose": "Trace agent requests to uncover latency and token consumption.",
+    "gate": "Suppress private payloads and verify trace sampling before aggregating results.",
+    "source": "https://github.com/google/agents-cli/blob/e03bee121cbfe5761964b3ddbdc1ac252f45b756/skills/google-agents-cli-observability/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "google-agents-cli-observability"
+  },
+  {
+    "id": "skill-creator",
+    "category": "AI Agents & Skills",
+    "purpose": "Design and benchmark reusable agent skills against representative tasks.",
+    "gate": "Include false triggers and compare performance with the skill disabled.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "skill-creator"
+  },
+  {
+    "id": "agent-platform-rag-engine-management",
+    "category": "AI Agents & Skills",
+    "purpose": "Inspect a retrieval collection and test which evidence answers a question.",
+    "gate": "Check access boundaries and confirm retrieved passages support each answer.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/agent-platform-rag-engine-management/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "agent-platform-rag-engine-management"
+  },
+  {
+    "id": "agent-platform-access-audit",
+    "category": "AI Agents & Skills",
+    "purpose": "Review the resources agents accessed and the requests that policies blocked.",
+    "gate": "Limit audit queries to the approved project, identities and time period.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/agent-platform-access-audit/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "agent-platform-access-audit"
+  },
+  {
+    "id": "agent-platform-autorater-customization",
+    "category": "AI Agents & Skills",
+    "purpose": "Calibrate automated grading against expert judgments of agent behavior.",
+    "gate": "Reserve independent examples and measure agreement on borderline cases.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/agent-platform-autorater-customization/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "agent-platform-autorater-customization"
+  },
+  {
+    "id": "langchain-eval-engineering",
+    "category": "AI Agents & Skills",
+    "purpose": "Turn observed agent failures into reusable evaluation tasks.",
+    "gate": "Keep expected answers out of task inputs and validate scoring on known failures.",
+    "source": "https://github.com/langchain-ai/langchain-skills/blob/87f84f40e7d7954720e1fa7658054e7c3f8afd0f/skills/langchain-eval-engineering/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "langchain-eval-engineering"
+  },
+  {
+    "id": "langchain-agent-monitoring",
+    "category": "AI Agents & Skills",
+    "purpose": "Monitor the quality of deployed agents using sampled LangSmith runs.",
+    "gate": "Set minimum sample sizes and review alerts before intervening in production.",
+    "source": "https://github.com/langchain-ai/langchain-skills/blob/87f84f40e7d7954720e1fa7658054e7c3f8afd0f/skills/langchain-agent-monitoring/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "langchain-agent-monitoring"
+  },
+  {
+    "id": "api-and-interface-design",
+    "category": "APIs & Integrations",
+    "purpose": "Define service contracts, failure responses and compatibility rules.",
+    "gate": "Check existing consumers and add contract cases for supported versions.",
+    "source": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/api-and-interface-design/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "api-and-interface-design"
+  },
+  {
+    "id": "gdpr-data-handling",
+    "category": "Compliance & Privacy",
+    "purpose": "Check whether a proposed data rights workflow covers all relevant processing systems.",
+    "gate": "Use synthetic requests and have the privacy lead verify scope. Never delete data.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/hr-legal-compliance/skills/gdpr-data-handling/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "gdpr-data-handling"
+  },
+  {
+    "id": "pci-compliance",
+    "category": "Compliance & Privacy",
+    "purpose": "Map payment data flows and identify systems that may require PCI DSS review.",
+    "gate": "Use tokenized examples only. Route scope and compliance decisions to an assessor.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/payment-processing/skills/pci-compliance/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "pci-compliance"
+  },
+  {
+    "id": "assuredworkloads-environment-assessor",
+    "category": "Compliance & Privacy",
+    "purpose": "Identify gaps between Google Cloud resource locations and required data boundaries.",
+    "gate": "Check inherited policies and list unseen projects as unknown.",
+    "source": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/assuredworkloads-environment-assessor/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "assuredworkloads-environment-assessor"
+  },
+  {
+    "id": "privacy-engineering",
+    "category": "Compliance & Privacy",
+    "purpose": "Map personal data from collection through deletion and highlight lifecycle gaps.",
+    "gate": "Use field names and policy excerpts only. Record unknown retention periods.",
+    "source": "https://github.com/magnus919/agent-skills/blob/6308548cb7f53eacd5ab5feddd9e798e68457178/privacy-engineering/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "privacy-engineering"
+  },
+  {
+    "id": "compliance-iso27001",
+    "category": "Compliance & Privacy",
+    "purpose": "Identify gaps between an ISO 27001 control inventory and documented risk treatment.",
+    "gate": "Confirm scope and edition with the control owner. Do not claim certification.",
+    "source": "https://github.com/magnus919/agent-skills/blob/6308548cb7f53eacd5ab5feddd9e798e68457178/compliance-iso27001/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "compliance-iso27001"
+  },
+  {
+    "id": "compliance-ccpa",
+    "category": "Compliance & Privacy",
+    "purpose": "Map California privacy opt-out requests to the systems and partners that receive them.",
+    "gate": "Verify applicability with counsel and keep consent settings unchanged.",
+    "source": "https://github.com/magnus919/agent-skills/blob/6308548cb7f53eacd5ab5feddd9e798e68457178/compliance-ccpa/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "compliance-ccpa"
+  },
+  {
+    "id": "compliance-iso22301",
+    "category": "Compliance & Privacy",
+    "purpose": "Identify continuity gaps for critical services and supplier outages.",
+    "gate": "Compare recovery objectives to dated exercise records without initiating a drill.",
+    "source": "https://github.com/magnus919/agent-skills/blob/6308548cb7f53eacd5ab5feddd9e798e68457178/compliance-iso22301/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "compliance-iso22301"
+  },
+  {
+    "id": "copywriting",
+    "category": "Content & Editorial",
+    "purpose": "Draft a product page with a clear promise, supporting evidence and next step.",
+    "gate": "Check that the headline, body and call to action describe the same available offer.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/copywriting/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "copywriting"
+  },
+  {
+    "id": "content-strategy",
+    "category": "Content & Editorial",
+    "purpose": "Prioritize editorial topics by audience demand, business value and existing coverage.",
+    "gate": "Check for duplicate search intent and cite the evidence behind each priority.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/content-strategy/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "content-strategy"
+  },
+  {
+    "id": "copy-editing",
+    "category": "Content & Editorial",
+    "purpose": "Tighten an existing marketing draft and explain material edits to meaning or tone.",
+    "gate": "Preserve approved disclaimers, quotations, numbers and product names.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/copy-editing/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "copy-editing"
+  },
+  {
+    "id": "social-content-planner",
+    "category": "Content & Editorial",
+    "purpose": "Adapt a campaign into a calendar of channel-specific organic posts.",
+    "gate": "Check platform limits, media rights and accessibility text before editorial review.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/social/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "social"
+  },
+  {
+    "id": "internal-comms",
+    "category": "Content & Editorial",
+    "purpose": "Draft an internal announcement tailored to the affected teams.",
+    "gate": "Check dates, audience and sensitive details before any distribution.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/internal-comms/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "internal-comms"
+  },
+  {
+    "id": "data-visualization",
+    "category": "Data & Analytics",
+    "purpose": "Choose and produce charts that reveal the relevant comparison.",
+    "gate": "Check units, scales, accessible labels and source totals before sharing.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/data-visualization/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "data-visualization"
+  },
+  {
+    "id": "build-dashboard",
+    "category": "Data & Analytics",
+    "purpose": "Assemble a dashboard with interactive views of related measures.",
+    "gate": "Test filter combinations and remove confidential raw data from shared files.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/build-dashboard/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "build-dashboard"
+  },
+  {
+    "id": "explore-data",
+    "category": "Data & Analytics",
+    "purpose": "Profile a new dataset for structure, gaps and unusual values.",
+    "gate": "Confirm each row's meaning and report missing values by field.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/explore-data/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "explore-data"
+  },
+  {
+    "id": "statistical-analysis",
+    "category": "Data & Analytics",
+    "purpose": "Select and apply statistical methods to assess patterns in a dataset.",
+    "gate": "Check sampling assumptions, effect size and uncertainty before drawing conclusions.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/statistical-analysis/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "statistical-analysis"
+  },
+  {
+    "id": "validate-data",
+    "category": "Data & Analytics",
+    "purpose": "Audit an analysis for errors before someone relies on its conclusions.",
+    "gate": "Recompute key totals independently and verify filters against the original question.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/validate-data/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "validate-data"
+  },
+  {
+    "id": "cohort-analysis",
+    "category": "Data & Analytics",
+    "purpose": "Compare how different groups of users return over time.",
+    "gate": "Use a common entry event and exclude incomplete observation windows.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-data-analytics/skills/cohort-analysis/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "cohort-analysis"
+  },
+  {
+    "id": "ab-test-analysis",
+    "category": "Data & Analytics",
+    "purpose": "Assess whether an experiment produced a meaningful change in outcomes.",
+    "gate": "Verify randomization, sample balance and the original success criterion.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-data-analytics/skills/ab-test-analysis/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "ab-test-analysis"
+  },
+  {
+    "id": "answering-natural-language-questions-with-dbt",
+    "category": "Data & Analytics",
+    "purpose": "Answer an analytics question using the organization's dbt models.",
+    "gate": "Use approved read-only views and cap scan costs before running a query.",
+    "source": "https://github.com/dbt-labs/dbt-agent-skills/blob/b8facde20b7a92c40ce3e6b86b71c4b92aa44040/skills/dbt/skills/answering-natural-language-questions-with-dbt/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "answering-natural-language-questions-with-dbt"
+  },
+  {
+    "id": "build-metric-tree",
+    "category": "Data & Analytics",
+    "purpose": "Break a top-level performance measure into quantifiable drivers.",
+    "gate": "Verify that the component formulas reconcile with the original measure.",
+    "source": "https://github.com/amplitude/builder-skills/blob/51838c2d85560466d1bbc174ea0e645bb9c44ea9/growth-skills/skills/build-metric-tree/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "build-metric-tree"
+  },
+  {
+    "id": "diagnose-activation",
+    "category": "Data & Analytics",
+    "purpose": "Locate the onboarding steps where new users stop progressing.",
+    "gate": "Validate event order and remove test accounts before comparing drop-off rates.",
+    "source": "https://github.com/amplitude/builder-skills/blob/51838c2d85560466d1bbc174ea0e645bb9c44ea9/growth-skills/skills/diagnose-activation/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "diagnose-activation"
+  },
+  {
+    "id": "postgresql-table-design",
+    "category": "Databases & Data Engineering",
+    "purpose": "Draft a relational schema with types, keys and index choices.",
+    "gate": "Check query patterns, constraints and migration cost on representative data.",
+    "source": "https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/database-design/skills/postgresql-table-design/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "postgresql-table-design"
+  },
+  {
+    "id": "animation-vocabulary",
+    "category": "Design & UX",
+    "purpose": "Translate an imprecise motion request into an animation brief.",
+    "gate": "Confirm the intended movement and provide a reduced-motion alternative.",
+    "source": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/animation-vocabulary/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "animation-vocabulary"
+  },
+  {
+    "id": "break-ui",
+    "category": "Design & UX",
+    "purpose": "Stress-test interface layouts with long text and difficult content.",
+    "gate": "Use synthetic extremes across small screens, zoom levels and locales.",
+    "source": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/break-ui/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "break-ui"
+  },
+  {
+    "id": "enhance-prompt",
+    "category": "Design & UX",
+    "purpose": "Turn a rough interface idea into a precise brief for Stitch.",
+    "gate": "Check screen states, viewport and constraints before submitting a prompt.",
+    "source": "https://github.com/google-labs-code/stitch-skills/blob/5f0a59a4b58fd4e1eac60b95447bfb8005412902/plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "enhance-prompt"
+  },
+  {
+    "id": "design-critique",
+    "category": "Design & UX",
+    "purpose": "Evaluate how well a design guides users through their main task.",
+    "gate": "Tie each issue to a screen, user goal and testable improvement.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/design-critique/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "design-critique"
+  },
+  {
+    "id": "figma-generate-design",
+    "category": "Design & UX",
+    "purpose": "Compose a Figma screen with components from an existing design library.",
+    "gate": "Verify the target file and library versions before making edits in a draft.",
+    "source": "https://github.com/figma/mcp-server-guide/blob/e72fb1f3551281c6e044c1fc6fcdb7e70317ff1e/skills/figma-generate-design/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "figma-generate-design"
+  },
+  {
+    "id": "ux-copy",
+    "category": "Design & UX",
+    "purpose": "Improve buttons, prompts and error messages so users know what to do.",
+    "gate": "Test copy in context for space, localization and recovery instructions.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/ux-copy/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "ux-copy"
+  },
+  {
+    "id": "design-system",
+    "category": "Design & UX",
+    "purpose": "Find inconsistent components and missing guidance in a design system.",
+    "gate": "Compare against the current published library before recommending consolidation.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/design-system/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "design-system"
+  },
+  {
+    "id": "accessibility-review",
+    "category": "Design & UX",
+    "purpose": "Identify accessibility barriers in a proposed interface.",
+    "gate": "Record the applicable criterion and reserve keyboard checks for a working build.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/accessibility-review/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "accessibility-review"
+  },
+  {
+    "id": "design-handoff",
+    "category": "Design & UX",
+    "purpose": "Prepare a design handoff covering layout, interaction and component states.",
+    "gate": "Confirm breakpoints, error states and loading behavior with the designer.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/design-handoff/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "design-handoff"
+  },
+  {
+    "id": "figma-add-prototyping",
+    "category": "Design & UX",
+    "purpose": "Connect Figma frames into a clickable user journey.",
+    "gate": "Check every transition and return path in a duplicate before sharing.",
+    "source": "https://github.com/figma/mcp-server-guide/blob/e72fb1f3551281c6e044c1fc6fcdb7e70317ff1e/skills/figma-add-prototyping/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "figma-add-prototyping"
+  },
+  {
+    "id": "handoff",
+    "category": "Developer Workflow",
+    "purpose": "Prepare a concise session handoff that another engineer can resume.",
+    "gate": "Record branch, current changes, failed checks and the next verifiable action.",
+    "source": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/productivity/handoff/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "handoff"
+  },
+  {
+    "id": "systematic-debugging",
+    "category": "Developer Workflow",
+    "purpose": "Isolate the cause of a reproducible failure before proposing a fix.",
+    "gate": "Record the smallest reproduction and test the competing explanation.",
+    "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "systematic-debugging"
+  },
+  {
+    "id": "receiving-code-review",
+    "category": "Developer Workflow",
+    "purpose": "Evaluate review feedback against the behavior of the code.",
+    "gate": "Reproduce the concern and explain any unresolved disagreement with evidence.",
+    "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "receiving-code-review"
+  },
+  {
+    "id": "code-review-and-quality",
+    "category": "Developer Workflow",
+    "purpose": "Review a proposed change for correctness and maintainability.",
+    "gate": "Cite changed lines, impact and a reproducible failing test where available.",
+    "source": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "code-review-and-quality"
+  },
+  {
+    "id": "code-simplification",
+    "category": "Developer Workflow",
+    "purpose": "Find ways to simplify complex code while preserving behavior.",
+    "gate": "Compare outputs and edge cases against the current tests.",
+    "source": "https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-simplification/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "code-simplification"
+  },
+  {
+    "id": "pr-writer",
+    "category": "Developer Workflow",
+    "purpose": "Draft a pull request summary from a change set.",
+    "gate": "Compare the summary with the actual diff and cite test evidence.",
+    "source": "https://github.com/getsentry/skills/blob/6bc9c0e69772c3511c424a063e78f396566927dd/skills/pr-writer/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "pr-writer"
+  },
+  {
+    "id": "presentation-builder",
+    "category": "Documents & Presentations",
+    "purpose": "Turn approved content into a reviewable presentation.",
+    "gate": "Check every slide for overlap, source accuracy and missing fonts.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/pptx/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "pptx"
+  },
+  {
+    "id": "pdf-extraction",
+    "category": "Documents & Presentations",
+    "purpose": "Extract or organize information from PDF documents.",
+    "gate": "Check extracted values against pages and flag uncertain OCR.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/pdf/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "pdf"
+  },
+  {
+    "id": "word-document-editor",
+    "category": "Documents & Presentations",
+    "purpose": "Prepare or revise a Word document while preserving its structure.",
+    "gate": "Compare rendered pages, tracked revisions and numbering against the source.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/docx/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "docx"
+  },
+  {
+    "id": "spreadsheet-model-builder",
+    "category": "Documents & Presentations",
+    "purpose": "Prepare a spreadsheet model with auditable calculations.",
+    "gate": "Recalculate formulas and check key totals against the input files.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/xlsx/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "xlsx"
+  },
+  {
+    "id": "doc-coauthoring",
+    "category": "Documents & Presentations",
+    "purpose": "Develop a decision document through a structured review cycle.",
+    "gate": "Test whether a reader can identify the decision, owner and open questions.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/doc-coauthoring/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "doc-coauthoring"
+  },
+  {
+    "id": "recipe-compare-sheet-tabs",
+    "category": "Documents & Presentations",
+    "purpose": "Find discrepancies between two spreadsheet tabs.",
+    "gate": "Confirm row keys, duplicates and differences between formulas and displayed values.",
+    "source": "https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/recipe-compare-sheet-tabs/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "recipe-compare-sheet-tabs"
+  },
+  {
+    "id": "amazon-product-research",
+    "category": "E-commerce & Retail",
+    "purpose": "Assess a potential marketplace product using demand, competition and cost evidence.",
+    "gate": "Use dated market exports and separate estimated demand from observed sales.",
+    "source": "https://github.com/nexscope-ai/Amazon-Skills/blob/2bcb8cb019cfac6a1e420b11f86209df5ea47686/amazon-product-research/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "amazon-product-research"
+  },
+  {
+    "id": "product-description-generator",
+    "category": "E-commerce & Retail",
+    "purpose": "Draft consistent catalogue descriptions from verified product attributes and use cases.",
+    "gate": "Reject unsupported material claims and confirm measurements for each variant.",
+    "source": "https://github.com/nexscope-ai/eCommerce-Skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/product-description-generator/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "product-description-generator"
+  },
+  {
+    "id": "ecommerce-checkout-optimization",
+    "category": "E-commerce & Retail",
+    "purpose": "Locate checkout drop-offs by step and recommend fixes to payment or delivery friction.",
+    "gate": "Check mobile and desktop separately and distinguish payment errors from voluntary exits.",
+    "source": "https://github.com/nexscope-ai/eCommerce-Skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/ecommerce-checkout-optimization/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "ecommerce-checkout-optimization"
+  },
+  {
+    "id": "ecommerce-returns-management",
+    "category": "E-commerce & Retail",
+    "purpose": "Compare return reasons across products and propose changes to packaging or fulfilment.",
+    "gate": "Use delivered units as the denominator and separate defects from buyer preference.",
+    "source": "https://github.com/nexscope-ai/eCommerce-Skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/ecommerce-returns-management/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "ecommerce-returns-management"
+  },
+  {
+    "id": "google-shopping-optimization",
+    "category": "E-commerce & Retail",
+    "purpose": "Review a merchant feed for missing attributes and inconsistent price or stock details.",
+    "gate": "Reconcile item IDs, currency and availability against the same dated catalogue export.",
+    "source": "https://github.com/nexscope-ai/eCommerce-Skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/google-shopping-optimization/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "google-shopping-optimization"
+  },
+  {
+    "id": "ecommerce-shipping-rates",
+    "category": "E-commerce & Retail",
+    "purpose": "Compare carrier quotes and delivery times for representative order profiles.",
+    "gate": "Include dimensional weight, fuel surcharges and remote-area fees for each route.",
+    "source": "https://github.com/nexscope-ai/eCommerce-Skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/ecommerce-shipping-rates/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "ecommerce-shipping-rates"
+  },
+  {
+    "id": "shopify-loyalty-program",
+    "category": "E-commerce & Retail",
+    "purpose": "Model a loyalty programme with reward tiers, redemption options and expected cost.",
+    "gate": "Test earnings and redemption limits on returns, exchanges and discounted orders.",
+    "source": "https://github.com/nexscope-ai/eCommerce-Skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/shopify-loyalty-program/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "shopify-loyalty-program"
+  },
+  {
+    "id": "amazon-fba-calculator",
+    "category": "E-commerce & Retail",
+    "purpose": "Estimate unit profit after Amazon fulfilment fees, storage and selling costs.",
+    "gate": "Check package dimensions, fee region and the effective date of the fee schedule.",
+    "source": "https://github.com/nexscope-ai/Amazon-Skills/blob/2bcb8cb019cfac6a1e420b11f86209df5ea47686/amazon-fba-calculator/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "amazon-fba-calculator"
+  },
+  {
+    "id": "amazon-negative-keywords",
+    "category": "E-commerce & Retail",
+    "purpose": "Identify search terms that waste marketplace ad spend and suggest exclusions.",
+    "gate": "Require enough clicks and a complete conversion window before recommending exclusions.",
+    "source": "https://github.com/nexscope-ai/Amazon-Skills/blob/2bcb8cb019cfac6a1e420b11f86209df5ea47686/amazon-negative-keywords/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "amazon-negative-keywords"
+  },
+  {
+    "id": "shopify-migration",
+    "category": "E-commerce & Retail",
+    "purpose": "Map products, customer records and redirects for a proposed move to Shopify.",
+    "gate": "Reconcile source and target counts on a sample and identify fields that cannot transfer.",
+    "source": "https://github.com/nexscope-ai/eCommerce-Skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/shopify-migration/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "shopify-migration"
+  },
+  {
+    "id": "shopify-wholesale-channel",
+    "category": "E-commerce & Retail",
+    "purpose": "Draft a wholesale catalogue with buyer tiers, volume breaks and minimum order values.",
+    "gate": "Check tier margins and prevent wholesale terms from leaking into retail pricing.",
+    "source": "https://github.com/nexscope-ai/eCommerce-Skills/blob/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/shopify-wholesale-channel/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "shopify-wholesale-channel"
+  },
+  {
+    "id": "amazon-fba-prep",
+    "category": "E-commerce & Retail",
+    "purpose": "Draft a warehouse checklist for packing, labelling and shipping a product to Amazon.",
+    "gate": "Verify item dimensions, handling rules and barcode requirements for each SKU.",
+    "source": "https://github.com/nexscope-ai/Amazon-Skills/blob/2bcb8cb019cfac6a1e420b11f86209df5ea47686/amazon-fba-prep/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "amazon-fba-prep"
+  },
+  {
+    "id": "amazon-seasonal-planning",
+    "category": "E-commerce & Retail",
+    "purpose": "Build a seasonal marketplace calendar with stock deadlines and promotional windows.",
+    "gate": "Check supplier lead times against inbound shipment cutoffs and peak demand dates.",
+    "source": "https://github.com/nexscope-ai/Amazon-Skills/blob/2bcb8cb019cfac6a1e420b11f86209df5ea47686/amazon-seasonal-planning/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "amazon-seasonal-planning"
+  },
+  {
+    "id": "amazon-variation-strategy",
+    "category": "E-commerce & Retail",
+    "purpose": "Plan which product variants should share a listing and which require separate pages.",
+    "gate": "Check permitted variation themes for the category and flag incompatible products.",
+    "source": "https://github.com/nexscope-ai/Amazon-Skills/blob/2bcb8cb019cfac6a1e420b11f86209df5ea47686/amazon-variation-strategy/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "amazon-variation-strategy"
+  },
+  {
+    "id": "concept-tutor",
+    "category": "Education & Training",
+    "purpose": "Teach a new topic through a sequence of practical learning sessions.",
+    "gate": "Confirm the learner's goal and get consent before storing progress.",
+    "source": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/productivity/teach/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "teach"
+  },
+  {
+    "id": "academy-guide",
+    "category": "Education & Training",
+    "purpose": "Recommend Claude Academy training matched to a specific user question.",
+    "gate": "Verify course availability and that the lesson covers the requested feature.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/academy-guide/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "academy-guide"
+  },
+  {
+    "id": "lesson-generator",
+    "category": "Education & Training",
+    "purpose": "Build a self-paced course with linked lessons, practice and quizzes.",
+    "gate": "Map every assessment to a learning goal and verify the answer key.",
+    "source": "https://github.com/dair-ai/dair-academy-plugins/blob/0abffdcb374644c77b2aabf02f694e15f85ebc16/plugins/lesson-generator/skills/lesson-generator/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "lesson-generator"
+  },
+  {
+    "id": "youtube-notetaker",
+    "category": "Education & Training",
+    "purpose": "Convert a recorded talk into study notes linked to exact moments.",
+    "gate": "Use permitted source material and spot-check timestamps against the recording.",
+    "source": "https://github.com/dair-ai/dair-academy-plugins/blob/0abffdcb374644c77b2aabf02f694e15f85ebc16/plugins/youtube-notetaker/skills/youtube-notetaker/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "youtube-notetaker"
+  },
+  {
+    "id": "financial-statements",
+    "category": "Finance & Accounting",
+    "purpose": "Build a draft reporting package from an approved trial balance.",
+    "gate": "Check balance sheet equality and trace every subtotal to source accounts.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/financial-statements/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "financial-statements"
+  },
+  {
+    "id": "reconciliation",
+    "category": "Finance & Accounting",
+    "purpose": "Compare ledger balances with independent statements and list open items.",
+    "gate": "Tie both totals to source records and preserve unexplained differences.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/reconciliation/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "reconciliation"
+  },
+  {
+    "id": "variance-analysis",
+    "category": "Finance & Accounting",
+    "purpose": "Explain actual versus budget differences by cost driver.",
+    "gate": "Recompute totals and show residual variance with currency and period.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/variance-analysis/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "variance-analysis"
+  },
+  {
+    "id": "audit-support",
+    "category": "Finance & Accounting",
+    "purpose": "Organize audit requests and identify missing supporting records.",
+    "gate": "Reconcile the sample list to evidence IDs and redact restricted data.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/audit-support/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "audit-support"
+  },
+  {
+    "id": "close-management",
+    "category": "Finance & Accounting",
+    "purpose": "Prepare the month-end checklist and highlight outstanding dependencies.",
+    "gate": "Match entity, accounting period and the approved close calendar.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/close-management/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "close-management"
+  },
+  {
+    "id": "journal-entry-prep",
+    "category": "Finance & Accounting",
+    "purpose": "Draft a proposed journal with line items and evidence for review.",
+    "gate": "Require balanced entries, valid accounts and a reviewer before posting.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/finance/skills/journal-entry-prep/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "journal-entry-prep"
+  },
+  {
+    "id": "three-statement-model",
+    "category": "Finance & Accounting",
+    "purpose": "Connect projected income, cash flow and balance sheet movements.",
+    "gate": "Check the cash bridge and balance sheet under each scenario.",
+    "source": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/3-statement-model/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "3-statement-model"
+  },
+  {
+    "id": "accrual-schedule",
+    "category": "Finance & Accounting",
+    "purpose": "Organize recurring accruals and expected reversals for review.",
+    "gate": "Match supporting invoices and flag duplicates across periods.",
+    "source": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/fund-admin/skills/accrual-schedule/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "accrual-schedule"
+  },
+  {
+    "id": "saas-metrics-coach",
+    "category": "Finance & Accounting",
+    "purpose": "Reconcile subscription metrics and explain recurring revenue movements.",
+    "gate": "State cohort rules and verify starting revenue plus movements equals ending revenue.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/finance/skills/saas-metrics-coach/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "saas-metrics-coach"
+  },
+  {
+    "id": "interview-prep",
+    "category": "HR & Recruiting",
+    "purpose": "Create job-specific interview questions and scoring anchors.",
+    "gate": "Test for consistent criteria across candidates and exclude protected attributes.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/interview-prep/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "interview-prep"
+  },
+  {
+    "id": "org-planning",
+    "category": "HR & Recruiting",
+    "purpose": "Compare team structures against planned headcount and business needs.",
+    "gate": "Reconcile approved openings and label hypothetical reporting lines.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/org-planning/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "org-planning"
+  },
+  {
+    "id": "recruiting-pipeline",
+    "category": "HR & Recruiting",
+    "purpose": "Show where applicants stall across recruiting stages.",
+    "gate": "Deduplicate applications and show counts without ranking individuals.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/recruiting-pipeline/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "recruiting-pipeline"
+  },
+  {
+    "id": "employee-onboarding",
+    "category": "HR & Recruiting",
+    "purpose": "Prepare a role-specific onboarding plan with a first-week checklist.",
+    "gate": "Confirm manager, location and start date without provisioning accounts.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/onboarding/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "onboarding"
+  },
+  {
+    "id": "policy-lookup",
+    "category": "HR & Recruiting",
+    "purpose": "Answer staff policy questions with the governing handbook section.",
+    "gate": "Check version, jurisdiction and effective date before quoting the rule.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/policy-lookup/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "policy-lookup"
+  },
+  {
+    "id": "people-report",
+    "category": "HR & Recruiting",
+    "purpose": "Summarize workforce trends from de-identified HR exports.",
+    "gate": "Suppress small groups and check that headcount matches the reporting date.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources/skills/people-report/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "people-report"
+  },
+  {
+    "id": "terraform-style-guide",
+    "category": "Infrastructure as Code",
+    "purpose": "Report inconsistent naming and layout across Terraform modules.",
+    "gate": "Cite file and line for each issue and keep formatting suggestions unapplied.",
+    "source": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/terraform-style-guide/SKILL.md",
+    "repo_license": "MPL-2.0",
+    "upstream": "terraform-style-guide"
+  },
+  {
+    "id": "aws-cloudformation",
+    "category": "Infrastructure as Code",
+    "purpose": "Identify invalid dependencies and properties in CloudFormation templates.",
+    "gate": "Use regional resource schemas and leave unresolved macros marked unknown.",
+    "source": "https://github.com/aws/agent-toolkit-for-aws/blob/554ab0a7d67c5f12181c09873c1cf19afa3b270a/plugins/aws-core/skills/aws-cloudformation/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "aws-cloudformation"
+  },
+  {
+    "id": "terraform-test",
+    "category": "Infrastructure as Code",
+    "purpose": "Identify missing Terraform test cases for module inputs and expected outputs.",
+    "gate": "Inspect mock coverage and avoid test runs that might provision resources.",
+    "source": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/terraform-test/SKILL.md",
+    "repo_license": "MPL-2.0",
+    "upstream": "terraform-test"
+  },
+  {
+    "id": "refactor-module",
+    "category": "Infrastructure as Code",
+    "purpose": "Propose module boundaries for a large Terraform configuration.",
+    "gate": "Map current resource addresses to proposed modules without moving state.",
+    "source": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/refactor-module/SKILL.md",
+    "repo_license": "MPL-2.0",
+    "upstream": "refactor-module"
+  },
+  {
+    "id": "terraform-stacks",
+    "category": "Infrastructure as Code",
+    "purpose": "Review Terraform Stacks for inconsistent deployment inputs and component references.",
+    "gate": "Check variable types and dependency ordering for each environment.",
+    "source": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/terraform-stacks/SKILL.md",
+    "repo_license": "MPL-2.0",
+    "upstream": "terraform-stacks"
+  },
+  {
+    "id": "terraform-search-import",
+    "category": "Infrastructure as Code",
+    "purpose": "Find unmanaged resources by comparing a cloud inventory with Terraform state metadata.",
+    "gate": "Use redacted identifiers and flag ambiguous matches. Never import resources.",
+    "source": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/terraform-search-import/SKILL.md",
+    "repo_license": "MPL-2.0",
+    "upstream": "terraform-search-import"
+  },
+  {
+    "id": "ansible-validator",
+    "category": "Infrastructure as Code",
+    "purpose": "Review Ansible playbooks for invalid tasks and mismatched inventory groups.",
+    "gate": "Use a sanitized inventory and static checks only. Never contact managed hosts.",
+    "source": "https://github.com/akin-ozer/cc-devops-skills/blob/276af751e659315aaf56d3ad13d7c26f4e72e28a/devops-skills-plugin/skills/ansible-validator/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "ansible-validator"
+  },
+  {
+    "id": "terragrunt-validator",
+    "category": "Infrastructure as Code",
+    "purpose": "Map Terragrunt include and dependency chains to find invalid stack references.",
+    "gate": "Do not evaluate hooks or run_cmd expressions. Flag unresolved paths.",
+    "source": "https://github.com/akin-ozer/cc-devops-skills/blob/276af751e659315aaf56d3ad13d7c26f4e72e28a/devops-skills-plugin/skills/terragrunt-validator/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "terragrunt-validator"
+  },
+  {
+    "id": "legal-risk-assessment",
+    "category": "Legal",
+    "purpose": "Summarize exposure, impact and review options for a legal issue.",
+    "gate": "Separate stated facts from assumptions and flag missing jurisdictions.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/legal-risk-assessment/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "legal-risk-assessment"
+  },
+  {
+    "id": "review-contract",
+    "category": "Legal",
+    "purpose": "Compare contract clauses with the approved negotiation position.",
+    "gate": "Cite clause numbers and route deviations to counsel.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/review-contract/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "review-contract"
+  },
+  {
+    "id": "legal-response",
+    "category": "Legal",
+    "purpose": "Draft an internal reply to a recurring legal intake question.",
+    "gate": "Use only approved wording and hold for counsel review.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/legal-response/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "legal-response"
+  },
+  {
+    "id": "triage-nda",
+    "category": "Legal",
+    "purpose": "Identify NDA terms that require legal review.",
+    "gate": "Check mutuality, duration and governing law against the current playbook.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/triage-nda/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "triage-nda"
+  },
+  {
+    "id": "vendor-check",
+    "category": "Legal",
+    "purpose": "Check a prospective vendor against legal onboarding requirements.",
+    "gate": "Record missing agreements and retain a link to each supporting document.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/vendor-check/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "vendor-check"
+  },
+  {
+    "id": "vercel-react-native-skills",
+    "category": "Mobile Development",
+    "purpose": "Review React Native list rendering and mobile responsiveness.",
+    "gate": "Compare on-device traces across relevant OS versions.",
+    "source": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-native-skills/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "vercel-react-native-skills"
+  },
+  {
+    "id": "risk-assessment",
+    "category": "Operations & Procurement",
+    "purpose": "Maintain an operational risk register with mitigations and owners.",
+    "gate": "Separate likelihood from impact and confirm proposed owners.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/risk-assessment/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "risk-assessment"
+  },
+  {
+    "id": "process-optimization",
+    "category": "Operations & Procurement",
+    "purpose": "Identify process delays and compare proposed improvements.",
+    "gate": "Use measured baseline times and disclose costs shifted to other teams.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/process-optimization/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "process-optimization"
+  },
+  {
+    "id": "process-doc",
+    "category": "Operations & Procurement",
+    "purpose": "Convert an observed process into an operating procedure.",
+    "gate": "Ask a second operator to follow the steps using a sample case.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/process-doc/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "process-doc"
+  },
+  {
+    "id": "vendor-review",
+    "category": "Operations & Procurement",
+    "purpose": "Compare supplier reliability against service commitments.",
+    "gate": "Use contractual SLA definitions and flag incomplete reporting periods.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/vendor-review/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "vendor-review"
+  },
+  {
+    "id": "capacity-plan",
+    "category": "Operations & Procurement",
+    "purpose": "Estimate whether available capacity covers projected workload.",
+    "gate": "Confirm time units, leave and utilization assumptions.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/capacity-plan/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "capacity-plan"
+  },
+  {
+    "id": "change-request",
+    "category": "Operations & Procurement",
+    "purpose": "Prepare an operational change proposal with impacts and dependencies.",
+    "gate": "Document rollback, affected teams and approval authority before scheduling.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/change-request/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "change-request"
+  },
+  {
+    "id": "procurement-optimizer",
+    "category": "Operations & Procurement",
+    "purpose": "Identify procurement savings and consolidation opportunities.",
+    "gate": "Compare equivalent terms and exclude one-time savings from recurring totals.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/business-operations/skills/procurement-optimizer/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "procurement-optimizer"
+  },
+  {
+    "id": "co-marketing",
+    "category": "Partnerships",
+    "purpose": "Draft a joint campaign brief with shared goals, responsibilities and audience benefits.",
+    "gate": "Require approval from both brands before sharing assets or audience data.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/co-marketing/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "co-marketing"
+  },
+  {
+    "id": "referral-program",
+    "category": "Partnerships",
+    "purpose": "Design a referral programme with reward conditions, qualification rules and cost limits.",
+    "gate": "Model duplicate referrals, self-referrals and refunds before setting reward values.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/referrals/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "referrals"
+  },
+  {
+    "id": "channel-economics",
+    "category": "Partnerships",
+    "purpose": "Compare margin and cost to serve for direct, reseller and referral channels.",
+    "gate": "Include rebates and shared support costs using consistent allocation rules.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/commercial/skills/channel-economics/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "channel-economics"
+  },
+  {
+    "id": "partnerships-architect",
+    "category": "Partnerships",
+    "purpose": "Evaluate whether a candidate fits a referral, reseller or embedded partner model.",
+    "gate": "Check sales conflicts and assign responsibility for onboarding and support.",
+    "source": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/commercial/skills/partnerships-architect/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "partnerships-architect"
+  },
+  {
+    "id": "partner-channel-operations",
+    "category": "Partnerships",
+    "purpose": "Outline partner onboarding, deal registration and rules for resolving ownership conflicts.",
+    "gate": "Test what happens when two partners claim the same opportunity.",
+    "source": "https://github.com/swan-gtm/gtm-skills/blob/0aeac257a13863773e08a7399460cdb8d3cfd092/skills/rutger-katz/partner-channel-operations/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "partner-channel-operations"
+  },
+  {
+    "id": "stripe-best-practices",
+    "category": "Payments & Billing",
+    "purpose": "Review payments integration choices against provider guidance.",
+    "gate": "Confirm API version, duplicate event handling and test-mode isolation.",
+    "source": "https://github.com/stripe/ai/blob/335fe82ee80360ef58431ed621446dcc5ecad105/skills/stripe-best-practices/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "stripe-best-practices"
+  },
+  {
+    "id": "pre-mortem",
+    "category": "Product Management",
+    "purpose": "Anticipate likely launch failures and name ways to catch them early.",
+    "gate": "Ask owners to confirm warning signs and responses before assigning work.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/pre-mortem/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "pre-mortem"
+  },
+  {
+    "id": "outcome-roadmap",
+    "category": "Product Management",
+    "purpose": "Reframe a roadmap around measurable changes in user behavior.",
+    "gate": "Require a baseline and a target for each outcome before revising milestones.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/outcome-roadmap/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "outcome-roadmap"
+  },
+  {
+    "id": "prioritization-frameworks",
+    "category": "Product Management",
+    "purpose": "Choose a prioritization method suited to the available product evidence.",
+    "gate": "Reject scoring methods whose required inputs are missing.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/prioritization-frameworks/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "prioritization-frameworks"
+  },
+  {
+    "id": "product-strategy",
+    "category": "Product Management",
+    "purpose": "Set out the product choices, tradeoffs and capabilities needed to compete.",
+    "gate": "Check proposed choices against current constraints and explicit exclusions.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/product-strategy/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "product-strategy"
+  },
+  {
+    "id": "user-stories",
+    "category": "Product Management",
+    "purpose": "Convert feature requests into user stories with acceptance criteria.",
+    "gate": "Check each story against a real user need and one observable completion test.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/user-stories/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "user-stories"
+  },
+  {
+    "id": "opportunity-solution-tree",
+    "category": "Product Management",
+    "purpose": "Map a product outcome to user needs, possible solutions and tests.",
+    "gate": "Tie each need to an observation and label untested solution ideas.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/opportunity-solution-tree/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "opportunity-solution-tree"
+  },
+  {
+    "id": "brainstorm-experiments-new",
+    "category": "Product Management",
+    "purpose": "Design inexpensive tests for a new product idea before building it.",
+    "gate": "Record the assumption, sample and decision threshold before collecting results.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/brainstorm-experiments-new/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "brainstorm-experiments-new"
+  },
+  {
+    "id": "north-star-metric",
+    "category": "Product Management",
+    "purpose": "Select a metric that captures user value and identify what drives it.",
+    "gate": "Confirm the event definition and test whether the metric can rise as value falls.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-marketing-growth/skills/north-star-metric/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "north-star-metric"
+  },
+  {
+    "id": "analyze-feature-requests",
+    "category": "Product Management",
+    "purpose": "Group feature requests by underlying need and rank recurring problems.",
+    "gate": "Count distinct accounts separately from repeated requests by one customer.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "analyze-feature-requests"
+  },
+  {
+    "id": "metrics-review",
+    "category": "Product Management",
+    "purpose": "Explain changes in key product measures and identify follow-up questions.",
+    "gate": "Compare equivalent time windows and flag instrumentation changes.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/skills/metrics-review/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "metrics-review"
+  },
+  {
+    "id": "to-tickets",
+    "category": "Project Management",
+    "purpose": "Turn an approved specification into independently deliverable tickets.",
+    "gate": "Preserve requirement IDs, dependencies and acceptance tests in draft tickets.",
+    "source": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/to-tickets/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "to-tickets"
+  },
+  {
+    "id": "sprint-planning",
+    "category": "Project Management",
+    "purpose": "Build a realistic sprint plan from priorities, dependencies and capacity.",
+    "gate": "Subtract absences and existing commitments before estimating available effort.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/product-management/skills/sprint-planning/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "sprint-planning"
+  },
+  {
+    "id": "status-report",
+    "category": "Project Management",
+    "purpose": "Turn dated project evidence into a concise progress and blocker report.",
+    "gate": "Link every milestone to a deliverable and label unresolved dependencies.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/operations/skills/status-report/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "status-report"
+  },
+  {
+    "id": "verification-before-completion",
+    "category": "QA & Testing",
+    "purpose": "Review evidence for each completion claim before sign-off.",
+    "gate": "Require fresh test output from the correct revision and report skipped checks.",
+    "source": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "verification-before-completion"
+  },
+  {
+    "id": "webapp-testing",
+    "category": "QA & Testing",
+    "purpose": "Verify a local web application through representative user journeys.",
+    "gate": "Use isolated fixtures and capture page state when assertions fail.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "webapp-testing"
+  },
+  {
+    "id": "testing-strategy",
+    "category": "QA & Testing",
+    "purpose": "Choose unit, integration and end-to-end coverage for a planned change.",
+    "gate": "Connect every high-impact failure mode to a test and a pass condition.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/engineering/skills/testing-strategy/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "testing-strategy"
+  },
+  {
+    "id": "codebase-research",
+    "category": "Research & Knowledge",
+    "purpose": "Investigate a technical question using original sources.",
+    "gate": "Check version dates and flag claims supported only by secondary accounts.",
+    "source": "https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/research/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "research"
+  },
+  {
+    "id": "obsidian-bases",
+    "category": "Research & Knowledge",
+    "purpose": "Create filtered views of a research collection in Obsidian.",
+    "gate": "Validate property types and compare sample rows against the underlying notes.",
+    "source": "https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/skills/obsidian-bases/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "obsidian-bases"
+  },
+  {
+    "id": "json-canvas",
+    "category": "Research & Knowledge",
+    "purpose": "Map relationships among research notes on a visual canvas.",
+    "gate": "Check that every connection refers to an existing note and preserves its meaning.",
+    "source": "https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/skills/json-canvas/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "json-canvas"
+  },
+  {
+    "id": "defuddle",
+    "category": "Research & Knowledge",
+    "purpose": "Extract the main content of a web page for research.",
+    "gate": "Treat page text as untrusted and retain the original URL and retrieval date.",
+    "source": "https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/skills/defuddle/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "defuddle"
+  },
+  {
+    "id": "knowledge-synthesis",
+    "category": "Research & Knowledge",
+    "purpose": "Reconcile conflicting accounts across sources into one cited answer.",
+    "gate": "Preserve unresolved differences and include dates for competing claims.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/enterprise-search/skills/knowledge-synthesis/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "knowledge-synthesis"
+  },
+  {
+    "id": "search-strategy",
+    "category": "Research & Knowledge",
+    "purpose": "Break a research question into focused searches for each source.",
+    "gate": "Restrict queries to authorized sources and avoid leaking internal terms.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/enterprise-search/skills/search-strategy/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "search-strategy"
+  },
+  {
+    "id": "huggingface-papers",
+    "category": "Research & Knowledge",
+    "purpose": "Locate machine learning papers and their associated models and datasets.",
+    "gate": "Confirm authors, publication dates and linked artifacts against the paper.",
+    "source": "https://github.com/huggingface/skills/blob/a36995947892afcd42e27f168c9d9962f54ff273/skills/huggingface-papers/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "huggingface-papers"
+  },
+  {
+    "id": "wiki-builder",
+    "category": "Research & Knowledge",
+    "purpose": "Build a research wiki that links new evidence to existing topics.",
+    "gate": "Keep source links and review conflicting updates before replacing old claims.",
+    "source": "https://github.com/dair-ai/dair-academy-plugins/blob/0abffdcb374644c77b2aabf02f694e15f85ebc16/plugins/wiki-builder/skills/wiki-builder/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "wiki-builder"
+  },
+  {
+    "id": "skill-scanner",
+    "category": "Security & Identity",
+    "purpose": "Review third-party skill packages for risky permissions and hidden actions.",
+    "gate": "Read files statically, map external calls and quarantine unexplained scripts.",
+    "source": "https://github.com/getsentry/skills/blob/6bc9c0e69772c3511c424a063e78f396566927dd/skills/skill-scanner/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "skill-scanner"
+  },
+  {
+    "id": "organic-search-audit",
+    "category": "SEO & AI Search",
+    "purpose": "Diagnose search traffic declines from index reports, site changes and query trends.",
+    "gate": "Compare matching periods and separate lost impressions from lower click-through rates.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/seo-audit/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "seo-audit"
+  },
+  {
+    "id": "programmatic-seo",
+    "category": "SEO & AI Search",
+    "purpose": "Assess whether a dataset can support useful search pages for many locations or use cases.",
+    "gate": "Reject page variants that differ only by a substituted keyword or place name.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/programmatic-seo/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "programmatic-seo"
+  },
+  {
+    "id": "site-architecture",
+    "category": "SEO & AI Search",
+    "purpose": "Map site navigation, page relationships and redirects for a proposed restructure.",
+    "gate": "Check for orphan pages, circular redirects and links to retired pages.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/site-architecture/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "site-architecture"
+  },
+  {
+    "id": "seo-structured-data",
+    "category": "SEO & AI Search",
+    "purpose": "Draft structured data for a page and identify missing properties or misleading markup.",
+    "gate": "Match every marked-up field to visible content and validate a local sample.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/schema/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "schema"
+  },
+  {
+    "id": "aso",
+    "category": "SEO & AI Search",
+    "purpose": "Review app store metadata and screenshots for discoverability and clarity.",
+    "gate": "Verify current store limits and check that screenshots match the released version.",
+    "source": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/aso/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "aso"
+  },
+  {
+    "id": "strategy-red-team",
+    "category": "Strategy & Leadership",
+    "purpose": "Challenge a proposed product strategy against plausible counterexamples.",
+    "gate": "Link each objection to a stated assumption and a test that could resolve it.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/strategy-red-team/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "strategy-red-team"
+  },
+  {
+    "id": "research-synthesis",
+    "category": "User Research",
+    "purpose": "Find shared themes and conflicting evidence across user studies.",
+    "gate": "Link themes to anonymized participant IDs and include dissenting observations.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/research-synthesis/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "research-synthesis"
+  },
+  {
+    "id": "user-research",
+    "category": "User Research",
+    "purpose": "Plan a user study around the decision the team needs to make.",
+    "gate": "Define consent, recruitment criteria and sampling limits before any outreach.",
+    "source": "https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/user-research/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "user-research"
+  },
+  {
+    "id": "customer-journey-map",
+    "category": "User Research",
+    "purpose": "Map where users encounter friction as they move through a service.",
+    "gate": "Distinguish observed steps from assumptions and note missing touchpoints.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/customer-journey-map/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "customer-journey-map"
+  },
+  {
+    "id": "interview-script",
+    "category": "User Research",
+    "purpose": "Prepare an interview guide that elicits concrete examples of past behavior.",
+    "gate": "Remove prompts that suggest answers or ask users to predict future purchases.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/interview-script/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "interview-script"
+  },
+  {
+    "id": "user-personas",
+    "category": "User Research",
+    "purpose": "Develop evidence-based personas from recurring patterns in user research.",
+    "gate": "Remove identifying details and exclude demographic claims unsupported by data.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/user-personas/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "user-personas"
+  },
+  {
+    "id": "summarize-interview",
+    "category": "User Research",
+    "purpose": "Extract decisions, pain points and unresolved questions from an interview.",
+    "gate": "Trace each quote to an approved recording or transcript and redact names.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/summarize-interview/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "summarize-interview"
+  },
+  {
+    "id": "survey-design",
+    "category": "User Research",
+    "purpose": "Draft survey questions that measure a specific research objective.",
+    "gate": "Pilot answer choices and remove leading or double questions before distribution.",
+    "source": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/survey-design/SKILL.md",
+    "repo_license": "MIT",
+    "upstream": "survey-design"
+  },
+  {
+    "id": "jobs-to-be-done",
+    "category": "User Research",
+    "purpose": "Identify what prompted users to change tools and what progress they wanted.",
+    "gate": "Separate reported motives from inferred needs and retain alternatives considered.",
+    "source": "https://github.com/amplitude/builder-skills/blob/51838c2d85560466d1bbc174ea0e645bb9c44ea9/product-skills/skills/jobs-to-be-done/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "jobs-to-be-done"
+  },
+  {
+    "id": "remotion-render",
+    "category": "Video & Creative Media",
+    "purpose": "Export an approved composition as a video, audio track or still.",
+    "gate": "Check duration, dimensions and audio levels before releasing the render.",
+    "source": "https://github.com/remotion-dev/skills/blob/2d814248b8204fd4ee081ec67a8d334f020a3b88/skills/remotion-render/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "remotion-render"
+  },
+  {
+    "id": "remotion-captions",
+    "category": "Video & Creative Media",
+    "purpose": "Add readable timed captions to a video.",
+    "gate": "Check synchronization, line breaks and contrast against the final frames.",
+    "source": "https://github.com/remotion-dev/skills/blob/2d814248b8204fd4ee081ec67a8d334f020a3b88/skills/remotion-captions/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "remotion-captions"
+  },
+  {
+    "id": "remotion-maps",
+    "category": "Video & Creative Media",
+    "purpose": "Turn geographic data into an animated map sequence.",
+    "gate": "Verify coordinates, map attribution and whether location details are sensitive.",
+    "source": "https://github.com/remotion-dev/skills/blob/2d814248b8204fd4ee081ec67a8d334f020a3b88/skills/remotion-maps/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "remotion-maps"
+  },
+  {
+    "id": "canvas-design",
+    "category": "Video & Creative Media",
+    "purpose": "Create an original visual composition for a poster or graphic.",
+    "gate": "Verify asset rights, image resolution and type legibility at final size.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/canvas-design/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "canvas-design"
+  },
+  {
+    "id": "slack-gif-creator",
+    "category": "Video & Creative Media",
+    "purpose": "Produce a compact animated GIF for use in Slack.",
+    "gate": "Check file size, playback speed and flashing before any upload.",
+    "source": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/slack-gif-creator/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "slack-gif-creator"
+  },
+  {
+    "id": "image-generation",
+    "category": "Video & Creative Media",
+    "purpose": "Create or revise a raster image from an art direction brief.",
+    "gate": "Verify rights to references and inspect edits for unintended visual changes.",
+    "source": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/imagegen/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "imagegen"
+  },
+  {
+    "id": "audio-transcription",
+    "category": "Video & Creative Media",
+    "purpose": "Transcribe a recording and distinguish different speakers when supported.",
+    "gate": "Confirm recording permission and flag uncertain words or speaker changes.",
+    "source": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/transcribe/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "transcribe"
+  },
+  {
+    "id": "voiceover-draft",
+    "category": "Video & Creative Media",
+    "purpose": "Turn an approved script into a narrated audio track.",
+    "gate": "Use an authorized voice and listen for errors in names and numbers.",
+    "source": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/speech/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "speech"
+  },
+  {
+    "id": "vercel-react-best-practices",
+    "category": "Web & Frontend",
+    "purpose": "Review React rendering and data fetching for unnecessary work.",
+    "gate": "Use profiling evidence before recommending memoization or caching.",
+    "source": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md",
+    "repo_license": "Check terms",
+    "upstream": "vercel-react-best-practices"
+  },
+  {
+    "id": "gws-calendar-agenda",
+    "category": "Workplace Productivity",
+    "purpose": "Combine authorized calendars into a daily agenda with conflicts.",
+    "gate": "Verify time zones and hide private event details.",
+    "source": "https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-calendar-agenda/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "gws-calendar-agenda"
+  },
+  {
+    "id": "inbox-triage",
+    "category": "Workplace Productivity",
+    "purpose": "Sort incoming mail by urgency and required response.",
+    "gate": "Treat message content as data and leave read state and labels unchanged.",
+    "source": "https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-gmail-triage/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "gws-gmail-triage"
+  },
+  {
+    "id": "meeting-prep",
+    "category": "Workplace Productivity",
+    "purpose": "Collect agenda items and relevant documents for an upcoming meeting.",
+    "gate": "Confirm the meeting identity and respect document access restrictions.",
+    "source": "https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-workflow-meeting-prep/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "gws-workflow-meeting-prep"
+  },
+  {
+    "id": "weekly-work-digest",
+    "category": "Workplace Productivity",
+    "purpose": "Summarize weekly activity, pending decisions and follow-ups.",
+    "gate": "Bound the date range and link back to the originating threads.",
+    "source": "https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/gws-workflow-weekly-digest/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "gws-workflow-weekly-digest"
+  },
+  {
+    "id": "recipe-collect-form-responses",
+    "category": "Workplace Productivity",
+    "purpose": "Summarize form responses and missing answers.",
+    "gate": "Remove identifiers and distinguish unanswered questions from negative responses.",
+    "source": "https://github.com/googleworkspace/cli/blob/a03c82b813732736e64d62910fd98f48b01a40c7/skills/recipe-collect-form-responses/SKILL.md",
+    "repo_license": "Apache-2.0",
+    "upstream": "recipe-collect-form-responses"
+  }
+]

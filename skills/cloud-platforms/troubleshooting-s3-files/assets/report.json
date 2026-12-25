@@ -1,0 +1,33 @@
+{
+  "skill": "troubleshooting-s3-files",
+  "status": "review",
+  "result": {
+    "File path": "",
+    "Object key": "",
+    "Last change": "",
+    "Sync status": "",
+    "Observed lag": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

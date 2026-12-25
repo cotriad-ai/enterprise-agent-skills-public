@@ -1,0 +1,32 @@
+{
+  "skill": "tdd-worktree-builder",
+  "status": "review",
+  "result": {
+    "Isolation check": "",
+    "Red test": "",
+    "Green change": "",
+    "Regression evidence": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

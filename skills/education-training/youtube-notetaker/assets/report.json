@@ -1,0 +1,33 @@
+{
+  "skill": "youtube-notetaker",
+  "status": "review",
+  "result": {
+    "Topic": "",
+    "Timestamp": "",
+    "Key point": "",
+    "Study question": "",
+    "Verification status": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "compliance-iso22301",
+  "status": "review",
+  "result": {
+    "Critical activity": "",
+    "Supplier": "",
+    "Recovery objective": "",
+    "Exercise result": "",
+    "Gap": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

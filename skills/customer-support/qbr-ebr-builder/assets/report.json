@@ -1,0 +1,33 @@
+{
+  "skill": "qbr-ebr-builder",
+  "status": "review",
+  "result": {
+    "Goal": "",
+    "Baseline": "",
+    "Current result": "",
+    "Remaining gap": "",
+    "Next action": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

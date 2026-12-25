@@ -1,0 +1,33 @@
+{
+  "skill": "design-handoff",
+  "status": "review",
+  "result": {
+    "Component": "",
+    "Responsive rule": "",
+    "State matrix": "",
+    "Acceptance example": "",
+    "Open question": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

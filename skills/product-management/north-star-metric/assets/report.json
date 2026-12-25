@@ -1,0 +1,32 @@
+{
+  "skill": "north-star-metric",
+  "status": "review",
+  "result": {
+    "Primary metric": "",
+    "Counting rule": "",
+    "Inputs": "",
+    "Guardrail": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

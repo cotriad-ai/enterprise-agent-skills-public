@@ -1,0 +1,32 @@
+{
+  "skill": "improve-codebase-architecture",
+  "status": "review",
+  "result": {
+    "Coupling evidence": "",
+    "Proposed seam": "",
+    "Trade-offs": "",
+    "Migration checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

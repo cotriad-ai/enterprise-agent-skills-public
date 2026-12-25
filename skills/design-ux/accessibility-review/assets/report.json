@@ -1,0 +1,33 @@
+{
+  "skill": "accessibility-review",
+  "status": "review",
+  "result": {
+    "Component": "",
+    "Criterion": "",
+    "Observed value": "",
+    "Barrier": "",
+    "Retest": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

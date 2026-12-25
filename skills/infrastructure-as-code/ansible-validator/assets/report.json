@@ -1,0 +1,33 @@
+{
+  "skill": "ansible-validator",
+  "status": "review",
+  "result": {
+    "Play": "",
+    "Host pattern": "",
+    "Matching hosts": "",
+    "Task reference": "",
+    "Defect": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

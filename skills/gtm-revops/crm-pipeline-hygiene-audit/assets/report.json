@@ -1,0 +1,32 @@
+{
+  "skill": "crm-pipeline-hygiene-audit",
+  "status": "review",
+  "result": {
+    "Coverage": "",
+    "Rule failures": "",
+    "Affected records": "",
+    "Proposed corrections": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

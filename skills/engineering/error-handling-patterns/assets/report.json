@@ -1,0 +1,32 @@
+{
+  "skill": "error-handling-patterns",
+  "status": "review",
+  "result": {
+    "Error classes": "",
+    "Caller contract": "",
+    "Recovery rules": "",
+    "Negative tests": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

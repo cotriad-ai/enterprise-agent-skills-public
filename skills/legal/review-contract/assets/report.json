@@ -1,0 +1,32 @@
+{
+  "skill": "review-contract",
+  "status": "review",
+  "result": {
+    "Clause comparison": "",
+    "Deviations": "",
+    "Fallback wording": "",
+    "Counsel decisions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

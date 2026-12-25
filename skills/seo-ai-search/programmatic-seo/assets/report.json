@@ -1,0 +1,32 @@
+{
+  "skill": "programmatic-seo",
+  "status": "review",
+  "result": {
+    "Page group": "",
+    "Unique facts": "",
+    "Sample comparison": "",
+    "Publishing recommendation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

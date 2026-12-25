@@ -1,0 +1,32 @@
+{
+  "skill": "exact-division",
+  "status": "review",
+  "result": {
+    "Dividend and divisors": "",
+    "Exact quotient": "",
+    "Decimal display": "",
+    "Inverse check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "organic-search-audit",
+  "status": "review",
+  "result": {
+    "Query group": "",
+    "Impression change": "",
+    "Rate change": "",
+    "Click gap": "",
+    "Next check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

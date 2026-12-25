@@ -1,0 +1,33 @@
+{
+  "skill": "linear-regression",
+  "status": "review",
+  "result": {
+    "Paired data": "",
+    "Slope with units": "",
+    "Intercept": "",
+    "Residual check": "",
+    "R²": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

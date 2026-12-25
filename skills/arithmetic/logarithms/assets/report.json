@@ -1,0 +1,32 @@
+{
+  "skill": "logarithms",
+  "status": "review",
+  "result": {
+    "Base and value": "",
+    "Domain": "",
+    "Logarithm": "",
+    "Verification": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "stripe-best-practices",
+  "status": "review",
+  "result": {
+    "Payment states": "",
+    "Event handling": "",
+    "Control gaps": "",
+    "Test cases": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

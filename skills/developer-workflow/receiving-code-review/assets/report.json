@@ -1,0 +1,32 @@
+{
+  "skill": "receiving-code-review",
+  "status": "review",
+  "result": {
+    "Comment disposition": "",
+    "Evidence": "",
+    "Proposed changes": "",
+    "Draft response": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "testing-strategy",
+  "status": "review",
+  "result": {
+    "Risk mapping": "",
+    "Test layers": "",
+    "Fixtures and assertions": "",
+    "Exit criteria": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

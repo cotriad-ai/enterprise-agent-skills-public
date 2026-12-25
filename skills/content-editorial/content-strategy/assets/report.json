@@ -1,0 +1,33 @@
+{
+  "skill": "content-strategy",
+  "status": "review",
+  "result": {
+    "Topic": "",
+    "Demand": "",
+    "Current coverage": "",
+    "Editorial action": "",
+    "Priority": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "hf-mem",
+  "status": "review",
+  "result": {
+    "Weights": "",
+    "Cache": "",
+    "Overhead": "",
+    "Peak estimate": "",
+    "Headroom": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

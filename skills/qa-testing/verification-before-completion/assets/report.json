@@ -1,0 +1,32 @@
+{
+  "skill": "verification-before-completion",
+  "status": "review",
+  "result": {
+    "Claim matrix": "",
+    "Verified scope": "",
+    "Missing checks": "",
+    "Verdict": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

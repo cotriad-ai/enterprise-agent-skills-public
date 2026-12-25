@@ -1,0 +1,33 @@
+{
+  "skill": "statistical-analysis",
+  "status": "review",
+  "result": {
+    "Design": "",
+    "Method": "",
+    "Effect estimate": "",
+    "Uncertainty": "",
+    "Interpretation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

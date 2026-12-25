@@ -1,0 +1,33 @@
+{
+  "skill": "spending-limit-reconciliation",
+  "status": "review",
+  "result": {
+    "Limit and window": "W4 has a USD 500 cap on net posted spend for the complete UTC day.",
+    "Included postings": "D1 +USD 420, D2 +USD 130 and linked reversal R1 −USD 30.",
+    "Exclusions": "Identical D1 retry of USD 420 and pending P7 debit of USD 50.",
+    "Net amount": "USD 520",
+    "Difference from limit": "USD 20 over the cap"
+  },
+  "findings": [
+    {
+      "claim": "W4 exceeded its USD 500 daily cap by USD 20, with net posted spend of USD 520.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "spending-limit-reconciliation-fixture",
+          "locator": "line:1",
+          "observation": "For the complete UTC day, the offline checker confirmed USD 420 (D1 counted once) + USD 130 (D2) − USD 30 (R1 reversing part of D2) = USD 520. Subtracting the USD 500 cap leaves USD 20. The identical D1 retry and pending USD 50 debit P7 were excluded. Omitting R1 would overstate the excess by USD 30."
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "Review the USD 20 exception.",
+      "reviewer": "Payments controls analyst",
+      "check": "Confirm the D1 retry, R1 linkage to D2 and P7 status at the UTC cutoff, then recompute the USD 520 net and USD 20 excess."
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

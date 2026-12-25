@@ -1,0 +1,33 @@
+{
+  "skill": "resilience-hub-failure-mode-assessment",
+  "status": "review",
+  "result": {
+    "Failure mode": "",
+    "Service": "",
+    "Recovery target": "",
+    "Projected overrun": "",
+    "Priority": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

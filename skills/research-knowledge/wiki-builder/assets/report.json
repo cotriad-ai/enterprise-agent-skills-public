@@ -1,0 +1,33 @@
+{
+  "skill": "wiki-builder",
+  "status": "review",
+  "result": {
+    "Canonical topic": "",
+    "Proposed additions": "",
+    "Source links": "",
+    "Conflicts": "",
+    "Link checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "claim-packet-completeness",
+  "status": "review",
+  "result": {
+    "Checklist scope": "",
+    "Current evidence": "",
+    "Missing requirements": "",
+    "Superseded records": "",
+    "Reviewer questions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "cloud-logging-finops",
+  "status": "review",
+  "result": {
+    "Stream": "",
+    "Destination buckets": "",
+    "Stored volume": "",
+    "Billed volume": "",
+    "Duplicate volume": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

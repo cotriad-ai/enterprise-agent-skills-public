@@ -1,0 +1,32 @@
+{
+  "skill": "k8s-manifest-audit",
+  "status": "review",
+  "result": {
+    "Object inventory": "",
+    "Policy findings": "",
+    "Field locations": "",
+    "Proposed fixes": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "social-content-planner",
+  "status": "review",
+  "result": {
+    "Channel": "",
+    "Proposed date": "",
+    "Draft post": "",
+    "Asset": "",
+    "Accessibility text": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

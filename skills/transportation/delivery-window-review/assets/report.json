@@ -1,0 +1,33 @@
+{
+  "skill": "delivery-window-review",
+  "status": "review",
+  "result": {
+    "Stop sequence": "",
+    "Arrival and wait": "",
+    "Service intervals": "",
+    "Window exceptions": "",
+    "Unresolved assumptions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

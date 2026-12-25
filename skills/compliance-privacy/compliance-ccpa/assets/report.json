@@ -1,0 +1,33 @@
+{
+  "skill": "compliance-ccpa",
+  "status": "review",
+  "result": {
+    "Request ID": "",
+    "Partner": "",
+    "Routing evidence": "",
+    "Acknowledgment gap": "",
+    "Review owner": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

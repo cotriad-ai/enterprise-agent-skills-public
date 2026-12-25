@@ -1,0 +1,32 @@
+{
+  "skill": "helpdesk-macro-drafter",
+  "status": "review",
+  "result": {
+    "Intent": "",
+    "Draft macro": "",
+    "Variables": "",
+    "Escalation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

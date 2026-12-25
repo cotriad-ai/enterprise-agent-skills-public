@@ -1,0 +1,32 @@
+{
+  "skill": "incremental-implementation",
+  "status": "review",
+  "result": {
+    "Slices": "",
+    "Proposed changes": "",
+    "Verification log": "",
+    "Rollback points": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

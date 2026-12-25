@@ -1,0 +1,32 @@
+{
+  "skill": "system-design",
+  "status": "review",
+  "result": {
+    "Requirements": "",
+    "Options": "",
+    "Bottlenecks": "",
+    "Decision and experiment": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "ab-test-analysis",
+  "status": "review",
+  "result": {
+    "Assignment check": "",
+    "Control rate": "",
+    "Treatment rate": "",
+    "Absolute lift": "",
+    "Decision": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

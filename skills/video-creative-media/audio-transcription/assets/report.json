@@ -1,0 +1,33 @@
+{
+  "skill": "audio-transcription",
+  "status": "review",
+  "result": {
+    "Time range": "",
+    "Speaker": "",
+    "Transcript": "",
+    "Unclear audio": "",
+    "Verification status": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

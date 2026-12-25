@@ -1,0 +1,33 @@
+{
+  "skill": "research-synthesis",
+  "status": "review",
+  "result": {
+    "Theme": "",
+    "Participant evidence": "",
+    "Counterexample": "",
+    "Coverage": "",
+    "Implication": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "vercel-react-best-practices",
+  "status": "review",
+  "result": {
+    "Trace evidence": "",
+    "Bottleneck": "",
+    "Proposed change": "",
+    "Measurement plan": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

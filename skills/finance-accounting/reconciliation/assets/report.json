@@ -1,0 +1,32 @@
+{
+  "skill": "reconciliation",
+  "status": "review",
+  "result": {
+    "Balances": "",
+    "Matches": "",
+    "Open items": "",
+    "Residual": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

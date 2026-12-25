@@ -1,0 +1,33 @@
+{
+  "skill": "agent-platform-access-audit",
+  "status": "review",
+  "result": {
+    "Audit scope": "",
+    "Successful access": "",
+    "Denied attempts": "",
+    "Policy exceptions": "",
+    "Log coverage": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

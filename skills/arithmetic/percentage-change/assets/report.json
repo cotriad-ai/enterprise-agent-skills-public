@@ -1,0 +1,32 @@
+{
+  "skill": "percentage-change",
+  "status": "review",
+  "result": {
+    "Baseline": "",
+    "New value": "",
+    "Signed percent": "",
+    "Reconstructed total": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

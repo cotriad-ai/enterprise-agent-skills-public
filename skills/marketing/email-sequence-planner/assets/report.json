@@ -1,0 +1,33 @@
+{
+  "skill": "email-sequence-planner",
+  "status": "review",
+  "result": {
+    "Entry event": "",
+    "Delay": "",
+    "Message purpose": "",
+    "Exit check": "",
+    "Final eligibility": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

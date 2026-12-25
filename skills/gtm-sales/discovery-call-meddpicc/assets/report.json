@@ -1,0 +1,33 @@
+{
+  "skill": "discovery-call-meddpicc",
+  "status": "review",
+  "result": {
+    "Scorecard": "",
+    "Total and stage fit": "",
+    "Risks and questions": "",
+    "Draft follow-up": "",
+    "Proposed CRM fields": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

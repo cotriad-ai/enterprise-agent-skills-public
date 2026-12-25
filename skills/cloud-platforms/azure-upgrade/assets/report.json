@@ -1,0 +1,33 @@
+{
+  "skill": "azure-upgrade",
+  "status": "review",
+  "result": {
+    "Component": "",
+    "Current version": "",
+    "Target version": "",
+    "Blocking dependency": "",
+    "Prerequisite": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

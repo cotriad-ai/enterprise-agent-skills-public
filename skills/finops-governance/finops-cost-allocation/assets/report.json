@@ -1,0 +1,33 @@
+{
+  "skill": "finops-cost-allocation",
+  "status": "review",
+  "result": {
+    "Billing month": "",
+    "Owner": "",
+    "Assigned cost": "",
+    "Unallocated cost": "",
+    "Reconciliation difference": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

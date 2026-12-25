@@ -1,0 +1,33 @@
+{
+  "skill": "metrics-review",
+  "status": "review",
+  "result": {
+    "Metric": "",
+    "Prior period": "",
+    "Current period": "",
+    "Change": "",
+    "Diagnostic check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

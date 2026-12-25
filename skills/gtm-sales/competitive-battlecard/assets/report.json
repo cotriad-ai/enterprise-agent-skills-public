@@ -1,0 +1,32 @@
+{
+  "skill": "competitive-battlecard",
+  "status": "review",
+  "result": {
+    "Criteria matrix": "",
+    "Differentiators": "",
+    "Objection responses": "",
+    "Unverified claims": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

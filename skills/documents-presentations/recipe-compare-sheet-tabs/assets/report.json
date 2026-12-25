@@ -1,0 +1,32 @@
+{
+  "skill": "recipe-compare-sheet-tabs",
+  "status": "review",
+  "result": {
+    "Key checks": "",
+    "Row changes": "",
+    "Cell differences": "",
+    "Ambiguous matches": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

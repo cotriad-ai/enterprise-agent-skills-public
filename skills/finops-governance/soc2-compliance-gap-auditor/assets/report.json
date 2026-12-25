@@ -1,0 +1,32 @@
+{
+  "skill": "soc2-compliance-gap-auditor",
+  "status": "review",
+  "result": {
+    "Scope and period": "",
+    "Control evidence": "",
+    "Gap class": "",
+    "Retest plan": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

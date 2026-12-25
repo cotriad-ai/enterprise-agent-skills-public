@@ -1,0 +1,57 @@
+{
+  "skill": "terraform-blast-radius",
+  "status": "review",
+  "result": {
+    "Action inventory": "The supplied dev snapshot contains one delete-before-create replacement and no in-place updates.",
+    "Destructive addresses": "aws_instance.web would be deleted before its replacement is created.",
+    "Dependencies and unknowns": "The change has zero unknown markers. The snapshot omits dependencies and redundancy details, so affected consumers and downtime remain unverified.",
+    "Approval plan": "Hold approval for the destructive change pending review of the permitted dev scope, affected consumers and continuity arrangements."
+  },
+  "findings": [
+    {
+      "claim": "The sole listed dev change replaces aws_instance.web in delete-before-create order. Any omitted resource changes would require a fresh inventory.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "terraform-blast-radius-fixture",
+          "locator": "line:1",
+          "observation": "The dev plan is marked complete and has one resource_changes entry. Its address is aws_instance.web and its actions are delete followed by create."
+        }
+      ]
+    },
+    {
+      "claim": "The supplied change has no marked unknowns. The snapshot provides no dependency information to identify affected consumers.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "terraform-blast-radius-fixture",
+          "locator": "line:1",
+          "observation": "resource_changes[0].change.after_unknown is empty. The supplied plan includes no dependency references or service topology."
+        }
+      ]
+    },
+    {
+      "claim": "The replacement triggers the stated destructive-change review requirement. The permitted scope remains unspecified.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "terraform-blast-radius-fixture",
+          "locator": "line:1",
+          "observation": "The dev policy requires review of destructive changes. The first action is delete and no permitted addresses are listed."
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "Review the proposed replacement against the authorized dev change scope and confirm how consumers would be served during replacement.",
+      "reviewer": "Dev infrastructure owner",
+      "check": "Compare the address and action order with the approved scope. Check redacted dependency and failover records for every affected consumer. Repeat the offline inventory on any revised plan before approval."
+    }
+  ],
+  "missing": [
+    "The permitted dev resource addresses and actions for this change.",
+    "Redacted dependency and redundancy information for aws_instance.web to assess service impact."
+  ],
+  "side_effects": []
+}

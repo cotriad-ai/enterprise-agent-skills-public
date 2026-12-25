@@ -1,0 +1,33 @@
+{
+  "skill": "ohms-law",
+  "status": "review",
+  "result": {
+    "Reference polarity": "",
+    "Current in amperes": "",
+    "Resistance": "",
+    "Signed voltage": "",
+    "Power check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

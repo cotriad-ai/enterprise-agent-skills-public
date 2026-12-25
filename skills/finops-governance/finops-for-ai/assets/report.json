@@ -1,0 +1,33 @@
+{
+  "skill": "finops-for-ai",
+  "status": "review",
+  "result": {
+    "Model": "",
+    "Resource": "",
+    "Token charges": "",
+    "Capacity charges": "",
+    "Unmapped amount": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "audit-support",
+  "status": "review",
+  "result": {
+    "Sample coverage": "",
+    "Evidence index": "",
+    "Exceptions": "",
+    "Requests": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

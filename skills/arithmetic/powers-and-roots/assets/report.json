@@ -1,0 +1,32 @@
+{
+  "skill": "powers-and-roots",
+  "status": "review",
+  "result": {
+    "Operation": "",
+    "Domain": "",
+    "Real result": "",
+    "Inverse check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

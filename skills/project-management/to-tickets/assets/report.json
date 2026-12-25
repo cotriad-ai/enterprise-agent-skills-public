@@ -1,0 +1,32 @@
+{
+  "skill": "to-tickets",
+  "status": "review",
+  "result": {
+    "Ticket drafts": "",
+    "Requirement coverage": "",
+    "Dependencies": "",
+    "Acceptance tests": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

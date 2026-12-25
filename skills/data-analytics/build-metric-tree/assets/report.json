@@ -1,0 +1,33 @@
+{
+  "skill": "build-metric-tree",
+  "status": "review",
+  "result": {
+    "Parent metric": "",
+    "Driver formula": "",
+    "Reconstructed value": "",
+    "Residual": "",
+    "Sensitivity": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

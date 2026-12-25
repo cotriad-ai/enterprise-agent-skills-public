@@ -1,0 +1,32 @@
+{
+  "skill": "simplify-polynomial",
+  "status": "review",
+  "result": {
+    "Original polynomial": "",
+    "Expanded form": "",
+    "Domain": "",
+    "Coefficient check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

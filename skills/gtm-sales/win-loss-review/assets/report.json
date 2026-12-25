@@ -1,0 +1,33 @@
+{
+  "skill": "win-loss-review",
+  "status": "review",
+  "result": {
+    "Practice": "",
+    "Decided deals": "",
+    "Win rate": "",
+    "Feedback coverage": "",
+    "Suggested trial": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

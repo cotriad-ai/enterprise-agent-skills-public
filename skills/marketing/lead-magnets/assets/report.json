@@ -1,0 +1,33 @@
+{
+  "skill": "lead-magnets",
+  "status": "review",
+  "result": {
+    "Reader problem": "",
+    "Asset outline": "",
+    "Example result": "",
+    "Required fields": "",
+    "Optional next step": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

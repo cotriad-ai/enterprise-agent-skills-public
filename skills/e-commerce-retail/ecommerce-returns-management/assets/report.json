@@ -1,0 +1,33 @@
+{
+  "skill": "ecommerce-returns-management",
+  "status": "review",
+  "result": {
+    "Product": "",
+    "Reason": "",
+    "Return rate": "",
+    "Contributing evidence": "",
+    "Proposed remedy": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

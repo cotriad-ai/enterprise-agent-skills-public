@@ -1,0 +1,33 @@
+{
+  "skill": "event-marketing",
+  "status": "review",
+  "result": {
+    "Total cost": "",
+    "Break-even sales": "",
+    "Required conversion": "",
+    "Staffing plan": "",
+    "Follow-up owner": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

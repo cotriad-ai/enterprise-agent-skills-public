@@ -1,0 +1,33 @@
+{
+  "skill": "admissions-document-check",
+  "status": "review",
+  "result": {
+    "Intake and cutoff": "",
+    "On-time receipts": "",
+    "Late or missing items": "",
+    "Exceptions": "",
+    "Records review": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

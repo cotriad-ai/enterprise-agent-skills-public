@@ -1,0 +1,33 @@
+{
+  "skill": "public-relations",
+  "status": "review",
+  "result": {
+    "News angle": "",
+    "Approved fact": "",
+    "Spokesperson": "",
+    "Earliest release": "",
+    "Draft answer": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

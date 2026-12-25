@@ -1,0 +1,33 @@
+{
+  "skill": "debugging-lambda-timeouts",
+  "status": "review",
+  "result": {
+    "Request ID": "",
+    "Timeout limit": "",
+    "Initialization": "",
+    "Blocking dependency": "",
+    "Unexplained time": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

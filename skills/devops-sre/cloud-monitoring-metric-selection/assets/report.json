@@ -1,0 +1,33 @@
+{
+  "skill": "cloud-monitoring-metric-selection",
+  "status": "review",
+  "result": {
+    "Metric type": "",
+    "Resource": "",
+    "Unit": "",
+    "Kind": "",
+    "Grouping": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

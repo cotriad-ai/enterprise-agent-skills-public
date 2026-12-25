@@ -1,0 +1,33 @@
+{
+  "skill": "terraform-style-guide",
+  "status": "review",
+  "result": {
+    "Module": "",
+    "File and line": "",
+    "Convention": "",
+    "Deviation": "",
+    "Consumer impact": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

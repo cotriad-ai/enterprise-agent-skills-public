@@ -1,0 +1,33 @@
+{
+  "skill": "pci-compliance",
+  "status": "review",
+  "result": {
+    "Component": "",
+    "Data form": "",
+    "Boundary position": "",
+    "Inventory status": "",
+    "Review question": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

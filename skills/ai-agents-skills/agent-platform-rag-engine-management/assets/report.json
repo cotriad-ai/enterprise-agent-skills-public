@@ -1,0 +1,33 @@
+{
+  "skill": "agent-platform-rag-engine-management",
+  "status": "review",
+  "result": {
+    "Eligible passages": "",
+    "Supported claims": "",
+    "Contradictions": "",
+    "Evidence gaps": "",
+    "Grounded answer": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

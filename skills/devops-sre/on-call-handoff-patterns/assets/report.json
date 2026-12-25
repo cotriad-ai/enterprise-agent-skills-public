@@ -1,0 +1,33 @@
+{
+  "skill": "on-call-handoff-patterns",
+  "status": "review",
+  "result": {
+    "Ticket": "",
+    "Current state": "",
+    "Incoming owner": "",
+    "Next action": "",
+    "Escalation time": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

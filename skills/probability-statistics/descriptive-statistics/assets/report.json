@@ -1,0 +1,33 @@
+{
+  "skill": "descriptive-statistics",
+  "status": "review",
+  "result": {
+    "Count and units": "",
+    "Mean": "",
+    "Median": "",
+    "Modes": "",
+    "Extrema and range": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

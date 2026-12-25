@@ -1,0 +1,32 @@
+{
+  "skill": "accrual-schedule",
+  "status": "review",
+  "result": {
+    "Service allocation": "",
+    "Accrued balance": "",
+    "Reversal proposal": "",
+    "Exceptions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

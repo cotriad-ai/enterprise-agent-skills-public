@@ -1,0 +1,33 @@
+{
+  "skill": "conversion-tracking",
+  "status": "review",
+  "result": {
+    "Event type": "",
+    "Unique conversions": "",
+    "Duplicate IDs": "",
+    "Missing sources": "",
+    "Reporting discrepancy": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

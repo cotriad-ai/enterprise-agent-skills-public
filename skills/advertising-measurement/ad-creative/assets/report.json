@@ -1,0 +1,33 @@
+{
+  "skill": "ad-creative",
+  "status": "review",
+  "result": {
+    "Test element": "",
+    "Control": "",
+    "Variant": "",
+    "Fixed elements": "",
+    "Success measure": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

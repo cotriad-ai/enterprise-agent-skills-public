@@ -1,0 +1,33 @@
+{
+  "skill": "remotion-captions",
+  "status": "review",
+  "result": {
+    "Cue text": "",
+    "Start frame": "",
+    "End frame exclusive": "",
+    "Line breaks": "",
+    "Readability": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

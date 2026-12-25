@@ -1,0 +1,33 @@
+{
+  "skill": "knowledge-synthesis",
+  "status": "review",
+  "result": {
+    "Claim": "",
+    "Supporting evidence": "",
+    "Contradictory evidence": "",
+    "Resolution": "",
+    "Confidence": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

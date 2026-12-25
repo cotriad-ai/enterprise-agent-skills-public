@@ -1,0 +1,32 @@
+{
+  "skill": "buyer-intent-prioritizer",
+  "status": "review",
+  "result": {
+    "Ranked accounts": "",
+    "Signal dates": "",
+    "Exclusions": "",
+    "Suggested follow-up": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

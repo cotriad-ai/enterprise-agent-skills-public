@@ -1,0 +1,32 @@
+{
+  "skill": "vendor-check",
+  "status": "review",
+  "result": {
+    "Supplier scope": "",
+    "Agreement inventory": "",
+    "Blockers": "",
+    "Next review": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

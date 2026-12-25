@@ -1,0 +1,33 @@
+{
+  "skill": "hybrid-cloud-networking",
+  "status": "review",
+  "result": {
+    "Site prefix": "",
+    "Cloud prefix": "",
+    "Forward path": "",
+    "Return path": "",
+    "Shared dependency": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "animation-vocabulary",
+  "status": "review",
+  "result": {
+    "Motion term": "",
+    "Property": "",
+    "Timing": "",
+    "End state": "",
+    "Reduced motion": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

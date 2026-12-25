@@ -1,0 +1,32 @@
+{
+  "skill": "deprecation-and-migration",
+  "status": "review",
+  "result": {
+    "Consumer inventory": "",
+    "Compatibility plan": "",
+    "Migration stages": "",
+    "Retirement gates": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

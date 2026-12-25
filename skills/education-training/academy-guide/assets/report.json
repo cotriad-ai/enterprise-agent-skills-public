@@ -1,0 +1,33 @@
+{
+  "skill": "academy-guide",
+  "status": "review",
+  "result": {
+    "Recommended lesson": "",
+    "Matching objective": "",
+    "Prerequisites": "",
+    "Duration": "",
+    "Practice task": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "churn-signal-detector",
+  "status": "review",
+  "result": {
+    "Account signals": "",
+    "Change magnitude": "",
+    "Risk band": "",
+    "Retention questions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

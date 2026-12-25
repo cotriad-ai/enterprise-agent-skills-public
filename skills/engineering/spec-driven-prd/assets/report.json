@@ -1,0 +1,32 @@
+{
+  "skill": "spec-driven-prd",
+  "status": "review",
+  "result": {
+    "Problem and scope": "",
+    "Requirements": "",
+    "Acceptance cases": "",
+    "Open decisions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

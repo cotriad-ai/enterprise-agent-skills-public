@@ -1,0 +1,33 @@
+{
+  "skill": "product-description-generator",
+  "status": "review",
+  "result": {
+    "Variant": "",
+    "Title": "",
+    "Description": "",
+    "Verified specifications": "",
+    "Excluded claim": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

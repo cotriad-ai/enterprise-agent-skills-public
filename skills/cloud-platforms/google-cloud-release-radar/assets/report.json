@@ -1,0 +1,33 @@
+{
+  "skill": "google-cloud-release-radar",
+  "status": "review",
+  "result": {
+    "Notice ID": "",
+    "Affected deployment": "",
+    "Announcement date": "",
+    "Effective date": "",
+    "Required review": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

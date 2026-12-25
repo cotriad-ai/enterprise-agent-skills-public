@@ -1,0 +1,33 @@
+{
+  "skill": "skill-creator",
+  "status": "review",
+  "result": {
+    "Trigger boundary": "",
+    "Workflow draft": "",
+    "Positive cases": "",
+    "Negative cases": "",
+    "Comparison": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

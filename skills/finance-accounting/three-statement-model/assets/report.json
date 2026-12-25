@@ -1,0 +1,33 @@
+{
+  "skill": "three-statement-model",
+  "status": "review",
+  "result": {
+    "Assumptions": "",
+    "Income statement": "",
+    "Cash flow": "",
+    "Balance sheet": "",
+    "Checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

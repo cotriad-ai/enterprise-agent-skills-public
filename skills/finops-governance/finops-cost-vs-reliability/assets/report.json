@@ -1,0 +1,33 @@
+{
+  "skill": "finops-cost-vs-reliability",
+  "status": "review",
+  "result": {
+    "Resource": "",
+    "Monthly cost": "",
+    "Distinct disruptions": "",
+    "Criticality": "",
+    "Review priority": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

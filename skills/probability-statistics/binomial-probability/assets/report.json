@@ -1,0 +1,33 @@
+{
+  "skill": "binomial-probability",
+  "status": "review",
+  "result": {
+    "Trial model": "",
+    "Success count": "",
+    "Sequence probability": "",
+    "Number of sequences": "",
+    "Exact probability": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

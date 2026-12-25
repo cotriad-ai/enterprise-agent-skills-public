@@ -1,0 +1,32 @@
+{
+  "skill": "meeting-prep",
+  "status": "review",
+  "result": {
+    "Objective": "",
+    "Prior commitments": "",
+    "Agenda": "",
+    "Decisions and questions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "amazon-product-research",
+  "status": "review",
+  "result": {
+    "Observed sales": "",
+    "Estimated demand": "",
+    "Unit contribution": "",
+    "Break-even volume": "",
+    "Market risk": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "presentation-builder",
+  "status": "review",
+  "result": {
+    "Slide sequence": "",
+    "Visual plan": "",
+    "Presenter notes": "",
+    "Render checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

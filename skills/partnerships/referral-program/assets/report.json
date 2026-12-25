@@ -1,0 +1,33 @@
+{
+  "skill": "referral-program",
+  "status": "review",
+  "result": {
+    "Referral ID": "",
+    "Eligibility": "",
+    "Exclusion reason": "",
+    "Reward cost": "",
+    "Budget remaining": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

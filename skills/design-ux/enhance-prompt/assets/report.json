@@ -1,0 +1,33 @@
+{
+  "skill": "enhance-prompt",
+  "status": "review",
+  "result": {
+    "Screen goal": "",
+    "Hierarchy": "",
+    "Layout": "",
+    "State variants": "",
+    "Draft prompt": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

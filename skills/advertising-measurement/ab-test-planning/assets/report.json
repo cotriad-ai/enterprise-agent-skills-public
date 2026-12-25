@@ -1,0 +1,33 @@
+{
+  "skill": "ab-test-planning",
+  "status": "review",
+  "result": {
+    "Primary outcome": "",
+    "Assignment unit": "",
+    "Sample per arm": "",
+    "Minimum duration": "",
+    "Decision rule": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

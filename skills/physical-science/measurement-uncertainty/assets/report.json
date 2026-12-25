@@ -1,0 +1,33 @@
+{
+  "skill": "measurement-uncertainty",
+  "status": "review",
+  "result": {
+    "Measurement model": "",
+    "Nominal result": "",
+    "Uncertainty contributions": "",
+    "Combined standard uncertainty": "",
+    "Limitations": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

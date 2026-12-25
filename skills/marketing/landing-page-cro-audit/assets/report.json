@@ -1,0 +1,32 @@
+{
+  "skill": "landing-page-cro-audit",
+  "status": "review",
+  "result": {
+    "Observed friction": "",
+    "Baseline": "",
+    "Test hypothesis": "",
+    "Guardrail": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

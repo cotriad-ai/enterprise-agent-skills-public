@@ -1,0 +1,32 @@
+{
+  "skill": "code-review-and-quality",
+  "status": "review",
+  "result": {
+    "Change summary": "",
+    "Findings": "",
+    "Regression cases": "",
+    "Remaining uncertainty": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

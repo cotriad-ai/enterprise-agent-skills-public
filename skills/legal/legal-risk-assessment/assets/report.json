@@ -1,0 +1,32 @@
+{
+  "skill": "legal-risk-assessment",
+  "status": "review",
+  "result": {
+    "Facts": "",
+    "Exposure scenarios": "",
+    "Options": "",
+    "Escalations": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

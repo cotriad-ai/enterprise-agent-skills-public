@@ -1,0 +1,33 @@
+{
+  "skill": "rfp-responder",
+  "status": "review",
+  "result": {
+    "Clause ID": "",
+    "Obligation": "",
+    "Coverage": "",
+    "Draft answer": "",
+    "Reviewer": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

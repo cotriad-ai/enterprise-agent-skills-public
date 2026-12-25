@@ -1,0 +1,33 @@
+{
+  "skill": "cloud-trace-querying",
+  "status": "review",
+  "result": {
+    "Trace ID": "",
+    "Critical span": "",
+    "Child coverage": "",
+    "Parent exclusive time": "",
+    "Overlap": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

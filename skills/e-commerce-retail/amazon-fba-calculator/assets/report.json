@@ -1,0 +1,32 @@
+{
+  "skill": "amazon-fba-calculator",
+  "status": "review",
+  "result": {
+    "Fee tier": "",
+    "Total fees": "",
+    "Unit profit": "",
+    "Margin": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

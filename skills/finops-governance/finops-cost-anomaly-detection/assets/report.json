@@ -1,0 +1,33 @@
+{
+  "skill": "finops-cost-anomaly-detection",
+  "status": "review",
+  "result": {
+    "Meter": "",
+    "Baseline": "",
+    "Daily charge": "",
+    "Increase": "",
+    "Data completeness": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

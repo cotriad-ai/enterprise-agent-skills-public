@@ -1,0 +1,33 @@
+{
+  "skill": "azure-quotas",
+  "status": "review",
+  "result": {
+    "Quota scope": "",
+    "Limit": "",
+    "Current usage": "",
+    "Requested units": "",
+    "Shortfall": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

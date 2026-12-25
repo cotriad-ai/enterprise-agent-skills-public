@@ -1,0 +1,32 @@
+{
+  "skill": "gws-calendar-agenda",
+  "status": "review",
+  "result": {
+    "Agenda": "",
+    "Conflicts": "",
+    "Private blocks": "",
+    "Preparation gaps": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

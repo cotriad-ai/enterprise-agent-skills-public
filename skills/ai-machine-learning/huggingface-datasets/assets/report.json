@@ -1,0 +1,33 @@
+{
+  "skill": "huggingface-datasets",
+  "status": "review",
+  "result": {
+    "Revision": "",
+    "Splits": "",
+    "Feature types": "",
+    "Sample checks": "",
+    "Access limits": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "voc-ticket-cluster-triager",
+  "status": "review",
+  "result": {
+    "Themes": "",
+    "Ticket counts": "",
+    "Evidence IDs": "",
+    "Triage proposals": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "amazon-fba-prep",
+  "status": "review",
+  "result": {
+    "SKU": "",
+    "Preparation": "",
+    "Barcode": "",
+    "Carton count": "",
+    "Packing exception": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

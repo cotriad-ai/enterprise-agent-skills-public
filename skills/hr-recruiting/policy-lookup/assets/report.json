@@ -1,0 +1,32 @@
+{
+  "skill": "policy-lookup",
+  "status": "review",
+  "result": {
+    "Applicable policy": "",
+    "Answer": "",
+    "Exceptions": "",
+    "Escalation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

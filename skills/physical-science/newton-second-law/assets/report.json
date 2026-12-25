@@ -1,0 +1,33 @@
+{
+  "skill": "newton-second-law",
+  "status": "review",
+  "result": {
+    "Object and axis": "",
+    "Mass in kilograms": "",
+    "Acceleration": "",
+    "Net force": "",
+    "Direction check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

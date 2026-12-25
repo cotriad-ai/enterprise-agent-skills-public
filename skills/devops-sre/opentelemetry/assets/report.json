@@ -1,0 +1,33 @@
+{
+  "skill": "opentelemetry",
+  "status": "review",
+  "result": {
+    "Signal": "",
+    "Receiver": "",
+    "Active pipeline": "",
+    "Exporter": "",
+    "Missing link": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

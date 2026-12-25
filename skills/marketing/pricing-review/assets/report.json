@@ -1,0 +1,33 @@
+{
+  "skill": "pricing-review",
+  "status": "review",
+  "result": {
+    "Usage profile": "",
+    "Plan cost": "",
+    "Overage": "",
+    "Recommended plan": "",
+    "Switch point": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

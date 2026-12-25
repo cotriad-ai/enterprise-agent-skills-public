@@ -1,0 +1,33 @@
+{
+  "skill": "partnerships-architect",
+  "status": "review",
+  "result": {
+    "Model": "",
+    "Contract owner": "",
+    "Support owner": "",
+    "Conflict": "",
+    "Open condition": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

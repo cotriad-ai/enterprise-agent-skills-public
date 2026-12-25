@@ -1,0 +1,33 @@
+{
+  "skill": "probability-events",
+  "status": "review",
+  "result": {
+    "Event definitions": "",
+    "Overlap bounds": "",
+    "Union": "",
+    "Individual complements": "",
+    "Neither event": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

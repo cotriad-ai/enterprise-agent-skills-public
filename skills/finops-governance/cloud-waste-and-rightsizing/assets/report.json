@@ -1,0 +1,32 @@
+{
+  "skill": "cloud-waste-and-rightsizing",
+  "status": "review",
+  "result": {
+    "Asset evidence": "",
+    "Feasible sizes": "",
+    "Net savings": "",
+    "Recheck conditions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

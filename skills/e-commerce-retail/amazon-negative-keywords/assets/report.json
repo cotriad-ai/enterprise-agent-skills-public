@@ -1,0 +1,33 @@
+{
+  "skill": "amazon-negative-keywords",
+  "status": "review",
+  "result": {
+    "Query": "",
+    "Mature clicks": "",
+    "Orders": "",
+    "Wasted spend": "",
+    "Proposed match": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

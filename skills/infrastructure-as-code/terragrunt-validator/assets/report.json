@@ -1,0 +1,33 @@
+{
+  "skill": "terragrunt-validator",
+  "status": "review",
+  "result": {
+    "Stack unit": "",
+    "Edge type": "",
+    "Resolved path": "",
+    "Missing target": "",
+    "Cycle": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

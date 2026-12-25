@@ -1,0 +1,33 @@
+{
+  "skill": "account-plan",
+  "status": "review",
+  "result": {
+    "Objective": "",
+    "Gap": "",
+    "Milestone": "",
+    "Owner": "",
+    "Commitment status": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

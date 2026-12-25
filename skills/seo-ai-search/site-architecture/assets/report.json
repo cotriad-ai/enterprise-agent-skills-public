@@ -1,0 +1,33 @@
+{
+  "skill": "site-architecture",
+  "status": "review",
+  "result": {
+    "Source URL": "",
+    "Reachability": "",
+    "Redirect chain": "",
+    "Defect": "",
+    "Proposed target": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "pre-mortem",
+  "status": "review",
+  "result": {
+    "Failure path": "",
+    "Warning signal": "",
+    "Decision deadline": "",
+    "Fallback": "",
+    "Proposed owner": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

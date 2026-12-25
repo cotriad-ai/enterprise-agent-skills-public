@@ -1,0 +1,32 @@
+{
+  "skill": "tech-debt",
+  "status": "review",
+  "result": {
+    "Evidence": "",
+    "Impact": "",
+    "Effort and priority": "",
+    "Verification": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

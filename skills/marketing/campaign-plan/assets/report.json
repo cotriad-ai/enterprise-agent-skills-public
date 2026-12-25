@@ -1,0 +1,33 @@
+{
+  "skill": "campaign-plan",
+  "status": "review",
+  "result": {
+    "Channel": "",
+    "Deliverable": "",
+    "Owner": "",
+    "Planned spend": "",
+    "Budget variance": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

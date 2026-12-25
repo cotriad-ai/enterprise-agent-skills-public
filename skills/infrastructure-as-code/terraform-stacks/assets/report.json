@@ -1,0 +1,33 @@
+{
+  "skill": "terraform-stacks",
+  "status": "review",
+  "result": {
+    "Deployment": "",
+    "Component": "",
+    "Input": "",
+    "Required type": "",
+    "Observed value": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

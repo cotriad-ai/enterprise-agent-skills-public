@@ -1,0 +1,32 @@
+{
+  "skill": "forecast-call-memo",
+  "status": "review",
+  "result": {
+    "Forecast buckets": "",
+    "Movement bridge": "",
+    "Risks": "",
+    "Decisions needed": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

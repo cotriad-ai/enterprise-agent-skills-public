@@ -1,0 +1,33 @@
+{
+  "skill": "cold-email",
+  "status": "review",
+  "result": {
+    "Subject": "",
+    "Opening": "",
+    "Offer": "",
+    "Closing question": "",
+    "Eligibility": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

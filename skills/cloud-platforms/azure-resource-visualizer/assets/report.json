@@ -1,0 +1,33 @@
+{
+  "skill": "azure-resource-visualizer",
+  "status": "review",
+  "result": {
+    "Node": "",
+    "Target": "",
+    "Source property": "",
+    "Relationship confidence": "",
+    "Diagram": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

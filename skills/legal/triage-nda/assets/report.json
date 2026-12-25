@@ -1,0 +1,32 @@
+{
+  "skill": "triage-nda",
+  "status": "review",
+  "result": {
+    "Parties": "",
+    "Obligations": "",
+    "Deviations": "",
+    "Review route": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

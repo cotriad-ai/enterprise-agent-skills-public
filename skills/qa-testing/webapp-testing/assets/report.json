@@ -1,0 +1,32 @@
+{
+  "skill": "webapp-testing",
+  "status": "review",
+  "result": {
+    "Journey": "",
+    "Assertions": "",
+    "Observed results": "",
+    "Evidence and blockers": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

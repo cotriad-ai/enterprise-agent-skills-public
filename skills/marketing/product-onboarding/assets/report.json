@@ -1,0 +1,33 @@
+{
+  "skill": "product-onboarding",
+  "status": "review",
+  "result": {
+    "Cohort": "",
+    "Step": "",
+    "Drop-off rate": "",
+    "Activation rate": "",
+    "Proposed change": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

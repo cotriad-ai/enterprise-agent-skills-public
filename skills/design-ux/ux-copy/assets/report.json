@@ -1,0 +1,33 @@
+{
+  "skill": "ux-copy",
+  "status": "review",
+  "result": {
+    "Original message": "",
+    "Revised message": "",
+    "Action label": "",
+    "Character count": "",
+    "Recovery path": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

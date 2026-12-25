@@ -1,0 +1,32 @@
+{
+  "skill": "expansion-whitespace",
+  "status": "review",
+  "result": {
+    "Requested outcome": "",
+    "Current right": "",
+    "Gap type": "",
+    "Suggested discussion": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

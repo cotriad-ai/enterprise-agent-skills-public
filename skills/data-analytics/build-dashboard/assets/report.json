@@ -1,0 +1,33 @@
+{
+  "skill": "build-dashboard",
+  "status": "review",
+  "result": {
+    "Views": "",
+    "Filter behavior": "",
+    "Aggregation rules": "",
+    "Empty state": "",
+    "Verification": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

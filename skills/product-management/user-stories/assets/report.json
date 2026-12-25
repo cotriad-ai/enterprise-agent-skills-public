@@ -1,0 +1,32 @@
+{
+  "skill": "user-stories",
+  "status": "review",
+  "result": {
+    "Role": "",
+    "User story": "",
+    "Success example": "",
+    "Boundary case": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

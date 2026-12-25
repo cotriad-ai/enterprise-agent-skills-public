@@ -1,0 +1,44 @@
+{
+  "skill": "clinic-slot-reconciliation",
+  "status": "review",
+  "result": {
+    "Resource and window": "Room R5, 4 May, 09:00–10:30 UTC, as of 08:00 UTC.",
+    "Active demand": "B1, B2 and B3 were active. Peak demand was two concurrent bookings.",
+    "Capacity gap": "R5 exceeded staffed capacity by one booking from 09:20–09:30 UTC.",
+    "Exclusions": "B4 was cancelled at 07:50 UTC.",
+    "Scheduling review": "The clinic scheduling lead should review B1 and B2."
+  },
+  "findings": [
+    {
+      "claim": "Room R5 was over capacity only from 09:20–09:30 UTC on 4 May. B1 and B2 required two slots against one staffed slot, an excess of one booking for 10 minutes.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "clinic-slot-reconciliation-fixture",
+          "locator": "line:1",
+          "observation": "From 09:00–10:30 UTC, R5 had capacity for one booking. In minutes from 09:00, active bookings were B1 [0,30), B2 [20,60) and B3 [60,90). The checker returned [[20,30,1]]. B2 ended as B3 began at 10:00, so they did not overlap."
+        }
+      ]
+    },
+    {
+      "claim": "B4 was excluded because its 07:50 UTC cancellation preceded the 08:00 UTC cutoff.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "clinic-slot-reconciliation-fixture",
+          "locator": "line:1",
+          "observation": "Counting the cancelled 09:45–10:15 UTC booking would incorrectly add an overlap with B2 and then B3."
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "Review coverage for B1 and B2 in R5.",
+      "reviewer": "Clinic scheduling lead",
+      "check": "Recheck the full 09:00–10:30 UTC window after any approved adjustment and confirm no interval exceeds staffed capacity."
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

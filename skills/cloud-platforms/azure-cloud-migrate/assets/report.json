@@ -1,0 +1,33 @@
+{
+  "skill": "azure-cloud-migrate",
+  "status": "review",
+  "result": {
+    "Workload": "",
+    "Candidate target": "",
+    "Supported features": "",
+    "Migration blocker": "",
+    "Dependency": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

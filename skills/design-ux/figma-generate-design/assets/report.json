@@ -1,0 +1,33 @@
+{
+  "skill": "figma-generate-design",
+  "status": "review",
+  "result": {
+    "Frame size": "",
+    "Content width": "",
+    "Instance map": "",
+    "Layout constraints": "",
+    "Missing variants": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

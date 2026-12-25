@@ -1,0 +1,33 @@
+{
+  "skill": "refactor-module",
+  "status": "review",
+  "result": {
+    "Current address": "",
+    "Proposed address": "",
+    "Module responsibility": "",
+    "Interface": "",
+    "Migration caveat": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

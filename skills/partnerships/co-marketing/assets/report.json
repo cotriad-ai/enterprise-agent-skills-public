@@ -1,0 +1,33 @@
+{
+  "skill": "co-marketing",
+  "status": "review",
+  "result": {
+    "Audience benefit": "",
+    "Joint offer": "",
+    "Owner": "",
+    "Success measure": "",
+    "Approval gap": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "rep-context",
+  "status": "review",
+  "result": {
+    "Commitment": "",
+    "Observed activity": "",
+    "Missing evidence": "",
+    "Coaching question": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

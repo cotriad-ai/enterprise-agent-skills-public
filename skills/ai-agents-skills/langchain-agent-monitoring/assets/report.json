@@ -1,0 +1,33 @@
+{
+  "skill": "langchain-agent-monitoring",
+  "status": "review",
+  "result": {
+    "Eligible volume": "",
+    "Segment rates": "",
+    "Sample adequacy": "",
+    "Alert status": "",
+    "Review examples": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

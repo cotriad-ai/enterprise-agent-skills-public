@@ -1,0 +1,32 @@
+{
+  "skill": "taylor-polynomial",
+  "status": "review",
+  "result": {
+    "Center and degree": "",
+    "Polynomial": "",
+    "Derivative match": "",
+    "Approximation limits": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

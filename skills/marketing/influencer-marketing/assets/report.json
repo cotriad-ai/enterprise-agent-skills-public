@@ -1,0 +1,33 @@
+{
+  "skill": "influencer-marketing",
+  "status": "review",
+  "result": {
+    "Creator": "",
+    "Relevant reach": "",
+    "Cost per viewer": "",
+    "Rights gap": "",
+    "Recommendation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

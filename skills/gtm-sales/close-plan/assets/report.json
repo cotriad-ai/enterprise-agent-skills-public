@@ -1,0 +1,33 @@
+{
+  "skill": "close-plan",
+  "status": "review",
+  "result": {
+    "Milestone": "",
+    "Dependency": "",
+    "Latest start": "",
+    "Owner": "",
+    "Confirmation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

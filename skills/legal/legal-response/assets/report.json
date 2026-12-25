@@ -1,0 +1,32 @@
+{
+  "skill": "legal-response",
+  "status": "review",
+  "result": {
+    "Intake facts": "",
+    "Approved guidance": "",
+    "Draft reply": "",
+    "Counsel questions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

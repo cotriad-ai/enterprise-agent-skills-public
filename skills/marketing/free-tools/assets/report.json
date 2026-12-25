@@ -1,0 +1,33 @@
+{
+  "skill": "free-tools",
+  "status": "review",
+  "result": {
+    "Tool purpose": "",
+    "Required inputs": "",
+    "Calculation": "",
+    "Sample result": "",
+    "Error handling": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

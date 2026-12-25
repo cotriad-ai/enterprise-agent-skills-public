@@ -1,0 +1,33 @@
+{
+  "skill": "shopify-loyalty-program",
+  "status": "review",
+  "result": {
+    "Eligible spend": "",
+    "Earned points": "",
+    "Reversals": "",
+    "Redemption cost": "",
+    "Limit check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

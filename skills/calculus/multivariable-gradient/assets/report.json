@@ -1,0 +1,32 @@
+{
+  "skill": "multivariable-gradient",
+  "status": "review",
+  "result": {
+    "Scalar field": "",
+    "Domain": "",
+    "Gradient": "",
+    "Partial derivative check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,33 @@
+{
+  "skill": "technical-sales-review",
+  "status": "review",
+  "result": {
+    "Requirement": "",
+    "Test setup": "",
+    "Expected result": "",
+    "Observed result": "",
+    "Verdict": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

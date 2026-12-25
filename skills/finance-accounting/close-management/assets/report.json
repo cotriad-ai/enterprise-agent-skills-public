@@ -1,0 +1,32 @@
+{
+  "skill": "close-management",
+  "status": "review",
+  "result": {
+    "Close milestones": "",
+    "Evidence gaps": "",
+    "Blockers": "",
+    "Owner requests": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

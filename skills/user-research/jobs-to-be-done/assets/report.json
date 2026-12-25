@@ -1,0 +1,33 @@
+{
+  "skill": "jobs-to-be-done",
+  "status": "review",
+  "result": {
+    "Trigger": "",
+    "Desired progress": "",
+    "Alternatives": "",
+    "Switching forces": "",
+    "Uncertainty": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

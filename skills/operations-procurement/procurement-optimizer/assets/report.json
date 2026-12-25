@@ -1,0 +1,32 @@
+{
+  "skill": "procurement-optimizer",
+  "status": "review",
+  "result": {
+    "Comparable quotes": "",
+    "Total cost": "",
+    "Sensitivity": "",
+    "Negotiation options": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

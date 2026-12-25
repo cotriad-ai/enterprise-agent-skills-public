@@ -1,0 +1,33 @@
+{
+  "skill": "brainstorm-experiments-new",
+  "status": "review",
+  "result": {
+    "Assumption": "",
+    "Trial": "",
+    "Sample": "",
+    "Pass rule": "",
+    "Next decision": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

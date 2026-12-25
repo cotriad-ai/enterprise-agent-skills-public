@@ -1,0 +1,33 @@
+{
+  "skill": "break-ui",
+  "status": "review",
+  "result": {
+    "Viewport": "",
+    "Stress case": "",
+    "Expected layout": "",
+    "Observed failure": "",
+    "Reproduction": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

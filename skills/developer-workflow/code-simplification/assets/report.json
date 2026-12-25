@@ -1,0 +1,32 @@
+{
+  "skill": "code-simplification",
+  "status": "review",
+  "result": {
+    "Complexity source": "",
+    "Simplification": "",
+    "Behavior matrix": "",
+    "Remaining risks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

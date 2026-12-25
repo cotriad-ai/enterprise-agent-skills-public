@@ -1,0 +1,32 @@
+{
+  "skill": "copywriting",
+  "status": "review",
+  "result": {
+    "Headline": "",
+    "Supporting copy": "",
+    "Proof": "",
+    "Call to action": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

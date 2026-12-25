@@ -1,0 +1,32 @@
+{
+  "skill": "solve-linear-equation",
+  "status": "review",
+  "result": {
+    "Normalized equation": "",
+    "Coefficients": "",
+    "Root": "",
+    "Residual": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

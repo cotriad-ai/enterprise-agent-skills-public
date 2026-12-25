@@ -1,0 +1,32 @@
+{
+  "skill": "recipe-collect-form-responses",
+  "status": "review",
+  "result": {
+    "Response base": "",
+    "Answer distribution": "",
+    "Missingness": "",
+    "Branch exclusions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

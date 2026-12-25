@@ -1,0 +1,32 @@
+{
+  "skill": "inbox-triage",
+  "status": "review",
+  "result": {
+    "Thread priority": "",
+    "Due time": "",
+    "Reason": "",
+    "Proposed response": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

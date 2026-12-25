@@ -1,0 +1,33 @@
+{
+  "skill": "call-prep",
+  "status": "review",
+  "result": {
+    "Agenda item": "",
+    "Attendee": "",
+    "Minutes": "",
+    "Decision needed": "",
+    "Follow-up": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

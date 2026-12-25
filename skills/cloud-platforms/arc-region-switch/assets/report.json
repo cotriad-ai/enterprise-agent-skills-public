@@ -1,0 +1,33 @@
+{
+  "skill": "arc-region-switch",
+  "status": "review",
+  "result": {
+    "Workflow": "",
+    "Critical path": "",
+    "Estimated duration": "",
+    "Target": "",
+    "Overrun": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

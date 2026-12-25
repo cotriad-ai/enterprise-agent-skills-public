@@ -1,0 +1,32 @@
+{
+  "skill": "azure-architecture-guardrails",
+  "status": "review",
+  "result": {
+    "Coverage": "",
+    "Policy exceptions": "",
+    "Resource findings": "",
+    "Review order": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

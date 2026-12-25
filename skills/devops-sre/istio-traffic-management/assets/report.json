@@ -1,0 +1,33 @@
+{
+  "skill": "istio-traffic-management",
+  "status": "review",
+  "result": {
+    "Request class": "",
+    "Matched rule": "",
+    "Effective split": "",
+    "Shadowed rule": "",
+    "Retry policy": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

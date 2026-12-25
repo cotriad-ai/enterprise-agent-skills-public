@@ -1,0 +1,32 @@
+{
+  "skill": "recruiting-pipeline",
+  "status": "review",
+  "result": {
+    "Stage counts": "",
+    "Conversion": "",
+    "Waiting time": "",
+    "Data limits": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

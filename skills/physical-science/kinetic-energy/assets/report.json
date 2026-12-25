@@ -1,0 +1,32 @@
+{
+  "skill": "kinetic-energy",
+  "status": "review",
+  "result": {
+    "Reference frame": "",
+    "Mass and speed": "",
+    "Translational energy": "",
+    "Inverse check": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

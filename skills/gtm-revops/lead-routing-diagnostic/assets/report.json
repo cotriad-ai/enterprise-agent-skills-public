@@ -1,0 +1,32 @@
+{
+  "skill": "lead-routing-diagnostic",
+  "status": "review",
+  "result": {
+    "Expected route": "",
+    "Actual route": "",
+    "Wait time": "",
+    "Rule conflict": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

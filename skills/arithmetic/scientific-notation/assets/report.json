@@ -1,0 +1,32 @@
+{
+  "skill": "scientific-notation",
+  "status": "review",
+  "result": {
+    "Input": "",
+    "Coefficient": "",
+    "Power of ten": "",
+    "Round trip": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

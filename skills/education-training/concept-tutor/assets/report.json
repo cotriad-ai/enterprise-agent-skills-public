@@ -1,0 +1,33 @@
+{
+  "skill": "concept-tutor",
+  "status": "review",
+  "result": {
+    "Diagnostic": "",
+    "Worked example": "",
+    "Practice task": "",
+    "Mastery check": "",
+    "Next session": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

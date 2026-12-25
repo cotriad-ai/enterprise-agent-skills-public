@@ -1,0 +1,32 @@
+{
+  "skill": "internal-comms",
+  "status": "review",
+  "result": {
+    "Audience": "",
+    "Subject": "",
+    "Draft announcement": "",
+    "Release checks": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

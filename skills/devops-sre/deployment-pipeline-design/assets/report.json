@@ -1,0 +1,33 @@
+{
+  "skill": "deployment-pipeline-design",
+  "status": "review",
+  "result": {
+    "Artifact digest": "",
+    "Stage path": "",
+    "Required gate": "",
+    "Observed approval": "",
+    "Rollback readiness": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

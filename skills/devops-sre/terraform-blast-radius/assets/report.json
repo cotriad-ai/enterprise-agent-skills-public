@@ -1,0 +1,32 @@
+{
+  "skill": "terraform-blast-radius",
+  "status": "review",
+  "result": {
+    "Action inventory": "",
+    "Destructive addresses": "",
+    "Dependencies and unknowns": "",
+    "Approval plan": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

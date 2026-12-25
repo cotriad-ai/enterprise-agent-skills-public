@@ -1,0 +1,33 @@
+{
+  "skill": "google-agents-cli-eval",
+  "status": "review",
+  "result": {
+    "Evaluation scope": "",
+    "Case verdicts": "",
+    "Disagreements": "",
+    "Pass rate": "",
+    "Release decision": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

@@ -1,0 +1,32 @@
+{
+  "skill": "pdf-extraction",
+  "status": "review",
+  "result": {
+    "Extracted fields": "",
+    "Page references": "",
+    "Uncertain cells": "",
+    "Validation sample": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

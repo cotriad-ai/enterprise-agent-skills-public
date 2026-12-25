@@ -1,0 +1,32 @@
+{
+  "skill": "evaluate-expression",
+  "status": "review",
+  "result": {
+    "Expression": "",
+    "Bindings": "",
+    "Domain conditions": "",
+    "Exact answer": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

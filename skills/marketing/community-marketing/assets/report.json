@@ -1,0 +1,33 @@
+{
+  "skill": "community-marketing",
+  "status": "review",
+  "result": {
+    "Member need": "",
+    "Proposed activity": "",
+    "Moderator coverage": "",
+    "Repeat participation": "",
+    "Review date": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

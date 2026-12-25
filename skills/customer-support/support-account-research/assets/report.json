@@ -1,0 +1,33 @@
+{
+  "skill": "support-account-research",
+  "status": "review",
+  "result": {
+    "Question": "",
+    "Applicable version": "",
+    "Source": "",
+    "Supported answer": "",
+    "Limitation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

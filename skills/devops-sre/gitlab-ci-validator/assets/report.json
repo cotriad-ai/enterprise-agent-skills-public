@@ -1,0 +1,33 @@
+{
+  "skill": "gitlab-ci-validator",
+  "status": "review",
+  "result": {
+    "Consumer job": "",
+    "Required producer": "",
+    "Stage": "",
+    "Rule outcome": "",
+    "Invalid edge": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

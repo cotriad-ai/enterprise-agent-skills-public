@@ -1,0 +1,32 @@
+{
+  "skill": "people-report",
+  "status": "review",
+  "result": {
+    "Reporting base": "",
+    "Movements": "",
+    "Aggregate trends": "",
+    "Suppressed cuts": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

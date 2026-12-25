@@ -1,0 +1,32 @@
+{
+  "skill": "variance-analysis",
+  "status": "review",
+  "result": {
+    "Line variances": "",
+    "Driver bridge": "",
+    "Residual": "",
+    "Questions": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

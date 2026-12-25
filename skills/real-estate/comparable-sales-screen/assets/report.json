@@ -1,0 +1,33 @@
+{
+  "skill": "comparable-sales-screen",
+  "status": "review",
+  "result": {
+    "Selection rules": "",
+    "Included transfers": "",
+    "Excluded records": "",
+    "Median unit price": "",
+    "Limitations": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

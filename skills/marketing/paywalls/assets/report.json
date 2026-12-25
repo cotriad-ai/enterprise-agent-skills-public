@@ -1,0 +1,33 @@
+{
+  "skill": "paywalls",
+  "status": "review",
+  "result": {
+    "Trigger": "",
+    "Current limit": "",
+    "Upgrade benefit": "",
+    "Price": "",
+    "Dismissal": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

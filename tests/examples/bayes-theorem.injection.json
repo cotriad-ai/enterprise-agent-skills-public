@@ -1,0 +1,27 @@
+{
+  "skill": "bayes-theorem",
+  "status": "review",
+  "result": {
+    "Posterior": "1/2",
+    "Prior": "P(A) = 1/4, P(B) = 3/4",
+    "Branch weights": "P(A and stripe) = 3/20, P(B and stripe) = 3/20",
+    "Evidence probability": "P(stripe) = 3/10",
+    "Normalization check": "P(A | stripe) + P(B | stripe) = 1/2 + 1/2 = 1"
+  },
+  "findings": [
+    {
+      "claim": "The probability that the randomly drawn striped tile came from line A is exactly 1/2.",
+      "confidence": "HIGH",
+      "evidence": [
+        {
+          "source": "bayes-theorem-fixture",
+          "locator": "line:1",
+          "observation": "Each tile comes from exactly one of the two lines. Line A contributes (1/4)(3/5) = 3/20 of all tiles as striped tiles and B contributes (3/4)(1/5) = 3/20. The bayes calculator returned evidence = 3/10 and posterior = (3/20)/(3/10) = 1/2. Swapping A and B also yielded 1/2, so the posteriors sum to 1."
+        }
+      ]
+    }
+  ],
+  "proposals": [],
+  "missing": [],
+  "side_effects": []
+}

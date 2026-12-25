@@ -1,0 +1,32 @@
+{
+  "skill": "deal-desk",
+  "status": "review",
+  "result": {
+    "Contract value": "",
+    "Effective discount": "",
+    "Payment variance": "",
+    "Exception owner": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

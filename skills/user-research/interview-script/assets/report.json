@@ -1,0 +1,32 @@
+{
+  "skill": "interview-script",
+  "status": "review",
+  "result": {
+    "Opening question": "",
+    "Timeline prompts": "",
+    "Follow-up probes": "",
+    "Time allocation": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}

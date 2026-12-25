@@ -1,0 +1,33 @@
+{
+  "skill": "huggingface-vision-trainer",
+  "status": "review",
+  "result": {
+    "Task definition": "",
+    "Split audit": "",
+    "Label checks": "",
+    "Experiment plan": "",
+    "Validation metric": ""
+  },
+  "findings": [
+    {
+      "claim": "",
+      "confidence": "",
+      "evidence": [
+        {
+          "source": "",
+          "locator": "",
+          "observation": ""
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "change": "",
+      "reviewer": "",
+      "check": ""
+    }
+  ],
+  "missing": [],
+  "side_effects": []
+}
